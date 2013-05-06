@@ -17,7 +17,7 @@ _Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/particles">
 For the online editor, upzip the exported file in your assets folder.
 
 ### Physics engine: 
-You can use all none rendering related features of Haxe NAPE.
+You can use all none rendering related features of Haxe NAPE.  
 _Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/physics">Demo</a> | 
 <a href="http://napephys.com/">NAPE website</a> |
 <a href="http://www.codeandweb.com/physicseditor/start-download">NAPE editor</a> (TODO create plug)<br/>
