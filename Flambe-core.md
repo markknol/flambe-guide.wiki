@@ -1,3 +1,4 @@
+### Structure Entities Displaylist
 Flambe mostly uses <a href="http://en.wikipedia.org/wiki/Composition_over_inheritance">composition over inheritance</a>. Flambe uses an entity/component system rather than sprawling inheritance hierarchies. The composition pattern also comes up repeatedly in other parts of Flambe's design. 
 ### Entities
 You can nest Entities inside an Entity (addChild-function) but you can also add Components (add-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
