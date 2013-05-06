@@ -4,7 +4,7 @@ This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 <table width="100%">
 <tr>
 <td valign=top>
-<h2>1. Basic Haxe needs</h2>
+<h3>1. Basic Haxe needs</h3>
 <h4>Install these programs:</h4>
 <a href="http://www.flashdevelop.org/"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/8/87/FlashDevelop_4_Logo.png/100px-FlashDevelop_4_Logo.png" align="left"  height="50"/></a>&nbsp;&nbsp;&nbsp;<a>http://www.flashdevelop.org/</a><br>
 <br clear="both"/><br>
@@ -17,7 +17,7 @@ This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 </td>
 
 <td valign=top>
-<h2>2. Install Flambe: </h2>
+<h3>2. Install Flambe: </h3>
 <img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>
 
 <h4>Open commandline / powershell:</h4>
