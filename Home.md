@@ -1,4 +1,4 @@
-This unofficial guide for [Flambe](https://github.com/aduros/flambe) is written by [Mark Knol](http://blog.stroep.nl/) It may contain outdated information, but is created to kickstart your Flambe project.
+This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 
 ### Installation
 <table width="100%">
