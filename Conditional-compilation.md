@@ -1,3 +1,4 @@
+Sometimes you need two builds to be slightly different. The quick and dirty way is to use the compiler preprocessor: `#if flambe_air foo() #else bar() #end` will compile to foo() in AIR, and bar() in Flash and HTML5.
 ### Syntax
 ```
 #if flambe_air 
