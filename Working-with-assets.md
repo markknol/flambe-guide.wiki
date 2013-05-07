@@ -6,11 +6,15 @@ When you have loaded an assetpack, all assets in it are instantly available whic
 <br/><br/>
 Inside the assetpack, you can dump images/sounds and other files. 
 Anything that is dumped in your assetpack folder, is included when you load it. 
-> <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
+
 #### When you compile, assets are copied to the deploy folder and a list of assets is created internally.
 All assets are moved to <em>deploy/web</em> after compilation. 
 You should never mess in that <em>deploy/web</em> folder, they are overwritten on a compile AND you can get runtime errors if files missing in that folder, because then you broke the 'list of assets'.
 To have a clean <em>deploy/web</em> folder, you can safely remove it before a compile. SVN users; double-check if all your files are committed.
+
+> <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
+
+### How to load an assetpack 
 ```js
 var loader = System.loadAssetPack(Manifest.build("foldername"));
 loader.progressChanged.connect(function () {
@@ -25,14 +29,14 @@ loader.get(function (pack) {
 ```js
 var texture = pack.getTexture("myImage"); // returns the texture of myImage.jpg or myImage.png from the assetpack
 ```
-To show the actual image, read [[Working with images]].
+» To show the actual image, read [[Working with images]].
 
 ### Get a sound from assetpack
 No need to define format, you have to encode all image in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform. 
 ```js
 var sound = pack.getSound("mySound");
 ```
-To play the sound and control volume and playback, read [[Working with sound]].
+» To play the sound and control volume and playback, read [[Working with sound]].
 
 ### Grab other files from assetpack
 Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, getFile() just returns the file content as String.
