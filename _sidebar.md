@@ -5,7 +5,7 @@
 * [[Signal Event System]]
 * [[Working with assets]]
   * [[Working with images]]
-  * [[Working with sounds]]
+  * [[Working with sound]]
 * [[Working with text]]
 * [[Working with values]]
 * [[Classes Types Casting in Haxe]]
