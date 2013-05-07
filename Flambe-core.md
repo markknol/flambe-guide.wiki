@@ -33,11 +33,40 @@ while (child != null)
 ```
 
 ### Grab a component from a type inside an Entity
+You can assume there is a class of given type in the Entity, but to be sure its there, do a null-check. // alternatively you can also choose to check with `entity.has(Sprite)`. In this example an Entity has a Sprite. We try to grab it back out of the Entity.
 ```js
-myEntity.get(Sprite);
+package;
+class MyGame
+{
+   public function new()
+   {
+       var entity = new Entity();
+       entity.add( new Sprite() ); // add a sprite.
+       
+       // .. later in code..
+       var sprite = entity.get(Sprite); 
+       if (sprite != null) 
+       { 
+           trace('sprite found in entity: ' + sprite);
+       }
+       else
+       {
+           trace('Warn: No sprite found.');
+       }
+   }
+}
+
 ```
 
 ### Get the entity within a component class
+You can grab the owner of the component, this is the Entity. The owner is available in the `onAdded`- function, not in the constructor.
 ```js
-this.owner
+package;
+class MyComponent extends Component
+{
+   override public function onAdded()
+   {
+       trace( this.owner ); // Entity
+   }
+}
 ```
