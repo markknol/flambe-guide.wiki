@@ -34,6 +34,8 @@ haxelib dev flambe "PATH_TO\flambe_source\src"
 
 </td>
 </tr></table>
+For optimal fun, install/try all [[External stuff]].
+
 ## Official flambe resources
 
 Project & sourcecode: <a>https://github.com/aduros/flambe</a><br>
