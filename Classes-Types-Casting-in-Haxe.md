@@ -1,5 +1,4 @@
 
-
 For more info you should check out <a>http://haxe.org/doc/cross/reflect</a> but as a quick reference this could be useful. 
 
 ### Define (public) class variable with specific type
