@@ -1,5 +1,6 @@
-Flambe has very smart concept of working with assets, however it can be confusing. 
-You should put all your assets inside your projectfolder/assets. 
+Flambe has very smart concept of working with assets, if you understand it allows you to quickly change add or replace assets.
+## Assetpacks
+You should put all your assets inside your _projectfolder/assets_. 
 Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. So if you want to load assets later on, use a different folder (assetpack). If you want to exclude file under some conditions, you also have to use other assetpacks so organize your folder wisely.
 When you have loaded an assetpack, all assets in it are instantly available which is pretty nice.
 <br/><br/>
