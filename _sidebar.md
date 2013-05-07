@@ -4,8 +4,6 @@
 * [[Animation workflow]]
 * [[Signal Event System]]
 * [[Working with assets]]
- * [[Working with sound]]
- * [[Working with images]]
 * [[Working with text]]
 * [[Working with Types Classes in Haxe]]
 * [[Working with values]]
