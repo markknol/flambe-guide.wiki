@@ -7,6 +7,7 @@
 * [[Working with text]]
 * [[Working with Types Classes in Haxe]]
 * [[Working with values]]
+* [[Conditional compilation]]
 * [[Debugging]]
 * [[External stuff]]
 * [[Known issues limitations]]
