@@ -1,5 +1,5 @@
 ## Play a sound
-To play a sound over all platforms, you need to save/encode your sound to different extensions (like this: mySound.m4a, mySound.mp3, mySound.ogg). Again, you don't need to add the extension, Flambe will use the right sound for the right platform. More on loading (external) assets, read [[Working with assets]].
+To play a cross-platform sound, you need to save/encode your sound to different extensions (like this: mySound.m4a, mySound.mp3, mySound.ogg). When grabbing the sound out of the assetpack, you don't need to add the extension, Flambe will use the right sound for the right platform. More on loading (external) assets, read [[Working with assets]].
 ```js
 pack.getSound("mySound").play();
 ```
