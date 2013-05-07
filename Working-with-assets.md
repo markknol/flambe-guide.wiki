@@ -7,9 +7,9 @@ When you have loaded an assetpack, all assets in it are instantly available whic
 Inside the assetpack, you can dump images/sounds and other files. 
 Anything that is dumped in your assetpack folder, is included when you load it. 
 > <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
-
+#### When you compile, assets are copied to the deploy folder and a list of assets is created internally.
 All assets are moved to <em>deploy/web</em> after compilation. 
-You should never mess in that <em>deploy/web</em> folder, they are overwritten on a compile AND you can get runtime errors if files missing in that folder!
+You should never mess in that <em>deploy/web</em> folder, they are overwritten on a compile AND you can get runtime errors if files missing in that folder, because then you broke the 'list of assets'.
 To have a clean <em>deploy/web</em> folder, you can safely remove it before a compile. SVN users; double-check if all your files are committed.
 ```js
 var loader = System.loadAssetPack(Manifest.build("foldername"));
