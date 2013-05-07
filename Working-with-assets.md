@@ -21,14 +21,13 @@ loader.get(function (pack) {
 ```
 
 ### Get textures from assetpack
-To show an image, you need a reference to the assetpack. You don't need to mention a file-extension, flambe will find out for you. That makes swapping a jpg for a png very easy. Maximum size for images is <strong>1024x1024</strong>, otherwise you can get performance issues! If you need bigger images, break them into peaces.
 ```js
 var texture = pack.getTexture("myImage"); // returns the texture of myImage.jpg or myImage.png from the assetpack
 ```
 To show the actual image, read [[Working with images]].
 
-### Play a sound from assetpack
-To play a sound over all platforms, you need to save/encode your sound to different extensions (like this: mySound.m4a, mySound.mp3, mySound.ogg). Again, you don't need to add the extension, Flambe will use the right sound for the right platform.
+### Get a sound from assetpack
+No need to define format, you have to encode all image in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform. 
 ```js
 var sound = pack.getSound("mySound");
 ```
