@@ -15,11 +15,31 @@ var manifest = new Manifest();
   
   System.loadAssetPack(manifest).get(function (pack) 
   {
-	var myLogo = new ImageSprite(pack.getTexture("myImage"));
+	var myLogo = new ImageSprite(pack.getTexture("logo"));
 	var myProfilePicture = new ImageSprite(pack.getTexture("facebookPhoto"));
-	System.root.addChild(new Entity.add(myLogo)); // add on top of stage
-	System.root.addChild(new Entity.add(myProfilePicture)); // add on top of stage
+        myProfilePicture.x._ = 200; // move picture to the left
+	System.root.addChild(new Entity.add(myLogo)); // add logo on top of stage
+	System.root.addChild(new Entity.add(myProfilePicture)); // add profile picture on top of stage
   });
+```
+## Get the image dimensions
+```js
+var myLogo = new ImageSprite(pack.getTexture("logo"));
+trace( myLogo.getNaturalWidth() );  // width
+trace( myLogo.getNaturalHeight() ); // height
+```
+## Rotate, position, scale, alpha
+```js
+myLogo.setXY(100,400); // move to x:100,y:400
+myLogo.setScale(0.5); // half size. 
+myLogo.rotation._ = 180; // in degrees, rotate half circle
+myLogo.alpha._ = .5; // half transparent
+```
+Note; you can only alter the scale of images, not set the width/height in a way. 
+If you want to set the width of a 400x300 image to 600, then you could use this:
+```js
+myLogo.scaleX._ = 1 / 400 * 600; // 1.5
+myLogo.scaleY._ = myLogo.scaleX._; // scale uniform
 ```
 ## Restrictions
 Maximum size for images is <strong>1024x1024</strong>, otherwise you can get performance issues! If you need bigger images, split them into tiles/peaces.
