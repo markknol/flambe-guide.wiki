@@ -1,7 +1,6 @@
-<p>Flambe does not know the concept of event listeners but uses an own implementation of signals. You can 'connect' signals yourself, but these are not automatically disposed.
-Therefore you should always add a `Disposer` instance to the owner of the `Component` class, and connect the signals via the `Disposer`. You only have to know how much parameters are given to the callback function, and choose `connect0()`, `connect1()` etc. When the `Disposer` is disposed, the signal-connections are released (removed) too.
+Flambe does not know the concept of event listeners but uses an own implementation of signals. You can 'connect' signals yourself, but these are not automatically disposed.
+Therefore you should always add a `Disposer` instance to the owner of the `Component` class, and connect the signals via the `Disposer`. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions. When the `Disposer` is disposed, the signal-connections are released (removed) too.
 If you want to remove signals manually, the `connect` functions return an `SignalConnection`, which is disposable.
-</p>
 ### Listen to stage resize
 <strong>Manually connect and dispose</strong>
 ```js
