@@ -26,4 +26,4 @@ System.stage.width._
 System.stage.height._
 
 ```
-This is possible thanks to `Value&lt;Float&gt;`, generics in Haxe are great!
+This is possible thanks to `Value<Float>`, generics in Haxe are great!
