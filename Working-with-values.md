@@ -1,9 +1,9 @@
 #### Understanding AnimatedFloats (x, y, rotation etc..)
 
-<p>Why does <code style='display:inline;padding:0'>movieclip.x = 10</code> does not work? Because of animated floats.
-Many properties in Flambe are AnimatedFloats. Using animateTo() on an AnimatedFloat value makes it dead simple to say, spin a sprite or fade out a sound. 
+Why does `movieclip.x = 10` does not work? Because of animated floats.
+Many properties in Flambe are `AnimatedFloat`s. Using `animateTo()` on an `AnimatedFloat` value makes it dead simple to say, spin a sprite or fade out a sound. 
 To change the actual value, you should use the underscore.
-</p>
+
 ### direct set value
 ```js
 movieclip.x._ = 10; 
@@ -26,4 +26,4 @@ System.stage.width._
 System.stage.height._
 
 ```
-This is possible thanks to Value&lt;Float&gt;, generics in Haxe are great!
+This is possible thanks to `Value&lt;Float&gt;`, generics in Haxe are great!
