@@ -1,8 +1,8 @@
 Flambe has very smart concept of working with assets, if you understand it allows you to quickly change add or replace assets.
 ## Assetpacks
 You should put all your assets inside your _projectfolder/assets_. 
-Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. So if you want to load assets later on, use a different folder (assetpack). If you want to exclude file under some conditions, you also have to use other assetpacks so organize your folder wisely.
-When you have loaded an assetpack, all assets in it are instantly available which is pretty nice.
+Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. In the default flashdevelop project, you have one assetpack called "global", If you want to load assets later on, create a different folder (assetpack). 
+When you have loaded an assetpack, all files in it are instantly available which is pretty nice. If you want to exclude file under some conditions, you also have to use other assetpacks so organize your folder wisely.
 <br/><br/>
 Inside the assetpack, you can dump images/sounds and other files. 
 Anything that is dumped in your assetpack folder, is included when you load it. 
