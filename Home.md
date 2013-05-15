@@ -15,6 +15,8 @@ This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 
 (restart computer after install, then GOTO step 2)
 </td>
+</tr>
+<tr>
 
 <td valign=top>
 <img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>
