@@ -8,9 +8,9 @@ This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 <h4>Install these programs:</h4>
 <a href="http://www.flashdevelop.org/"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/8/87/FlashDevelop_4_Logo.png/100px-FlashDevelop_4_Logo.png" align="left"  height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://www.flashdevelop.org/>FlashDevelop</a>
 <br clear="both"/><br>
-<a href="http://haxe.org/download"><img src="http://www.davidarno.org/wp-content/uploads/2011/11/haxe.png" align="left" height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe</a> (admin should install)
+<a href="http://haxe.org/download"><img src="http://www.davidarno.org/wp-content/uploads/2011/11/haxe.png" align="left" height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe</a><br><small>(admin should install)</small>
 <br clear="both"/><br>
-<a href="http://www.python.org/download/releases/3.3.0/"><img src="http://www.php2s.com/wp-content/uploads/2012/06/python-logo-official.png" align="left"  height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://www.python.org/download/releases/3.3.0/>Python</a>
+<a href="http://www.python.org/download/releases/3.3.0/"><img src="http://www.startwebdevelopment.com/wp-content/uploads/2013/04/python-logo.png" align="left"  height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://www.python.org/download/releases/3.3.0/>Python</a>
 <br clear="both"/>
 
 (restart computer after install, then GOTO step 2)
