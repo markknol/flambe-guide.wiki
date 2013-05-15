@@ -6,7 +6,7 @@ You can nest Entities inside an Entity (`addChild`-function) but you can also ad
 Components are bits of data and logic that can be added to entities. Every component has 4 important functions: `onAdded()`, `onUpdate(dt:Float)`, `onRemoved()`, `dispose()`. 
 ### Game timer is in every component
 The `onUpdate`-function is called when this component receives a 'game' update, with delta time (The time elapsed since the last 'frame'). Flambe is framerate independent, but targeted at 60 FPS (frames per second). All animation/coded motion should be based on time, not frames.
-To be clear, there is no ENTER_FRAME event.
+For Flash-users, there is no ENTER_FRAME event.
 ### Destruction
 This dispose function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
 ### Add a colored box inside a component class
