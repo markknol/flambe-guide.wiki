@@ -28,12 +28,15 @@ haxelib install Flambe
 haxelib run flambe setup
 
 ```
-If both command lines runned successful, <br>you could choose to use Flambe source from a custom folder:
+<h4>Flambe in custom folder</h4>
+If both command lines runned successfully, <br>you could choose to use Flambe source from a custom folder using this command. 
 ```js
 haxelib dev flambe "PATH_TO\flambe_source\src"
-
 ```
-
+FlashDevelop users tip: if you have the flambe installation in your project, use this pre-build command in your project settings:
+```js
+haxelib dev flambe "$(ProjectDir)/flambe_source/src"
+```
 </td>
 </tr></table>
 For optimal fun, install/try all [[External stuff]].
