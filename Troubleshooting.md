@@ -8,3 +8,5 @@ Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles,
     'NoneType' object has no attribute 'ant_glob'
 You probably have an invalid source folder defined. Usually happens when deleting source folders from outside of Flash Develop.
 
+    AttributeError: 'str' object has no attribute 'name'
+For some reason when you compile in 'release'-mode, you get this error randomly. Try compiling again (and again), or use the 'debug' version. This is a [known bug](https://github.com/aduros/flambe/issues/67) in the build script.
