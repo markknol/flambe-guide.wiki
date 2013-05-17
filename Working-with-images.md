@@ -1,5 +1,5 @@
 ### Show image from assetpack
-To show an image, you need a `ImageSprite` or `PatternSprite` and a `Texture`. You can get textures out of an [[assetpack|Working with assets]]. You don't need to mention a file-extension, Flambe will find out for you. That makes swapping from jpg to png very easy. Maximum size for images is 1024x1024, otherwise you can get performance issues! If you need bigger images, break them into peaces. 
+To show an image, you need a `ImageSprite` or `PatternSprite` and a `Texture`. You can get textures out of an [[assetpack|Working with assets]]. You don't need to mention a file-extension, Flambe will find out for you. That makes swapping from jpg to png very easy. Maximum size for images is 1024x1024, otherwise you can get performance issues! If you need bigger images, break them into pieces. 
 ```js
 var myImage = new ImageSprite(pack.getTexture("myImage"));
 System.root.addChild(new Entity.add(myImage)); // add on top of stage
