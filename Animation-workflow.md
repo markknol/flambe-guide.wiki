@@ -24,7 +24,7 @@ var entity = new Entity().add(moviePlayer); // add the MoviePlayer-component to 
 
 System.root.addChild(entity); // add on top of stage;
 ```
-For demo's with implemented animations, check the official [Flambe demos](https://github.com/aduros/flambe-demos/) (for example "monster" or "horses").
+For demo's with implemented animations, check the official [Flambe demos](https://github.com/aduros/flambe-demos/) (for example "monster" or "horses").  
 More information on loading (external) assets and assetpacks, read [[Working with assets]].
 
 
