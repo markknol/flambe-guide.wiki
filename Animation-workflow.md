@@ -24,8 +24,8 @@ var entity = new Entity().add(moviePlayer); // add the MoviePlayer-component to 
 
 System.root.addChild(entity); // add on top of stage;
 ```
-For demo's with implemented animations, check the official [Flambe demos](https://github.com/aduros/flambe-demos/) (for example "monster" or "horses").  
-More information on loading (external) assets and assetpacks, read [[Working with assets]].
+* For demo's with implemented animations, check the official [Flambe demos](https://github.com/aduros/flambe-demos/) (for example "monster" or "horses").  
+* More information on loading (external) assets and assetpacks, read [[Working with assets]].
 
 
 A `MoviePlayer` is a convenient controller to play through multiple different movies. Designed for characters and objects that have a separate Flump symbol for each of their animations, and need to switch between them. The played movies will be added to a new child entity of the owner.
