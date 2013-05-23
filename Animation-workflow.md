@@ -4,7 +4,7 @@ Download Flump here: http://threerings.github.io/flump/
 Read the manual: https://github.com/threerings/flump/blob/master/README.md
 
 ## Use Flump exported animations in Flambe
-To play an animation, you need a `MoviePlayer`. The `MoviePlayer` needs a `Library`, that is a an exported Flump library containing movies and bitmaps. You need to place the Flump exported directory (library) into your _/assets_ folder.
+To play an animation, you need a `MoviePlayer`. The `MoviePlayer` needs a `Library`, that is a an exported Flump library containing movies and bitmaps. You need to place the Flump exported directory (library) into a assetpack inside your _/assets_ folder.
 
 Imaging the following setup. A assetpack called "bootstrap", and the flump exported directory called "animations". In your .fla you have created a symbol in your library with _actionscript linkage class_ called "MyAnimation". This is how the folder structure should look:
 ```
