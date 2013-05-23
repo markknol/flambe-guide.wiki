@@ -1,6 +1,32 @@
 ## Tools
 Flambe works very close with Flash IDE in combination with Flump. <br>
 Download Flump here: http://threerings.github.io/flump/
+Read the manual: https://github.com/threerings/flump/blob/master/README.md
+
+## Use Flump exported animations in Flambe
+To play an animation, you need a `MoviePlayer`. The `MoviePlayer` needs a `Library`, that is a an exported Flump library containing movies and bitmaps. You need to place the Flump exported directory (library) into your _/assets_ folder.
+
+Imaging the following setup. A assetpack called "bootstrap", and the flump exported directory called "animations". In your .fla you have created a symbol in your library with _actionscript linkage class_ called "MyAnimation". This is how the folder structure should look:
+```
+/assets/
+/assets/bootstrap/
+/assets/bootstrap/animations/
+/assets/bootstrap/animations/atlas0.png
+/assets/bootstrap/animations/atlas1.png
+/assets/bootstrap/animations/library.json
+```
+Then, you need this code to create and display your animation.
+```js
+var library = new Library(pack, "animations"); // pack references to an already loaded assetpack 'bootstrap'.
+var moviePlayer:MoviePlayer = new MoviePlayer(library);
+moviePlayer.loop('MyAnimation'); // start looping the animation with linkage name "MyAnimation"
+var entity = new Entity().add(moviePlayer); // add the MoviePlayer-component to the Entity
+
+System.root.addChild(entity); // add on top of stage;
+```
+More information on loading (external) assets and assetpacks, read [[Working with assets]].
+
+A `MoviePlayer` is a convenient controller to play through multiple different movies. Designed for characters and objects that have a separate Flump symbol for each of their animations, and need to switch between them. The played movies will be added to a new child entity of the owner.
 
 ## Get nested child of flash movie
 <div>
