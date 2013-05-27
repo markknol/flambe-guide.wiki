@@ -4,7 +4,7 @@ Flambe does not know the concept of event listeners but uses an own implementati
 ```js
 System.stage.resize.connect(onResize);
 ```
-### create own signal
+### Create own signal
 <strong>Listen to stage resize signal</strong>
 ```js
 // create signal (which dispatches one string).
