@@ -1,5 +1,5 @@
 Flambe does not know the concept of event listeners but uses an own implementation of signals.
-### Listen to stage resize
+### Using Signals
 You can listen to a signal using the `connect`-function.  
 <strong>Listen to stage resize signal</strong>
 ```js
