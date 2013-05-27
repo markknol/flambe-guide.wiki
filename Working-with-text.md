@@ -25,4 +25,7 @@ var myTextField:TextSprite = new TextSprite(font, "Hello world!");
 owner.addChild(new Entity().add(myTextField));
 
 ``` 
+##### Test font: Arial 18px
+dump.stroep.nl/BMFont_Arial.zip
+
 If you add padding in the export function, you can decorate the outputted png file in Photoshop with colors/effects/gradients.
