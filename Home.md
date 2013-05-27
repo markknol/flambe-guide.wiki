@@ -46,3 +46,4 @@ For optimal fun, install/try all [[External stuff]].
 Project & sourcecode: <a>https://github.com/aduros/flambe</a><br>
 Official Wiki: <a>https://github.com/aduros/flambe/wiki</a><br>
 Flambe forum : <a>https://groups.google.com/forum/#!forum/flambe</a>
+Flambe demos: <a>https://github.com/aduros/flambe-demos/</a><br>
