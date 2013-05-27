@@ -3,7 +3,12 @@ Flambe mostly uses <a href="http://en.wikipedia.org/wiki/Composition_over_inheri
 ### Entities
 You can nest Entities inside an Entity (`addChild`-function) but you can also add Components (`add`-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
 ### Components
-Components are bits of data and logic that can be added to entities. Every component has 4 important functions: `onAdded()`, `onUpdate(dt:Float)`, `onRemoved()`, `dispose()`. 
+Components are bits of data and logic that can be added to entities. Every component has 4 important functions: 
+* `onAdded()` Called after this component has been added to an entity. `owner` is available after being added.  
+* `onUpdate(dt:Float)` Called when this component receives a game update.  
+* `onRemoved()` Called just before this component has been removed from its entity. 
+* `dispose()` Removes this component from its owning entity.  
+
 ### Game timer is in every component
 The `onUpdate`-function is called when this component receives a 'game' update, with delta time (The time elapsed since the last 'frame'). Flambe is framerate independent, but targeted at 60 FPS (frames per second). All animation/coded motion should be based on time, not frames.
 For Flash-users, there is no ENTER_FRAME event.
