@@ -1,7 +1,7 @@
 ### Writing messages to the console 
 You can use `trace()`. 
 
-In FlashDevelop you can add breakpoints by clicking on the left side of a number and choose 'test project' (blue play-button in top bar).  
+In FlashDevelop you can add breakpoints by clicking on the left side of a linenumber in the editor and choose 'test project' (blue play-button in top bar).  
 
 For HTML-target, this is send to the console.log of your browser 
 For Flash-target inside flashdevelop's output window.
