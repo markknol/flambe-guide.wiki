@@ -1,8 +1,8 @@
 Flambe does not know the concept of event listeners but uses an own implementation of signals.
-### Using Signals
+### Listening to signals
 You can listen to a signal using the `connect`-function.  
-<strong>Listen to stage resize signal</strong>
 ```js
+// System.stage.resize is a Signal, listen to it.
 System.stage.resize.connect(onResize);
 ```
 ### Create own signal
