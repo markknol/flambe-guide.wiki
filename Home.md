@@ -24,7 +24,7 @@ This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 
 <h4>Open commandline / powershell:</h4>
 ```js
-haxelib install Flambe
+haxelib install flambe
 haxelib run flambe setup
 
 ```
