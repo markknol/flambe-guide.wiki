@@ -4,6 +4,11 @@ You can listen to a signal using the `connect`-function.
 ```js
 // System.stage.resize is a Signal, listen to it.
 System.stage.resize.connect(onResize);
+
+private function onResize()
+{
+   trace('stage has just resized!')
+}
 ```
 ### Create own signal
 <strong>Listen to stage resize signal</strong>
