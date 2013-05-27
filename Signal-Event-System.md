@@ -1,15 +1,30 @@
-Flambe does not know the concept of event listeners but uses an own implementation of signals. You can 'connect' signals yourself, but these are not automatically disposed.
+Flambe does not know the concept of event listeners but uses an own implementation of signals.
+### Listen to stage resize
+<strong>Listen to stage resize signal</strong>
+```js
+System.stage.resize.connect(onResize);
+```
+### create own signal
+<strong>Listen to stage resize signal</strong>
+```js
+// create signal (which dispatches one string).
+public var messageSignal:Signal1<String> = new Signal1<String>(); 
+
+// add listener
+messageSignal.connect(onMessage);
+private function onMessage(value:String)
+{
+   trace(value); 
+}
+
+// dispatch
+signal.emit("hello"); // dispatch 
+```
+## Dispose signals
+ You can 'connect' signals yourself, but these are not automatically disposed.
 Therefore you should always add a `Disposer` instance to the owner of the `Component` class, and connect the signals via the `Disposer`. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions. When the `Disposer` is disposed, the signal-connections are released (removed) too.
 If you want to remove signals manually, the `connect` functions return an `SignalConnection`, which is disposable.
-### Listen to stage resize
-<strong>Manually connect and dispose</strong>
-```js
 
-var resizeConnection:SignalConnection = System.stage.resize.connect(onResize);
-// .. later in your class
-resizeConnection.dispose();
-
-```
 <strong>Using a Disposer instance</strong>
 ```js
 
