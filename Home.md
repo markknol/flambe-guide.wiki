@@ -39,7 +39,8 @@ haxelib dev flambe "$(ProjectDir)/flambe_source/src"
 ```
 </td>
 </tr></table>
-For optimal fun, install/try all [[External stuff]].
+For optimal fun, install/try all [[External stuff]].  
+Trouble with installation? Check [[Troubleshooting]].
 
 ## Official flambe resources
 
