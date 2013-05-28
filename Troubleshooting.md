@@ -12,5 +12,4 @@ You probably have an invalid source folder defined. Usually happens when deletin
 For some reason when you compile in 'release'-mode, you get this error randomly. Try compiling again (and again), or use the 'debug' version. This is a [known bug](https://github.com/aduros/flambe/issues/67) in the build script.
 
      'FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Projects\\MyGame\\..\\bin\\waf'
-Build halted with errors.
-You probably have an invalid path to Flambe. If you used `flambe dev`, double check the source path (should be `haxelib dev flambe "PATH_TO\flambe_source\src"` (don't forget the _src_ in the path). 
+You probably have an invalid path to the Flambe source folder. If you used `flambe dev`, double check the source path (should be `haxelib dev flambe "PATH_TO\flambe_source\src"` (don't forget the _src_ in the path). 
