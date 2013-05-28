@@ -6,6 +6,7 @@ Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles,
 
 ### Compiler errors 
 **Build halted with errors?**
+
      'NoneType' object has no attribute 'ant_glob'
 You probably have an invalid source folder defined. Usually happens when deleting source folders from outside of Flash Develop.
 
