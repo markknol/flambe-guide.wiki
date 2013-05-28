@@ -1,4 +1,4 @@
-This unofficial guide for [Flambe](https://github.com/aduros/flambe).
+**Unofficial documentation guide for [Flambe](https://github.com/aduros/flambe).**
 
 ### Installation
 <table width="100%">
