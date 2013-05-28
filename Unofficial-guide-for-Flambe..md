@@ -1,5 +1,3 @@
-This unofficial guide for [Flambe](https://github.com/aduros/flambe).
-
 ### Installation
 <table width="100%">
 <tr>
