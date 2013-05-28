@@ -18,7 +18,6 @@ This unofficial guide for [Flambe](https://github.com/aduros/flambe).
 </td>
 </tr>
 <tr>
-
 <td valign=top>
 <img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>
 <h3>2. Install Flambe: </h3>
@@ -29,6 +28,10 @@ haxelib install flambe
 haxelib run flambe setup
 
 ```
+</td>
+</tr>
+<tr>
+<td valign=top>
 <h4>Flambe in custom folder</h4>
 If both command lines runned successfully, <br>you could choose to use Flambe source from a custom folder using this command. 
 ```js
