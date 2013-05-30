@@ -23,6 +23,7 @@ var manifest = new Manifest();
   });
 ```
 ## Get the image dimensions
+This returns the original unscaled width/height of the image.
 ```js
 var myLogo = new ImageSprite(pack.getTexture("logo"));
 trace( myLogo.getNaturalWidth() );  // width
