@@ -8,6 +8,7 @@
   * [[Working with sound]]
 * [[Working with text]]
 * [[Working with values]]
+* [[Touch mouse keyboard|Interaction]]
 * [[Classes Types Casting in Haxe]]
 * [[Conditional compilation]]
 * [[Debugging]]
