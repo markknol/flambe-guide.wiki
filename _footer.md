@@ -1,1 +1,1 @@
-This unofficial guide for [Flambe](https://github.com/aduros/flambe) is written by [Mark Knol](http://blog.stroep.nl/) Code examples are targetted to version 2.2. It may contain outdated information. I'm looking for help to make this documentation complete, contact me!
+This unofficial guide for [Flambe](https://github.com/aduros/flambe) is written by [Mark Knol](http://blog.stroep.nl/) Code examples are targetted to Flambe version 2.2. It may contain outdated information. I'm looking for help to make this documentation complete, contact me!
