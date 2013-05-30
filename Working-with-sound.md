@@ -7,7 +7,7 @@ pack.getSound("mySound").play();
 > Make sure you've also installed [LAME MP3 encoder](http://manual.audacityteam.org/o/man/faq_installation_and_plug_ins.html#lame) and the [FFmpeg import/export library](http://manual.audacityteam.org/index.php?title=FAQ:Installation_and_Plug-Ins#installffmpeg).
 
 ## Controlling playback
-The `play()` and `loop()` of a `Sound` instance returns a `Playback` instance. You can use it to manipulate the volume, get the duration or pause,play and stop the sound.
+The `play()` and `loop()` of a `Sound` instance returns a `Playback` instance. You can use it to manipulate the volume, get the duration or pause, play and stop the sound.
 ```js
 var mySoundPlayback:PlayBack = pack.getSound("mySound").play(); // play a sound
 ```
