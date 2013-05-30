@@ -9,10 +9,10 @@ pack.getSound("mySound").play();
 ## Controlling playback
 The `play()` and `loop()` of a `Sound` instance returns a `Playback` instance. You can use it to manipulate the volume, get the duration or pause, play and stop the sound.
 ```js
-var mySoundPlayback:PlayBack = pack.getSound("mySound").play(); // play a sound
+var myPlayback:PlayBack = pack.getSound("mySound").play(); // play a sound
 ```
 ```js
-var mySoundPlayback:PlayBack = pack.getSound("mySound").loop(); // loop a sound
+var myPlayback:PlayBack = pack.getSound("mySound").loop(); // loop a sound
 ```
 ### Alter sample volume
 Volume values are from 0-1. 
@@ -20,16 +20,16 @@ Volume values are from 0-1.
 // directly set volume when you start the sound to half volume (0.5)
 pack.getSound("mySound").play(0.5);
 // .. or set the volume afterwards
-mySoundPlayback.volume._ = 0.5; // set volume to half volume
+myPlayback.volume._ = 0.5; // set volume to half volume
 // .. or fade the sound in one second to half volume
-mySoundPlayback.volume.animateTo(0.5, 1); 
+myPlayback.volume.animateTo(0.5, 1); 
 ```
 To understand the animate and underscore syntax, read [[Working with values]].
 
 ### Pause/play/stop
 ```js
-mySoundPlayback.paused = true; // set to pause
-mySoundPlayback.dispose(); // stop sound and remove
+myPlayback.paused = true; // set to pause
+myPlayback.dispose(); // stop sound and remove
 ```
 
 ## Global volume
