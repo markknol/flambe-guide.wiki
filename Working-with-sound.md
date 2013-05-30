@@ -1,5 +1,5 @@
 ## Play a sound
-To play a cross-platform sound, you need to save/encode your sound to different extensions (like this: mySound.m4a, mySound.mp3, mySound.ogg). When grabbing the sound out of the assetpack, you don't need to add the extension, Flambe will use the right sound for the right platform. More on loading (external) assets, read [[Working with assets]]. 
+To play a cross-platform sound, you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the assetpack, you don't need to add the extension, Flambe will use the right sound for the right platform. More on loading (external) assets, read [[Working with assets]]. 
 ```js
 pack.getSound("mySound").play();
 ```
@@ -9,10 +9,10 @@ pack.getSound("mySound").play();
 ## Controlling playback
 The `play()` and `loop()` of a `Sound` instance returns a `Playback` instance. You can use it to manipulate the volume, get the duration or pause,play and stop the sound.
 ```js
-var mySoundPlayback:SoundPlayBack = pack.getSound("mySound").play(); // play a sound
+var mySoundPlayback:PlayBack = pack.getSound("mySound").play(); // play a sound
 ```
 ```js
-var mySoundPlayback:SoundPlayBack = pack.getSound("mySound").loop(); // loop a sound
+var mySoundPlayback:PlayBack = pack.getSound("mySound").loop(); // loop a sound
 ```
 ### Alter sample volume
 Volume values are from 0-1. 
