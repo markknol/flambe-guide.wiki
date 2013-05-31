@@ -41,5 +41,6 @@ System.volume.animateTo(0.5, 1); // fade global volume to half volume (0.5) in 1
 ```
 
 ## Support
+* You need to test where sound is actually playing. If it works in Flash, does not automatically mean it works in the HTML version. Your as good as safe when you encode to all given extensions, then it's up to the browser to support playing that sounds.
 * Not all Android devices seems to play sound. On slow/older android devices sound are laggy or don't play instantly which could cause timing issues.
 * On iOS5 (like iphone4) sound require user input. This is not build in Flambe, so it won't work. On higher versions sounds seems to work very good.
