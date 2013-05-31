@@ -24,7 +24,7 @@ myPlayback.volume._ = 0.5; // set volume to half volume
 // .. or fade the sound in one second to half volume
 myPlayback.volume.animateTo(0.5, 1); 
 ```
-To understand the animate and underscore syntax, read [[Working with values]].
+> To understand the animate and underscore syntax, read [[Working with values]].
 
 ### Pause/play/stop
 ```js
