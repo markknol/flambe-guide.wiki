@@ -21,7 +21,7 @@ var myTextField:TextSprite = new TextSprite(font, "Hello world!");
 owner.addChild(new Entity().add(myTextField));
 
 ``` 
-#### Test font
+#### In need of a dummy font? 
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
 ### Creative with bitmapfonts
