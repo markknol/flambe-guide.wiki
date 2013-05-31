@@ -20,11 +20,12 @@ var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
 System.root.addChild(new Entity().add(mySprite));
 ```
 ### Nesting
+This is a example to illustrate how to nest two Sprites. 
 ```js
-var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
+var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100); // blue square
 System.root.addChild(new Entity().add(mySprite));
 
-var myNestedSprite:FillSprite = new FillSprite(0x5a5a5a, 40, 40);
+var myNestedSprite:FillSprite = new FillSprite(0xefbf74, 40, 40); // orange square
 mySprite.owner.addChild(new Entity().add(myNestedSprite));
 ```
 ### Loop through components of an Entity
