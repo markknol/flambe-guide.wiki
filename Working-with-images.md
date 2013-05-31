@@ -21,6 +21,8 @@ var manifest = new Manifest();
 	System.root.addChild(new Entity.add(myLogo)); // add logo on top of stage
 	System.root.addChild(new Entity.add(myProfilePicture)); // add profile picture on top of stage
   });
+
+> More information on loading (external) assets and assetpacks, read [[Working with assets]].
 ```
 ## Get the image dimensions
 This returns the original unscaled width/height of the image.
@@ -44,5 +46,3 @@ myLogo.scaleY._ = myLogo.scaleX._; // scale uniform
 ```
 ## Restrictions
 Maximum size for images is <strong>1024x1024</strong>, otherwise you can get performance issues! If you need bigger images, split them into tiles/peaces.
-
-More information on loading (external) assets and assetpacks, read [[Working with assets]].
