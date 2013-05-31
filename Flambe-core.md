@@ -68,7 +68,7 @@ class MyGame
    }
 }
 ```
-The fun part of this, is that you can swap Sprite with any other Sprite (like FillSprite, ImageSprite etc..) The `entity.get(Sprite)` still returns a sprite. That allows you to create loose assumptions, which gives some flexibility.
+The fun part of this, is that you can swap the actual Sprite with any other Sprite (like FillSprite, ImageSprite etc..). If you still use `entity.get(Sprite)`, it returns that sprite. That allows you to create loose assumptions, which gives some flexibility.
 
 ### Get the entity within a component class
 You can grab the owner of the component, this is the Entity. The owner is available in the `onAdded`- function, not in the constructor.
