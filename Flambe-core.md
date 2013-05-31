@@ -14,12 +14,19 @@ The `onUpdate`-function is called when this component receives a 'game' update, 
 ### Destruction
 This dispose function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
 ### Add a colored box inside a component class
+This is a example to illustrate how to add a entity to the root, with a visual component that displays a blue square of 100x100px.
 ```js
-var backgroundFill:FillSprite = new FillSprite(0x154d79, System.stage.width, System.stage.height);
-owner.addChild(new Entity().add(backgroundFill));
-
+var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
+System.root.addChild(new Entity().add(mySprite));
 ```
+### Nesting
+```js
+var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
+System.root.addChild(new Entity().add(mySprite));
 
+var myNestedSprite:FillSprite = new FillSprite(0x5a5a5a, 40, 40);
+mySprite.owner.addChild(new Entity().add(myNestedSprite));
+```
 ### Loop through components of an Entity
 To iterate over the hierarchy, use the `parent`, `firstChild`, `next` and `firstComponent` fields. For example:
 ```js
