@@ -28,4 +28,4 @@ If you are using FlashDevelop, in the top of the bar there is a 'debug/release' 
    private var _debug:Bool = false;
 #end
 ```
-» More debugging topics can be found here: [[Debugging]].
+> More debugging topics can be found here: [[Debugging]].
