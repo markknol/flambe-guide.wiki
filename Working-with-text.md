@@ -2,22 +2,18 @@ Working with text is different, you can only use bitmap fonts, and you should cr
 ### 1. Convert font to bitmap font
 You need this tool: <a>http://www.angelcode.com/products/bmfont/</a>
 In BMFont, use these settings:
-<ul>
-<li>_File_ → _Font settings_</li>
-	<ul>
-	<li>Choose font</li>
-	<li>Choose size </li>
-	<li>Render from TrueType outline _(if you want smooth fonts)_</li>
-	</ul>
-<li>_File_ → _Export settings_</li>
-	<ul>
-	<li>Bit depth: 32</li>
-	<li>Preset: black text with alpha</li>
-	<li>Font descriptor: Text</li>
-	<li>Texture: Png</li>
-	</ul>
-<li>_Save font as.._ Put in your project under `assets/global/myFontName.fnt` folder</li>
-</ul>
+* _File_ → _Font settings_
+ * Choose font
+ * Choose size 
+ * Render from TrueType outline _(if you want smooth fonts)_
+* _File_ → _Export settings_
+  * Bit depth: 32
+  * Preset: black text with alpha
+  * Font descriptor: Text
+  * Texture: Png
+* _File_ → _Save bitmap font as.._ 
+  * Put in your Flambe project under `./assets/global/myFontName.fnt` folder
+
 ### 2. Use font with code
 ```js
 var font = new Font(pack, "myFontName");
