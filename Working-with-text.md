@@ -3,20 +3,20 @@ Working with text is different, you can only use bitmap fonts, and you should cr
 You need this tool: <a>http://www.angelcode.com/products/bmfont/</a>
 In BMFont, use these settings:
 <ul>
-<li>file > Font settings</li>
+<li>_File_ → _Font settings_</li>
 	<ul>
 	<li>Choose font</li>
-	<li>Choose size</li>
+	<li>Choose size </li>
 	<li>Render from TrueType outline _(if you want smooth fonts)_</li>
 	</ul>
-<li>file > Export settings</li>
+<li>_File_ → _Export settings_</li>
 	<ul>
 	<li>Bit depth: 32</li>
 	<li>Preset: black text with alpha</li>
 	<li>Font descriptor: Text</li>
 	<li>Texture: Png</li>
 	</ul>
-<li>Save font as.. Put in your project under `assets/global/myFontName.fnt` folder</li>
+<li>_Save font as.._ Put in your project under `assets/global/myFontName.fnt` folder</li>
 </ul>
 ### 2. Use font with code
 ```js
