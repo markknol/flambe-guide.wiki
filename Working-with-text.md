@@ -24,4 +24,5 @@ owner.addChild(new Entity().add(myTextField));
 #### Test font
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
-If you add padding in the export function, you can decorate the outputted png file in Photoshop with colors/effects/gradients.
+### Creative with bitmapfonts
+If you add some padding in the export function, you can decorate the outputted .png-file in Photoshop with some colors/effects/gradients. For example, Flambe does not natively support filters like a dropshadow. You can bake this inside your bitmap.
