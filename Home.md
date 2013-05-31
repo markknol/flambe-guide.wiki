@@ -5,7 +5,6 @@
 <tr>
 <td valign=top>
 <h3>1. Basic Haxe needs</h3>
-<h4>Install these programs:</h4>
 <table width="100%">
 <tr>
 <td>
