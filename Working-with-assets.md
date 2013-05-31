@@ -29,14 +29,14 @@ loader.get(function (pack) {
 ```js
 var texture = pack.getTexture("myImage"); // returns the texture of myImage.jpg or myImage.png from the assetpack
 ```
-» To show the actual image, read [[Working with images]].
+> To show the actual image, read [[Working with images]].
 
 ### Get a sound from assetpack
 Tou have to encode all image in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform, so no need to add an extension. 
 ```js
 var sound = pack.getSound("mySound");
 ```
-» To play the sound and control volume and playback, read [[Working with sound]].
+> To play the sound and control volume and playback, read [[Working with sound]].
 
 ### Grab other files from assetpack
 Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, getFile() just returns the file content as String.
