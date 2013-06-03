@@ -35,9 +35,9 @@ System.stage.orientation._ // Orientation
 
 ## Listen to change events
 ```js
-movieclip.x.changed.connect(function(value)
+movieclip.x.changed.connect(function(newValue, oldValue)
 {
-  trace("movieclip.x changed! " + value);
+  trace("movieclip.x changed! " + newValue);
 });
 ```
 This is possible thanks to `Value<Float>`, generics in Haxe are great!
