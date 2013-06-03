@@ -32,4 +32,12 @@ System.stage.height._
 System.hidden._ // Bool
 System.stage.orientation._ // Orientation
 ```
+
+## Listen to change events
+```js
+movieclip.x.changed.connect(function(value)
+{
+  trace("movieclip.x changed! " + value);
+});
+```
 This is possible thanks to `Value<Float>`, generics in Haxe are great!
