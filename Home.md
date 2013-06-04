@@ -12,15 +12,12 @@
 <h3><small><strong>STEP 2</strong></small> Flambe installation: </h3>
 <table width="100%">
 <tr>
-<td  valign=top><strong>Open commandline</strong>
+<td><strong>Open commandline</strong>
 ```js
 haxelib install flambe
 haxelib run flambe setup
-
 ```
-</td></tr><tr><td>
-<small>Thats it! You can use Flambe now!</small>
-</td></tr></table>
+</td></tr><tr><td><small>Thats it! You can use Flambe now!</small></td></tr></table>
 
 * For optimal fun, install/try all [[External stuff]].  
 * Want Flambe next to your project? [[Flambe in custom folder]].  
