@@ -43,9 +43,11 @@ haxelib dev flambe "$(ProjectDir)/flambe_source/src"
 For optimal fun, install/try all [[External stuff]].  
 Trouble with installation? Check [[Troubleshooting]].
 
-## Official flambe resources
+## Official Flambe resources
 
-Project & sourcecode: <a>https://github.com/aduros/flambe</a><br>
-Official Wiki: <a>https://github.com/aduros/flambe/wiki</a><br>
-Flambe forum : <a>https://groups.google.com/forum/#!forum/flambe</a><br>
-Flambe demo projects: <a>https://github.com/aduros/flambe-demos/</a><br>
+Project & source code: <a>https://github.com/aduros/flambe</a>  
+**More Flambe:** <a href="https://github.com/aduros/flambe/wiki"> Official Wiki</a> | 
+<a href="https://groups.google.com/forum/#!forum/flambe">Flambe forum</a> |
+<a href="https://github.com/aduros/flambe-demos/">Flambe demo projects</a> |
+<a href="https://github.com/aduros/flambe/wiki/Changes">Changelist</a><br>
+
