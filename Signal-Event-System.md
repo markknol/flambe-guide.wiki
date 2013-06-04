@@ -26,6 +26,11 @@ private function onMessage(value:String)
 // dispatch
 signal.emit("hello"); // dispatch 
 ```
+## One-shot connections
+Tells the connection to dispose itself after being used once.
+```
+signal.connect(function() {...}).once();
+```
 ## Dispose signals
  You can 'connect' signals yourself, but these are not automatically disposed.
 Therefore you should always add a `Disposer` instance to the owner of the `Component` class, and connect the signals via the `Disposer`. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions. When the `Disposer` is disposed, the signal-connections are released (removed) too.
