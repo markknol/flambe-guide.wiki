@@ -1,7 +1,4 @@
 **Unofficial documentation guide for [Flambe](https://github.com/aduros/flambe).**
-
-### Installation
-
 <h3><small><strong>STEP 1</strong></small> Program installation</h3>
 <table width="100%">
 <tr>
