@@ -9,7 +9,7 @@
 <tr><td colspan="3"><small>Restart computer after installation, continue to step 2.</small></td></tr>
 </table>
 <img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>
-<h3><small><strong>STEP 2</strong></small> Flambe installation: </h3>
+<h3><small><strong>STEP 2</strong></small> Flambe installation</h3>
 <table width="100%">
 <tr>
 <td><strong>Open commandline</strong>
