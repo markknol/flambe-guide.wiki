@@ -41,3 +41,5 @@ Note: in the latest version, movie is a [[Value&lt;MovieSprite&gt;|https://githu
 movie.getLayer("arm").get(MovieSprite)._.getLayer("hand").get(MovieSprite)._;
 ```
 </div>
+
+> Looking for a demo project with images? See <https://github.com/aduros/flambe-demos/tree/master/monster>
