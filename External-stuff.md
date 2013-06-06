@@ -11,7 +11,7 @@ BMFont
 _Links:_ <a href="http://www.angelcode.com/products/bmfont/">Download</a> | [[Working with text]]
 
 ### Particles: 
-_Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/particles">Demo</a> | 
+_Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/particles">Demo Flambe project</a> | 
 <a href="https://github.com/aduros/flambe-demos/tree/master/particles">MAC editor</a> |
 <a href="http://onebyonedesign.com/flash/particleeditor/">Online editor</a><br/>
 For the online editor, upzip the exported file in your assets folder.
@@ -19,6 +19,6 @@ For the online editor, upzip the exported file in your assets folder.
 ### Physics engine: 
 You can use all none rendering related features of Haxe NAPE.  
 Quick install `haxelib install nape`  
-_Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/physics">Demo</a> | 
+_Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/physics">Demo Flambe project</a> | 
 <a href="http://napephys.com/">NAPE website</a> |
 <a href="http://www.codeandweb.com/physicseditor/start-download">NAPE editor</a> <br/>
