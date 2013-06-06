@@ -26,3 +26,5 @@ owner.addChild(new Entity().add(myTextField));
 
 ### Creative with bitmapfonts
 If you add some padding in the export function, you can decorate the outputted .png-file in Photoshop with some colors/effects/gradients. For example, Flambe does not natively support filters like a dropshadow. You can bake this inside your bitmap.
+
+> Looking for a demo project with text? See <https://github.com/aduros/flambe-demos/tree/master/text>
