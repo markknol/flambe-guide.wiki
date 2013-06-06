@@ -6,9 +6,12 @@ _Links:_
 <a href="https://github.com/threerings/flump">Project</a> |
 <a href="https://github.com/threerings/flump/wiki">Wiki</a> 
 
-### Bitmap font tool: 
+### Font tools: 
 BMFont  
 _Links:_ <a href="http://www.angelcode.com/products/bmfont/">Download</a> | [[Working with text]]
+
+Font Builder  
+_Links:_ <a href="http://code.google.com/p/fontbuilder/downloads/list">Download</a>
 
 ### Particles: 
 _Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/particles">Demo Flambe project</a> | 
