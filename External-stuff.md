@@ -10,9 +10,6 @@ _Links:_
 BMFont  
 _Links:_ <a href="http://www.angelcode.com/products/bmfont/">Download</a> | [[Working with text]]
 
-Font Builder  
-_Links:_ <a href="http://code.google.com/p/fontbuilder/downloads/list">Download</a>
-
 ### Particles: 
 _Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/particles">Demo Flambe project</a> | 
 <a href="https://github.com/aduros/flambe-demos/tree/master/particles">MAC editor</a> |
