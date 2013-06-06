@@ -46,3 +46,5 @@ myLogo.scaleY._ = myLogo.scaleX._; // scale uniform
 ```
 ## Restrictions
 Maximum size for images is <strong>1024x1024</strong>, otherwise you can get performance issues! If you need bigger images, split them into tiles/peaces.
+
+> Looking for a demo project with images? See <https://github.com/aduros/flambe-demos/tree/master/dragging>
