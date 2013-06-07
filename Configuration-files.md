@@ -53,3 +53,4 @@ var myConfig:MessageBundle = MessageBundle.parse(pack.getFile("settings.ini"));
 trace(myConfig.get("game/name")); // output : My Game
 trace(myConfig.get("game/version")); // output : 3.1
 ```
+> Want multi-language configuration? Read [[Multi-language assets|Working-with-assets#multi-language-assetpacks]]
