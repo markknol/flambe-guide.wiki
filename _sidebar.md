@@ -8,6 +8,7 @@
   * [[Working with images]]
   * [[Working with sound]]
   * [[Working with text]]
+  * [[Configuration files]]
 * [[User Interaction|Touch mouse keyboard]]
 * [[Scenes & Transitions]]
 * [[Classes Types Casting in Haxe]]
