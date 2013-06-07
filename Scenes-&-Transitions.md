@@ -1,8 +1,9 @@
 In Flambe, you can create scenes (pages) very easy. 
 You need a `Director` and some `Scene`. A Scene is an component, you can add visual elements to it. The Director manages a stack of Entities. Only the front-most entity receives game updates. 
 
-This example code just illustrates how Scenes and transitions work, in real world you would extend a Scene or create some kind of Scene creator which adds the visual elements and maybe create some kind of scene manager for this. 
-If you run this code, you see a splash scene (yellow box), moving to the left and the home scene (purple box) directly slides in.
+This example code just illustrates how Scenes and transitions work, in real world you would extend a Scene or create some kind of Scene creator which adds the visual elements and maybe create some kind of scene manager for this.
+
+If you run this code, you see a splash scene (yellow box) moving to the left and transitioning to the home scene (purple box), which directly slides in.
 ```js
 static private var director:Director = new Director();
 
@@ -35,7 +36,7 @@ static private function goto(sceneEntity:Entity)
 	director.unwindToScene(sceneEntity, transition); 
 }
 ```
-Now, you could easily swap the `FillSprite` with an [[image|Working with images]] or a more complex scene with buttons or you can add your game entity in it.
+Now, you could easily swap the `FillSprite` with an [[image|Working with images]] or a more complex scene with buttons and [[animations|Animation-workflow]] ..and you can add your game entity in it, of course!
 
 If you feel creative, you can pass the transition as parameter and have different transitions per scene.
 
