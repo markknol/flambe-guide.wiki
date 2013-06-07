@@ -15,3 +15,11 @@ Debug messages only appear in a debug build.
 More info: <a>http://haxe.org/doc/cross/trace</a>
 #### Conditional compilation
 For debug purposes it could be very useful to use [[debug conditional compilation tags|Conditional-compilation#debug]].
+
+### Display the current framerate
+To check if your game still runs in 60 fps, you can use the `FpsDisplay`, which displays the current framerate. You need a [[font|Working with text]] to display it. 
+```js
+   var font:Font = new Font(pack, "myFont"); 
+   var fpsMeterEntity = new Entity().add(new TextSprite(font)).add(new FpsDisplay());
+   System.root.addChild(fpsMeterEntity);
+```
