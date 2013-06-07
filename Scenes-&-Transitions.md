@@ -39,6 +39,8 @@ Now, you could easily swap the `FillSprite` with an [[image|Working with images]
 
 If you feel creative, you can pass the transition as parameter and have different transitions per scene.
 
+> More information on [[Entities and Components|Flambe-core]]
+
 ### Basic transitions
 #### FadeTransition
 Fades the new scene in front of the old scene.
