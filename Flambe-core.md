@@ -1,5 +1,11 @@
 ### Structure Entities Displaylist
 Flambe mostly uses <a href="http://en.wikipedia.org/wiki/Composition_over_inheritance">composition over inheritance</a>. Flambe uses an entity/component system rather than sprawling inheritance hierarchies. The composition pattern also comes up repeatedly in other parts of Flambe's design. 
+
+### How does the entity-component system work?
+An entity is an object in a game. Entities don't do anything on their own, components are attached to them to add data and logic. Entities are also hierarchical -- they can have other entities as children. This hierarchy when combined with the Sprite component, delivers the familiar Flash-like scene graph, but with the flexibility of being able to add other types of components.
+
+Some components override each other if they have a common parent class. Adding a FillSprite to an entity for example will replace its ImageSprite. That's because they both extend Sprite. Since Sprite extends Component, anything that subclasses Sprite will share the "Sprite" namespace. Under the hood, this is implemented by giving a unique ID to each class that directly extends Component.
+
 ### Entities
 You can nest Entities inside an Entity (`addChild`-function) but you can also add Components (`add`-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
 ### Components
