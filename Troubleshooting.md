@@ -1,8 +1,8 @@
-### Never work locally (file:// .. )
-HTML version breaks with images when working offline, due browser sandbox: use webserver or map local using <a href="http://www.charlesproxy.com/download/">Charles Proxy</a>
+### Never work locally `file://`
+HTML version breaks when you work offline use images, the browser requires file parsing, which will throw a security error if loaded from `file://`. To properly test, you should load from a real web server. One way to do this is `python -m SimpleHTTPServer` then navigating to `localhost:8000/index.html`.
 
 ### Mobile performance problems with big images
-Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles, yes it runs, but makes mobile sloooowww + acting weird + crashes and stuff... No fun. Also double-check Flump's settings to limit to 1024.
+Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles, yes it runs, but makes mobile performance very slow with random crashes... No fun. Also double-check Flump's settings to limit to 1024 if you target HTML.
 
 ### Compiler errors 
 **Build halted with errors?**
