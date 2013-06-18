@@ -1,0 +1,21 @@
+## Displaying a preloader
+
+`System.loadAssetPack` returns a Promise. Its `progressChanged` signal can be listened on to show a
+progress bar:
+
+```js
+    var loader = System.loadAssetPack(Manifest.build("bootstrap"));
+    loader.progressChanged.connect(function () {
+        trace("Download progress: " + (loader.progress/loader.total));
+    });
+    loader.get(function (pack) {
+        // Download complete, use the pack to start the game
+    });
+```
+
+Take a look at [Space Date's
+preloader](https://github.com/aduros/space-date/blob/master/src/novella/PreloaderScene.hx) for an
+example of a simple progress bar. Many games will want to show images and sound in their preloader.
+In this case, create two asset packs, "bootstrap" and "main". "bootstrap" is loaded first and
+contains only the assets required to display the preloader, while "main" contains all the rest of
+the game's assets.
