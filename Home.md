@@ -23,7 +23,7 @@
 haxelib install flambe
 haxelib run flambe setup
 ```
-If you have FlashDevelop installed, the setup will ask to install a FlashDevelop project template for Flambe. This is highly recommended! On Mac and Linux, haxelib run must be run as root (sudo).
+<small>If you have FlashDevelop installed, the setup will ask to install a FlashDevelop project template for Flambe. This is highly recommended! <br>On Mac and Linux, haxelib run must be run as root (sudo).</small>
 </td>
 </tr>
 <tr>
