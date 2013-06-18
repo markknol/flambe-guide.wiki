@@ -1,5 +1,4 @@
 * [[Home / Installation|Home]]
-* [[Must read external links|Must read]]
 * Core
   * [[Flambe's core: Entity-Components|Flambe-core]]
   * [[Working with values]]
