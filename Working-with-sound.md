@@ -1,5 +1,7 @@
 ## Play a sound
-To play a cross-platform sound, you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the assetpack, you don't need to add the extension, Flambe will use the right sound for the right platform. For example, Flambe will try to load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded. More on loading (external) assets, read [[Working with assets]]. Once you have the asset pack, this will play the sound.
+To play a cross-platform sound, you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the assetpack, you don't need to add the extension, Flambe will use the right sound for the right platform. For example, Flambe will try to load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded. 
+
+More on loading (external) assets, read [[Working with assets]]. Once you have the asset pack, this will play the sound.
 ```js
 pack.getSound("mySound").play();
 ```
