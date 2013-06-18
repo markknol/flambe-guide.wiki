@@ -1,5 +1,6 @@
 ### Breakpoints
-In FlashDevelop you can add breakpoints by clicking on the left side of a linenumber in the editor and choose 'test project' (blue play-button in top bar).  
+In FlashDevelop you can add breakpoints by clicking on the left side of a linenumber in the editor and choose 'test project' (blue play-button in top bar).  Note that to debug from within
+FlashDevelop, your browser needs the Flash [debug player].
 
 <img src="http://help.stroep.nl/flambe/breakpoints.jpg" style="max-width:100%" />
 
@@ -23,3 +24,5 @@ To check if your game still runs in 60 fps, you can use the `FpsDisplay`, which 
    var fpsMeterEntity = new Entity().add(new TextSprite(font)).add(new FpsDisplay());
    System.root.addChild(fpsMeterEntity);
 ```
+
+[debug player]: http://www.adobe.com/support/flashplayer/downloads.html
