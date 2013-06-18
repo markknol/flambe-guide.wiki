@@ -16,6 +16,7 @@
   * [[Configuration files]]
 * Publish your game
   * [[Customizing the embed page]]
+  * [[Wafl]]
   * [[WebGL]]
   * [[Conditional compilation]]
 * Other
