@@ -37,4 +37,27 @@ movieclip.x.changed.connect(function(newValue, oldValue)
   trace("movieclip.x changed! " + newValue);
 });
 ```
-This is possible thanks to `Value<Float>`, generics in Haxe are great!
+### Animation and timing
+
+The classes in `flambe.script` provide a way to compose complex animations. The Script component can
+be added to an entity to give it some scripted behavior.
+
+```js
+    var script = new Script();
+
+    // First spin a sprite, and then fade out a sound
+    script.run(new Sequence([
+        new AnimateTo(someSprite.rotation, 360, 1),
+        new AnimateTo(somePlayback.volume, 0, 1),
+    ]));
+
+    // Call a function every two seconds
+    script.run(new Repeat(new Sequence([
+        new CallFunction(function () {
+            trace("Tick");
+        }),
+        new Delay(2),
+    ])));
+
+    entity.add(script);
+```
