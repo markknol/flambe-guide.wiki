@@ -1,6 +1,7 @@
 * [[Home / Installation|Home]]
 * [[Must read external links|Must read]]
 * [[Flambe's core: Structure Entities Displaylist|Flambe-core]]
+* [[Customizing the embed page and size]]
 * [[Working with values]]
 * [[Animation workflow]]
 * [[Signal Event System]]
