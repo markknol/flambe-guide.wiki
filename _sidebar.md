@@ -11,7 +11,7 @@
   * [[Working with text]]
   * [[Configuration files]]
 * Publish your game
-  * [[Customizing the embed page and size]]
+  * [[Customizing the embed page]]
   * [[WebGL]]
   * [[Conditional compilation]]
 * [[User Interaction|Touch mouse keyboard]]
