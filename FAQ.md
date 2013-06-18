@@ -1,8 +1,8 @@
-Frequently Asked Questions:
+### Frequently Asked Questions
 
 **How do I _____ using Flambe?**
 
-Check out the [[Cookbook]], which lists some common tasks and best practices. The code samples in
+Check out this documentation, which lists some common tasks and best practices. The code samples in
 the [demo repository] might also be helpful.
 
 **How does the entity-component system work?**
