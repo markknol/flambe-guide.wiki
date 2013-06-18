@@ -8,6 +8,7 @@
   * [[Working with images]]
   * [[Working with sound]]
   * [[Working with text]]
+  * [[Preloading assets]]
   * [[Configuration files]]
 * [[User Interaction|Touch mouse keyboard]]
 * [[Scenes & Transitions]]
