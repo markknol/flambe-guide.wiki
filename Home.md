@@ -58,10 +58,10 @@ to `localhost:8000/index.html`._
 ## Official Flambe resources
 
 Project & source code: <a>https://github.com/aduros/flambe</a>  
-**More Flambe:** <a href="https://github.com/aduros/flambe/wiki"> Official Wiki</a> | 
+**More Flambe:** 
 <a href="https://groups.google.com/forum/#!forum/flambe">Flambe forum</a> |
 <a href="https://github.com/aduros/flambe-demos/">Flambe demo projects</a> |
-<a href="https://github.com/aduros/flambe/wiki/Changes">Changelist</a><br>
+[[Changelog]]<br>
 
 
 [Haxe]: http://haxe.org/download
