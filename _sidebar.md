@@ -1,10 +1,14 @@
 * [[Home / Installation|Home]]
 * [[Must read external links|Must read]]
-* [[Flambe's core: Entity-Components|Flambe-core]]
-* [[Working with values]]
-* [[Animation workflow]]
-* [[Signal Event System]]
-* [[Working with assets]]
+* Core
+  * [[Flambe's core: Entity-Components|Flambe-core]]
+  * [[Working with values]]
+  * [[Animation workflow]]
+  * [[Signal Event System]] 
+  * [[User Interaction|Touch mouse keyboard]]
+  * [[Scenes & Transitions]]
+* Assets
+  * [[Working with assets]]
   * [[Preloading assets]]
   * [[Working with images]]
   * [[Working with sound]]
@@ -14,16 +18,15 @@
   * [[Customizing the embed page]]
   * [[WebGL]]
   * [[Conditional compilation]]
-* [[User Interaction|Touch mouse keyboard]]
-* [[Scenes & Transitions]]
-* [[Classes Types Casting in Haxe]]
-* [[Debugging]]
-* [[FlashBuilder]]
-* [[FAQ]]
+* Other
+  * [[Classes Types Casting in Haxe]]
+  * [[Debugging]]
+  * [[FlashBuilder]]
+* Help
+  * [[FAQ]]
   * [[Known issues limitations]]
   * [[Troubleshooting]]
 * More Flambe
   * [[Plugins, tools, external stuff|External stuff]]
   * <a href="https://aduros.com/flambe/api">API documentation</a>
   * <a href="https://groups.google.com/forum/#!forum/flambe">Forum</a>
-
