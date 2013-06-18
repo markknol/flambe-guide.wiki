@@ -9,11 +9,15 @@ _Links:_
 <a href="https://github.com/threerings/flump">Project</a> |
 <a href="https://github.com/threerings/flump/wiki">Wiki</a> 
 
+---
+
 ### Font tools: 
 BMFont  
 ![bmfont](https://f.cloud.github.com/assets/576184/668631/57904d2a-d81b-11e2-908a-1c3b5c0f9040.jpg)
 
 _Links:_ <a href="http://www.angelcode.com/products/bmfont/">Download</a> | [[Working with text]]
+
+---
 
 ### Particles: 
 ![particles](https://f.cloud.github.com/assets/576184/668634/7497ed56-d81b-11e2-8142-de6e397cb039.jpg)
@@ -22,6 +26,8 @@ _Links:_ <a href="https://github.com/aduros/flambe-demos/tree/master/particles">
 <a href="https://github.com/aduros/flambe-demos/tree/master/particles">MAC editor</a> |
 <a href="http://onebyonedesign.com/flash/particleeditor/">Online editor</a><br/>
 For the online editor, upzip the exported file in your assets folder.
+
+---
 
 ### Physics engine: 
 ![nape](https://f.cloud.github.com/assets/576184/668637/7ecfb56a-d81b-11e2-8716-16de904a8db1.jpg)
