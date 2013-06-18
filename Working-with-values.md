@@ -6,24 +6,21 @@ Why does `movieclip.x = 10` does not work? Because of AnimatedFloats, which exte
 Many properties in Flambe are `AnimatedFloat`s. Using `animateTo()` on an `AnimatedFloat` value makes it dead simple to say, spin a sprite or fade out a sound. 
 To change the actual value, you should use the underscore.
 
-### direct set value
+### Some examples
 ```js
-movieclip.x._ = 10; 
-```
-### animate to 10px (absolute)
-```js
+// Direct set value
+movieclip.x._ = 130;
+
+// animate to 10px (absolute) with easing
 movieclip.x.animateTo(10, 1, Ease.backInOut); 
-```
-### animate += 10px (relative)
-```js
+
+// animate += 10px (relative) with easing
 movieclip.x.animateBy(10, 1, Ease.backInOut); 
-```
-### Edit global volume
-```js
+
+// Edit global volume
 System.volume._ = 0.5;
-```
-### Get stage width/height
-```js
+
+// Get stage width/height
 System.stage.width._
 System.stage.height._
 ```
