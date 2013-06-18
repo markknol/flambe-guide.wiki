@@ -15,6 +15,9 @@ To have a clean <em>deploy/web</em> folder, you can safely remove it before a co
 > <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
 
 ### How to load an assetpack 
+A Manifest object lists assets and where they can be found. Typically `Manifest.build()` is used to
+create a Manifest from files in the project's assets directory, but they can also be dynamically
+constructed, to load assets from other sources over the web.
 ```js
 var loader = System.loadAssetPack(Manifest.build("foldername"));
 loader.progressChanged.connect(function () {
