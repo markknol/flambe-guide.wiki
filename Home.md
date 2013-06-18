@@ -1,4 +1,4 @@
-**Unofficial documentation guide for [Flambe](https://github.com/aduros/flambe).**
+<img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>**Unofficial documentation guide for [Flambe](https://github.com/aduros/flambe).**
 <h3><small><strong>STEP 1</strong></small> Program installation</h3>
 <table width="100%">
 <tr>
@@ -8,7 +8,6 @@
 <a href="http://www.python.org/download/releases/3.3.0/"><img src="http://www.startwebdevelopment.com/wp-content/uploads/2013/04/python-logo.png" align="left"  height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://www.python.org/download/releases/3.3.0/>Python</a></td></tr>
 <tr><td colspan="3"><small>Restart computer after installation, continue to step 2.</small></td></tr>
 </table>
-<img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>
 <h3><small><strong>STEP 2</strong></small> Flambe installation</h3>
 <table width="100%">
 <tr>
