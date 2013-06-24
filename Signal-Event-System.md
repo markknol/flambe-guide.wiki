@@ -8,7 +8,7 @@ System.stage.resize.connect(onResize);
 
 private function onResize()
 {
-   trace('stage has just resized!')
+   trace('stage has just resized!');
 }
 ```
 ### Create own signal
@@ -57,8 +57,8 @@ override public function onAdded():Void
 {
 	super.onAdded();
 	
-	// add Disposer instance to owner (Entity) 
-	owner.add(_disposer = new Disposer());
+        _disposer = owner.get(Disposer); // grab disposer out of entity
+	if (disposer== null) owner.add(_disposer = new Disposer()); // .. or add one when there is none
 	
 	// connect using Disposer, instead of 'System.pointer.down.connect(onPointerDown)'
 	_disposer.connect1(mySprite.pointerDown, onPointerDown);
@@ -66,10 +66,10 @@ override public function onAdded():Void
 }
 
 private function onPointerDown(event:PointerEvent):Void { 
-	trace('mouse+touch down');
+	trace('pointer down');
 }
 private function onPointerUp(event:PointerEvent):Void { 
-	trace('mouse+touch up');
+	trace('pointer  up');
 }
 
 override public function dispose():Void
