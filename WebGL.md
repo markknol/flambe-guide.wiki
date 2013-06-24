@@ -15,4 +15,4 @@ flambe_disable_webgl` in your wscript like this:
 ```
 
 You can even pass `flambe_disable_canvas`, if you want to save a few bytes and you're running in a
-controlled environment that you know supports WebGL/
+controlled environment that you know supports WebGL.
