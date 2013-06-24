@@ -10,8 +10,8 @@ Some components override each other if they have a common parent class. Adding a
 You can nest Entities inside an Entity (`addChild`-function) but you can also add Components (`add`-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
 ### Components
 Components are bits of data and logic that can be added to entities. Every component has 4 important functions: 
-* `onAdded()` Called after this component has been added to an entity. `owner` is available after being added.  
-* `onUpdate(dt:Float)` Called when this component receives a game update.  
+* `onAdded()` Called after this component has been added to an entity. `owner` is available after being added. The order of adding matters, in case you want to grab other components from the owner inside this function.
+* `onUpdate(deltaTime:Float)` Called when this component receives a game update.
 * `onRemoved()` Called just before this component has been removed from its entity. 
 * `dispose()` Removes this component from its owning entity.  
 
