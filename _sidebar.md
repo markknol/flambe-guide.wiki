@@ -21,6 +21,7 @@
 * Other
   * [[Classes Types Casting in Haxe]]
   * [[Debugging]]
+  * [[Overdraw visualizer]]
   * [[FlashBuilder]]
 * Help
   * [[FAQ]]
