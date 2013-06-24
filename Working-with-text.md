@@ -1,7 +1,9 @@
 Working with text is different, you can only use bitmap fonts, and you should create them yourself. For every font family, style or color you need a different font file. 
-### 1. Convert font to bitmap font
-You need this tool: <a>http://www.angelcode.com/products/bmfont/</a>
-In BMFont, use these settings:
+
+> See all supported apps that create BMfont formatted font files: [[Font tools|External-stuff#font-tools]]
+
+### 1. Convert font to bitmap font using BMfont tool
+In the BMFont-tool, use these settings:
 * _File_ → _Font settings_
  * Choose font
  * Choose size 
@@ -25,6 +27,6 @@ owner.addChild(new Entity().add(myTextField));
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
 ### Creative with bitmapfonts
-If you add some padding in the export function, you can decorate the outputted .png-file in Photoshop with some colors/effects/gradients. For example, Flambe does not natively support filters like a dropshadow. You can bake this inside your bitmap.
+If you add some padding in the export function, you can decorate the outputted .png-file in Photoshop with some colors/effects/gradients. For example, Flambe does not natively support filters like a shadows, glows or gradients. You can bake this inside your bitmap.
 
 > Looking for a demo project with text? See <https://github.com/aduros/flambe-demos/tree/master/text>
