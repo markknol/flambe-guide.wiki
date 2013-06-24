@@ -1,6 +1,6 @@
-For quickly running/debugging your projects in FlashBuilder follow these steps:
+For quickly running/debugging your projects in FlashDevelop follow these steps:
 
-Open the **wscript** file and limit the platforms to just flash. This as the added benefit of having a much faster compile.
+Open the **wscript** file and limit the platforms to just flash. This as the added benefit of having a much faster compile. Later you can simply re-add "html" if you want to test on mobile device.
 
     platforms = ["flash"]
 
@@ -18,6 +18,6 @@ Still in the project properties, go to the **output** tab and set **Test Project
 
     deploy/web/main-flash.swf
 
-Now when you try to debug your application, it will just build the flash version, kill any remaining flashplayer instances (freeing up the FlashBuilder debugger to debug your new instance) and run the new file.
+Now when you try to debug your application, it will just build the flash version, kill any remaining flashplayer instances (freeing up the FlashDevelop debugger to debug your new instance) and run the new file.
 
 Note: This does copy the main-flash.swf file to the deploy/web folder (from deploy/web/targets).

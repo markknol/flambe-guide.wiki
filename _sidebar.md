@@ -22,7 +22,7 @@
   * [[Classes Types Casting in Haxe]]
   * [[Debugging]]
   * [[Overdraw visualizer]]
-  * [[FlashBuilder]]
+  * [[FlashDevelop]]
 * Help
   * [[FAQ]]
   * [[Known issues limitations]]
