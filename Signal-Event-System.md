@@ -24,7 +24,7 @@ private function onMessage(value:String)
 }
 
 // dispatch
-signal.emit("hello"); // dispatch 
+signal.emit("hello"); 
 ```
 ## One-shot connections
 Tells the connection to dispose itself after being used once.
