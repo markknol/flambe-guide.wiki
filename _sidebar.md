@@ -1,7 +1,7 @@
 * [[Home / Installation|Home]]
 * Core
   * [[Flambe's core: Entity-Components|Flambe-core]]
-  * [[Working with values]]
+  * [[Tweening/Working with values|Working with values]]
   * [[Animation workflow]]
   * [[Signal Event System]] 
   * [[User Interaction|Touch mouse keyboard]]
