@@ -1,5 +1,7 @@
 #### Displaying a preloader
 
+> Make sure you've read [[Working with assets]].
+
 `System.loadAssetPack` returns a Promise. Its `progressChanged` signal can be listened on to show a
 progress bar:
 
