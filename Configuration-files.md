@@ -15,7 +15,7 @@ Let's say you have this _settings.xml_ in your assetpack.
 ```
 Then you can access the info like this:
 ```js
-var myXML = new Fast(Xml.parse(pack.getFile("settings.xml")).firstElement());	
+var myXML = new Fast(Xml.parse(pack.getFile("settings.xml").toString()).firstElement());	
 trace(myXML.node.game.node.name.innerData); // output : My Game
 trace(myXML.node.game.node.version.innerData); // output : 3.1
 ```
@@ -35,7 +35,7 @@ Let's say you have this _settings.json_ in your assetpack.
 ```
 Then you can access the info like this:
 ```js
-var myJson:Dynamic = Json.parse(pack.getFile("settings.json"));
+var myJson:Dynamic = Json.parse(pack.getFile("settings.json").toString());
 trace(myJson.settings.game.name);  // output : My Game
 trace(myJson.settings.game.version); // output : 3.1
 ```
@@ -49,7 +49,7 @@ version=3.1
 ```
 Then you can access the info like this. A path is a section and key name separated by a dot. A path without a dot is assumed to be in the main section.
 ```js
-var myConfig:MessageBundle = MessageBundle.parse(pack.getFile("settings.ini"));
+var myConfig:MessageBundle = MessageBundle.parse(pack.getFile("settings.ini").toString());
 trace(myConfig.get("game/name")); // output : My Game
 trace(myConfig.get("game/version")); // output : 3.1
 ```
