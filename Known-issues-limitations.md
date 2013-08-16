@@ -11,7 +11,4 @@ Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles,
 Does not work on all android browsers. On iOS5, it needs user activation, which is not a buildin feature.
 
 ### Random rotation on objects bug (android)
-Objects start to rotate randomly on S2/S3 + some other android devices. Known as the tilt glitch. There is no bugfix. Blame androids native browser. See <a>https://github.com/aduros/flambe/issues/63</a>
-
-###  Multiple source folders in flashdevelop
-<s>not possible</s> Possible with this fix in flambe.py <a>https://github.com/aduros/flambe/issues/75</a>
+<s>Objects start to rotate randomly on S2/S3 + some other android devices. Known as the tilt glitch. There is no bugfix. Blame androids native browser. See <a>https://github.com/aduros/flambe/issues/63</a></s> Fixed since Flambe 3.1.1
