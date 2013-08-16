@@ -2,5 +2,3 @@
 > Flambe is a fast, expressive, and cross-platform engine for Flash and HTML5 games.
 
 _Code examples are targeted to Flambe version 3.1. It may contain outdated information._
-
-[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/markknol/flambe-guide/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
