@@ -1,3 +1,5 @@
+<font color=red>INFO: WAFL is not part of Flambe anymore, since flambe version 3.1. This page is outdated.</font>
+
 Wafl is Flambe's thin wrapper around [waf], a quick and robust build tool.
 
 Projects are *configured* by running `wafl configure OPTIONS`. The main Flambe
