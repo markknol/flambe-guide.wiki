@@ -25,7 +25,7 @@
 npm install -g flambe
 flambe update
 ```
-<small>On windows use <i>powershell</i> to run the commandlines<br>. On Mac and Linux, you'll need to run both these commands as root using sudo. Also remember to pass the -g flag to npm install.</small>
+<small>On windows use <i>powershell</i> to run the commandlines. On Mac and Linux, you'll need to run both these commands as root using <i>sudo</i>. Also remember to pass the -g flag to npm install.</small>
 </td>
 </tr>
 <tr>
