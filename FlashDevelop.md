@@ -1,3 +1,5 @@
+<font color=orange>Flambe 3 has an improved build tool, info below is outdated:</font>
+
 For quickly running/debugging your projects in FlashDevelop follow these steps:
 
 Open the **wscript** file and limit the platforms to just flash. This as the added benefit of having a much faster compile. Later you can simply re-add "html" if you want to test on mobile device.
