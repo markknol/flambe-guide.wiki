@@ -1,4 +1,4 @@
-Flambe's WebGL renderer is out of beta and has been enabled by default, for better performance. Browsers without WebGL will fallback seamlessly to 2D canvas.
+Flambe's WebGL renderer is enabled by default for html target (since Flambe 3), for better performance. Browsers without WebGL will fallback seamlessly to 2D canvas.
 
 There are some minor differences between the 2D canvas and WebGL renderers you should know:
 
