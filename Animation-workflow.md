@@ -1,6 +1,6 @@
 ## Tools
-Flambe works very close with Flash IDE in combination with Flump. <br>
-Download Flump here: http://threerings.github.io/flump/
+Flambe works very close with Flash IDE in combination with Flump.   
+Download Flump here: http://threerings.github.io/flump/  
 Read the manual: https://github.com/threerings/flump/blob/master/README.md
 
 ## Use Flump exported animations in Flambe
