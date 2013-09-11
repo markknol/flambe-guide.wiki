@@ -44,10 +44,10 @@ var sound = pack.getSound("mySound");
 ### Grab other files from assetpack
 Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, getFile() just returns the file content as String.
 ```js
-var myJson:Dynamic = Json.parse(pack.getFile("data.json"));
+var myJson:Dynamic = Json.parse(pack.getFile("data.json").toString());
 ```
 ```js
-var myXML:XML = Xml.parse(pack.getFile("data.xml"));
+var myXML:XML = Xml.parse(pack.getFile("data.xml").toString());
 ```
 
 ### Load/show external assets
@@ -61,7 +61,7 @@ To load external assets, you need to create a manifest, add the urls to it and l
   
   System.loadAssetPack(manifest).get(function (pack) 
   {
-	trace(pack.getFile("textfile"));
+	trace(pack.getFile("textfile").toString());
 	trace(pack.getTexture("facebookPhoto"));
   });
 ```
