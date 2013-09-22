@@ -50,7 +50,7 @@ version=3.1
 Then you can access the info like this. A path is a section and key name separated by a dot. A path without a dot is assumed to be in the main section.
 ```js
 var myConfig:MessageBundle = MessageBundle.parse(pack.getFile("settings.ini").toString());
-trace(myConfig.get("game/name")); // output : My Game
-trace(myConfig.get("game/version")); // output : 3.1
+trace(myConfig.get("game.name")); // output : My Game
+trace(myConfig.get("game.version")); // output : 3.1
 ```
 > Want multi-language configuration? Read [[Multi-language assets|Working-with-assets#multi-language-assetpacks]]
