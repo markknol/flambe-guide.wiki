@@ -37,7 +37,7 @@ flambe update
 <h3><small><strong>STEP 3</strong></small> Create a project</h3>
 Onwards! At this point, you can create a new project by running `flambe new <directory>`.
 To build it, run `flambe build html flash --debug`. Then `flambe serve` to start
-a webserver, and open http://localhost:7000 in your web browser. The Flash or
+a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
 HTML5 build will run depending on what your browser best supports.
 
 After making a change, you can use `flambe run html --debug` (or flash) to
