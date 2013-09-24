@@ -13,6 +13,7 @@
   * [[Working with sound]]
   * [[Working with text]]
   * [[Configuration files]]
+  * [[Live asset reloading]]
 * Publish your game
   * [[Customizing the embed page|Customizing the embed page and size]]
   * [[WebGL]]
