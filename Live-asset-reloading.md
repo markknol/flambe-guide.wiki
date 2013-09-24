@@ -16,3 +16,4 @@ myFile.reloadCount.changed.connect(function(to:Int, from:Int)
 	trace("file reloaded. new content: " + myFile.toString());
 });
 ```
+> Learn more about using Signals on [[Signal Event System]]
