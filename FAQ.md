@@ -20,6 +20,13 @@ subclasses Sprite will share the "Sprite" namespace. Under the hood, this is
 implemented by giving a unique ID to each class that _directly_ extends
 Component.
 
+#### Can I use masks?
+
+Yes, any Sprite can be masked. It is a Rectangle and it is called a _scissor_:
+```js
+mySprite.scissor = new Rectangle(0, 0, 100, 100); // (x,y,width,height)
+```
+
 #### How do I create pages and make nice transitions? 
 
 In Flambe, you can create scenes (pages) very easy using a `Director` and `Scene` classes. See [[Scenes & Transitions]]
