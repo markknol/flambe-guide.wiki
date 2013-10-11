@@ -27,9 +27,10 @@
   * [[FAQ]]
   * [[Known issues limitations]]
   * [[Troubleshooting]]
-* [[Plugins, tools, external stuff|External stuff]]
+* Plugins, tools, extensions
   * [[Flambe with Nape]]
   * [[Particles]]
+  * [[Flump - Flash animation tool|Flump]]
   * [[Flambe Font tools]]
 * More Flambe
   * [[Changelog]]
