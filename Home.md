@@ -1,5 +1,5 @@
 <img src="https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png" align="right"/>**Unofficial documentation guide for [Flambe](https://github.com/aduros/flambe).**
-> Flambe is a fast, expressive, and cross-platform engine for Flash and HTML5 games.
+> Flambe is a 2D game engine that makes cross-platform development actually fun. Spend less time dealing with platform-specific bugs, and more time building great games.
 
 <h3><small><strong>STEP 1</strong></small> Program installation</h3>
 <table width="100%">
