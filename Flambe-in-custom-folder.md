@@ -1,10 +1,10 @@
 **Use these commands ONLY when Flambe is installed correctly!**  
-You could choose to use Flambe source from a custom folder using this command. Note the \src folder.
+You could choose to use Flambe source from a custom folder using this command.
 ```js
-haxelib dev flambe "PATH_TO\flambe_source\src"
+haxelib dev flambe "PATH_TO\flambe_source\"
 ```
 ### FlashDevelop users
 If you want the Flambe installation in your project, use this _pre-build command_ in your project settings:
 ```js
-haxelib dev flambe "$(ProjectDir)/flambe_source/src"
+haxelib dev flambe "$(ProjectDir)/flambe_source/"
 ```
