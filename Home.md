@@ -61,7 +61,6 @@ For help on how to perform some common tasks, see other pages in this WIKI.
 
 ---
 
-* For optimal fun, install/try all [[External stuff]].  
 * Want Flambe next to your project? [[Flambe in custom folder]].  
 * Trouble with installation? Check [[Troubleshooting]].
 
