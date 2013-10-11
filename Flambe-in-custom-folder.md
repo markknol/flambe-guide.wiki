@@ -1,4 +1,4 @@
-**Only use these commands ONLY when Flambe already is installed correctly!**  
+**Use these commands ONLY when Flambe is installed correctly!**  
 You could choose to use Flambe source from a custom folder using this command. Note the \src folder.
 ```js
 haxelib dev flambe "PATH_TO\flambe_source\src"
