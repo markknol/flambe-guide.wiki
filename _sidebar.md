@@ -23,15 +23,15 @@
   * [[Debugging]]
   * [[Overdraw visualizer]]
   * [[FlashDevelop]]
-* Help
-  * [[FAQ]]
-  * [[Known issues limitations]]
-  * [[Troubleshooting]]
 * Plugins, tools, extensions
   * [[Flambe with Nape]]
   * [[Particles]]
   * [[Flump - Flash animation tool|Flump]]
   * [[Flambe Font tools]]
+* Help
+  * [[FAQ]]
+  * [[Known issues limitations]]
+  * [[Troubleshooting]]
 * More Flambe
   * [[Changelog]]
   * <a href="https://aduros.com/flambe/api">API documentation</a>
