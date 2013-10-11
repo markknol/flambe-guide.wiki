@@ -27,8 +27,11 @@
   * [[FAQ]]
   * [[Known issues limitations]]
   * [[Troubleshooting]]
+* [[Plugins, tools, external stuff|External stuff]]
+  * [[Flambe with Nape]]
+  * [[Particles]]
+  * [[Flambe Font tools]]
 * More Flambe
-  * [[Plugins, tools, external stuff|External stuff]]
   * [[Changelog]]
   * <a href="https://aduros.com/flambe/api">API documentation</a>
   * <a href="https://groups.google.com/forum/#!forum/flambe">Forum</a>
