@@ -61,3 +61,4 @@ be added to an entity to give it some scripted behavior.
 
     entity.add(script);
 ```
+> More on composable animations can be found in <a href="http://blog.stroep.nl/2013/10/tweening-with-flambe/">this blogpost</a>.
