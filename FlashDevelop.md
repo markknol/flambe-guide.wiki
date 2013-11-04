@@ -6,4 +6,6 @@ If you dislike building and starting flambe from commandline, try these handy bu
 	<button label="Flambe serve" click="RunProcess" tag="c:\windows\system32\cmd.exe;/c cd $(ProjectDir) &amp; flambe serve &amp; PAUSE" image="490" />
 	<button label="Flambe build flash html" click="RunProcess" tag="c:\windows\system32\cmd.exe;/c cd $(ProjectDir) &amp; flambe build flash html" image="491" />
 
-The first icon will open a console that starts to serve Flambe, the second button compiles both flash+html version without running it. In the default flashdevelop template that is provided by Flambe, only one target is compiled at a time (provided in the flambe.yaml file), so you would use this button only when you want to deploy both versions your game. Otherwise just use the default build/run buttons from FlashDevelop.
+![flashdevelop-icons](https://f.cloud.github.com/assets/576184/1463654/df8e3ed2-4533-11e3-838f-02f000b3cbe4.png)
+
+The first icon will open a console that starts the local Flambe server, the second button compiles both Flash+HTML version (without running it). In the default FlashDevelop template provided by Flambe, only one target is compiled at a time (provided in the _flambe.yaml_ file), so you would use this toolbar button only when you want to deploy both versions your game.
