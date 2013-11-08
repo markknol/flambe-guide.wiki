@@ -21,6 +21,9 @@ In the BMFont-tool, use these settings:
 var font = new Font(pack, "myFontName");
 var myTextField:TextSprite = new TextSprite(font, "Hello world!");
 owner.addChild(new Entity().add(myTextField));
+
+// change the text using .text property:
+myTextField.text = "Flambe";
 ``` 
 > Tip: To use newlines, use _\n_ in your text.
 
