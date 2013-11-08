@@ -6,3 +6,6 @@ There are some minor differences between the 2D canvas and WebGL renderers you s
 [performance](http://jsperf.com/drawimage-whole-pixels/18). The WebGL renderer does not, which means smoother
 animation, but sprites positioned on subpixels will be aliased slightly.
 * The WebGL renderer doesn't perform mipmapping at the moment, so large images that are scaled down may appear aliased.
+
+To disable the WebGL, open your _.yaml file_, and add this flag `haxe_flags: -D flambe_disable_webgl`.
+> More on [[Conditional compilation]]
