@@ -10,5 +10,5 @@ Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles,
 ### Sound
 Does not work on all android browsers. On iOS5, it needs user activation, which is not a buildin feature.
 
-### Random rotation on objects bug (android)
-<s>Objects start to rotate randomly on S2/S3 + some other android devices. Known as the tilt glitch. There is no bugfix. Blame androids native browser. See <a>https://github.com/aduros/flambe/issues/63</a></s> Fixed since Flambe 3.1.1
+### WebGL
+Most mobile devices don't support WebGL. WebGL has more render power, so the difference can be large  between desktop and mobile. Tip: Test on mobile very often.
