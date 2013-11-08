@@ -21,8 +21,9 @@ In the BMFont-tool, use these settings:
 var font = new Font(pack, "myFontName");
 var myTextField:TextSprite = new TextSprite(font, "Hello world!");
 owner.addChild(new Entity().add(myTextField));
-
 ``` 
+> Tip: To use newlines, use _\n_ in your text.
+
 #### In need of a dummy font? 
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
