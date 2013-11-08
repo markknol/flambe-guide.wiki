@@ -30,16 +30,15 @@ System.root.addChild(entity); // add on top of stage;
 
 A `MoviePlayer` is a convenient controller to play through multiple different movies. Designed for characters and objects that have a separate Flump symbol for each of their animations, and need to switch between them. The played movies will be added to a new child entity of the owner.
 
-## Get nested child of flash movie
-<div>
+## Get position of element from a specific layer 
 From flump-exported animations, you can grab its children via the layer names. 
 ```js
-movie.getLayer("arm").get(MovieSprite).getLayer("hand").get(MovieSprite);
+var moviePlayer:MoviePlayer = owner.get(MoviePlayer);
+var movieSprite:MovieSprite = moviePlayer.movie._; // first grab the current playing MovieSprite
+var layer:Sprite =  movieSprite.getLayer("Car").get(Sprite); // grabs sprite of layer called "Car"
+var matrix:Matrix = layer.getLocalMatrix();
+		
+trace(matrix.m02, matrix.m12); // outputs x,y position
 ```
-Note: in the latest version, movie is a [[Value&lt;MovieSprite&gt;|https://github.com/markknol/flambe-guide/wiki/Working-with-values]] so you have to use the underscores in between.
-```js
-movie.getLayer("arm").get(MovieSprite)._.getLayer("hand").get(MovieSprite)._;
-```
-</div>
 
 > Looking for a demo project with animation? See <https://github.com/aduros/flambe-demos/tree/master/monster>
