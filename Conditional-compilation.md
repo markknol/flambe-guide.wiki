@@ -30,12 +30,10 @@ flambe_keep_asserts
 ```
 
 ### Debug 
-If you are using FlashDevelop, in the top of the bar there is a 'debug/release' dropdown. This option affects the debug setting. So you can use this wisely to automatically hide debug information.
+If you are using FlashDevelop, in the top of the bar there is a 'debug/release' dropdown. This option affects the debug flag. So you can use this wisely to automatically hide debug information.  In release build, the code inside this block does not even exist. 
 ```
 #if debug
-   private var _debug:Bool = true;
-#else
-   private var _debug:Bool = false;
+   debugOnlyThing();
 #end
 ```
 > More debugging topics can be found here: [[Debugging]].
