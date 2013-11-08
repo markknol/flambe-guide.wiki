@@ -33,6 +33,6 @@
   * [[Known issues limitations]]
   * [[Troubleshooting]]
 * More Flambe
-  * [[Changelog]]
+  * <a href="https://github.com/aduros/flambe/wiki/Changes">Changelog</a>
   * <a href="https://aduros.com/flambe/api">API documentation</a>
   * <a href="https://groups.google.com/forum/#!forum/flambe">Forum</a>
