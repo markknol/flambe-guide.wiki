@@ -41,7 +41,7 @@ If you are using FlashDevelop, in the top of the bar there is a 'debug/release' 
 > More debugging topics can be found here: [[Debugging]].
 
 ### All haxe specific flags:
-You can get this list by running this command: `haxe --help-defines`
+Normally you maybe don't need this, but this is a list of all haxe language specific flags. You can get this list by running this command: `haxe --help-defines`
 ```plain
 absolute-path : Print absoluate file path in trace output
 advanced-telemetry : Allow the SWF to be measured with Monocle tool
