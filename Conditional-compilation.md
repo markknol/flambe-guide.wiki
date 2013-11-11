@@ -10,7 +10,7 @@ Sometimes you need two builds to be slightly different. The quick and dirty way 
 #end
 ```
 ### Flambe specific options (flags)
-Such flags are simply said, just booleans, which could be provided to the haxe compiler. When provided they are _true_, when not provided, the are _false_. In your _.yaml file_, you can add these flags like this `haxe_flags: -D flambe_keep_logs`. You can also add own tags this way.
+Such flags are simply said, just booleans, which could be provided to the haxe compiler. When provided they are _true_, when not provided, the are _false_. In your _.yaml file_, you can add these flags like this `haxe_flags: -D flambe_disable_webgl`. You can also add own tags this way.
 <small>Disclaimer: This list might not be complete.</small>
 ```
 flash
