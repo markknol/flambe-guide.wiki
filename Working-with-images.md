@@ -4,6 +4,8 @@ To show an image, you need a `ImageSprite` or `PatternSprite` and a `Texture`. Y
 var myImage = new ImageSprite(pack.getTexture("myImage"));
 System.root.addChild(new Entity.add(myImage)); // add on top of stage
 ```
+> Looking for a demo project with images? See <https://github.com/aduros/flambe-demos/tree/master/dragging>
+
 ### Load/show external images
 To show an external image, you need to create a `Manifest`, add the urls to it and load the manifest using `System.loadAssetPack`. You need to define a unique identifier to get it back out of the manifest after loading.
 ```js
@@ -49,4 +51,7 @@ Maximum size for images is <strong>1024x1024</strong>, otherwise you can get per
 ## WebP and JPEG-XR
 WebP and JPEG-XR images, that are conditionally loaded on platforms that support them, similar to audio. In practice, Chrome supports WebP, IE9 and Flash support JPEG-XR. Just add it to your assetpack, Flambe will try to pick it up.
 
-> Looking for a demo project with images? See <https://github.com/aduros/flambe-demos/tree/master/dragging>
+## Optimizing images
+The smaller the better. 
+http://tinypng.org/ or 
+http://www.smushit.com/
