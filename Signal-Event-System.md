@@ -32,24 +32,25 @@ Tells the connection to dispose itself after being used once.
 signal.connect(function() {...}).once();
 ```
 ## Dispose signals
- You can 'connect' signals yourself, but these are not automatically disposed.
-Therefore you should always add a `Disposer` instance to the owner of the `Component` class, and connect the signals via the `Disposer`. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions. When the `Disposer` is disposed, the signal-connections are released (removed) too.
+You can 'connect' signals yourself, but these are not automatically disposed.
 If you want to remove signals manually, the `connect` functions return an `SignalConnection`, which is disposable.
+Another option is to add a `Disposer` component to your Entity, and connect the signals via the Disposer. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions (based on amount of arguments). When the `Disposer` is disposed, the signal-connections are released (removed).
 
 <strong>Using a Disposer instance</strong>
 ```js
 
-_disposer.connect0(System.stage.resize, onResize);
+_disposer.connect0(System.stage.resize, onResize); // resize callback function has no arguments, use 'connect0'
 
 private function onResize():Void
 {
-	
+	trace("Resize");
 }
 
 ```
-.. make sure your `Disposer` instance is added to an `Entity`, otherwise you have to call its `dispose()` yourself.
+.. Since `Disposer` a Component, don't forget it to add it to your `Entity`, otherwise you have to call `_disposer.dispose()` manually.
 
 ### Full example; Create auto removing listeners / signal connections
+Some notes on following example; No need to remove the Disposer instance anywhere, since all components are disposed when an entity is disposed. The Disposer automatically removes connections, so no need to remove signal connections anywhere manually.
 ```js
 private var _disposer:Disposer;
 	
@@ -61,7 +62,7 @@ override public function onAdded():Void
 	if (disposer== null) owner.add(_disposer = new Disposer()); // .. or add one when there is none
 	
 	// connect using Disposer, instead of 'System.pointer.down.connect(onPointerDown)'
-	_disposer.connect1(mySprite.pointerDown, onPointerDown);
+	_disposer.connect1(mySprite.pointerDown, onPointerDown); // callback has 1 arguments, use 'connect1'
 	_disposer.connect1(mySprite.pointerUp, onPointerUp);
 }
 
@@ -70,13 +71,6 @@ private function onPointerDown(event:PointerEvent):Void {
 }
 private function onPointerUp(event:PointerEvent):Void { 
 	trace('pointer  up');
-}
-
-override public function dispose():Void
-{	
-	// No need to remove the Disposer instance, since all components are removed by default on dispose
-	// No need to remove signal connections. The Disposer automatically removes connections
-	super.dispose();
 }
 
 ```
