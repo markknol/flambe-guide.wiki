@@ -4,3 +4,4 @@
 Flambe is MIT licensed and available for free. The source code is well documented, with a suite of unit and integration tests. Contributions are encouraged!
 
 _Disclaimer: This guide could contain outdated information._
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/f2d69bc5179b189e834b452627aaa386 "githalytics.com")](http://githalytics.com/markknol/flambe-guide)
