@@ -12,6 +12,12 @@ In your _flambe.yaml_, add a haxelib to your project by changing the _haxe_flags
 
      haxe_flags: -lib nape -D NAPE_RELEASE_BUILD 
 
+(`-D NAPE_RELEASE_BUILD` enables aggressive optimization in Nape, though 
+you may want to remove it for debugging) 
+
+To get Nape showing up in code completion, you'll have to include it in 
+the project (as classpath) of the IDE you're using. 
+
 ### Debugging view
 To see the debug view of Nape, you should test using the Flash target. 
 
