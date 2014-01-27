@@ -77,7 +77,10 @@ assets/content_pt-BR/ // Brazilian Portuguese
 ```
 Then use `Manifest.buildLocalized` instead of `Manifest.build` and provide a language code.
 ```js
-var languageCode = "nl-NL"; // change this to test out other languages.
+// Gets the RFC 4646 language tag of the environment. 
+// For example, "en-US", "pt", or null if the locale is unknown
+var languageCode = System.locale; 
+
 var loader = System.loadAssetPack(Manifest.buildLocalized("content", languageCode));
 loader.get(function (pack) {
   // Download complete. Veel plezier!
