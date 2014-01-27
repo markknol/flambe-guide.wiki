@@ -8,7 +8,7 @@ With Flambe, you can use all _none-rendering_ related features of Haxe NAPE.
 ### Installation
 Install from commandline: `haxelib install nape`  
 
-In your _flambe.yaml_, add a haxelib to your project by changing the _haxe_flags_ line: 
+In your _flambe.yaml_, add a haxelib to your project by changing the haxe_flags line: 
 
      haxe_flags: -lib nape -D NAPE_RELEASE_BUILD 
 
