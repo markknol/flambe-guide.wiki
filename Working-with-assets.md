@@ -68,7 +68,7 @@ To load external assets, you need to create a manifest, add the urls to it and l
 Note; you can have crossdomain issues if the domain doesn't allow others to load content from their server.
 
 # Multi-language assetpacks
-To setup multilanguage assetpacks, you need a default assetpack. For example, call the assetpack (folder) 'content'. Then, use this folder structure:
+To setup multilanguage assetpacks, you need a default assetpack. For example, call the assetpack (folder) "content". Then, use this folder structure:
 ```
 assets/content/ // default
 assets/content_nl-NL/ // Dutch
@@ -86,5 +86,5 @@ loader.get(function (pack) {
   // Download complete. Veel plezier!
 });
 ```
-Flambe tries to find a pack suffixed with the closest available variant of the locale. For example, `buildLocalized("foo", "pt-BR")` will first try to load _content_pt-BR_, then _content_pt_, then just _content_.
+Flambe tries to find a pack suffixed with the closest available variant of the locale. For example, `buildLocalized("foo", "pt-BR")` will first try to load "content_pt-BR", then "content_pt", then just "content".
 Note, it does not mix folder content, so the files should be the same in all assetpacks.
