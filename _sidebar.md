@@ -26,7 +26,7 @@
   * [[Overdraw visualizer]]
   * [[FlashDevelop]]
 * Plugins, tools, extensions
-  * [[Flambe with Nape]]
+  * [[Physics engine|Flambe with Nape]]
   * [[Particles]]
   * [[Flump - Flash animation tool|Flump]]
   * [[Flambe Font tools]]
