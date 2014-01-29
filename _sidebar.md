@@ -15,7 +15,7 @@
   * [[Configuration files]]
   * [[Live asset reloading]]
 * Publish your game
-  * [[Publish settings (.yaml file)|Yaml-file]]
+  * [[Yaml file settings|Yaml-file]]
   * [[Customizing the embed page|Customizing the embed page and size]]
   * [[Setup for iOS]]
   * [[WebGL]]
