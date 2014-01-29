@@ -28,8 +28,8 @@
 * Plugins, tools, extensions
   * [[Physics engine|Flambe with Nape]]
   * [[Particles]]
-  * [[Flump - Flash animation tool|Flump]]
-  * [[Flambe Font tools]]
+  * [[Flump - Flash sprite animations|Flump]]
+  * [[Font tools]]
 * Help
   * [[FAQ]]
   * [[Known issues limitations]]
