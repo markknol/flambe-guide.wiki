@@ -1,16 +1,16 @@
-Flambe has very smart concept of working with assets, if you understand it allows you to quickly change add or replace assets.
+Flambe has very smart concept of working with assets, if you understand it allows you to quickly load, add or replace assets. 
 ## Assetpacks
-You should put all your assets inside your _projectfolder/assets_. 
+Within a default setup, you should put all your assets inside your _projectfolder/assets_. 
 Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. In the default flashdevelop project, you have one assetpack called "global", If you want to load assets later on, create a different folder (assetpack). 
-When you have loaded an assetpack, all files in it are instantly available which is pretty nice. If you want to exclude file under some conditions, you also have to use other assetpacks so organize your folder wisely.
+When you have loaded an assetpack, all files in it are instantly available (which is pretty nice). If you want to exclude file under some conditions, you also have to use other assetpacks; organize your folder wisely.
 <br/><br/>
-Inside the assetpack, you can dump images/sounds and other files. 
-Anything that is dumped in your assetpack folder, is included when you load it. 
+Inside the assetpack, you can put images, sounds and other files. 
+Anything that is placed in your assetpack folder, is included when you load it. 
 
-#### When you compile, assets are copied to the deploy folder and a list of assets is created internally.
-All assets are moved to <em>deploy/web</em> after compilation. 
-You should never mess in that <em>deploy/web</em> folder, they are overwritten on a compile AND you can get runtime errors if files missing in that folder, because then you broke the 'list of assets'.
-To have a clean <em>deploy/web</em> folder, you can safely remove it before a compile. SVN users; double-check if all your files are committed.
+#### When you compile, assets are copied to the deploy folder
+All assets are moved to <em>deploy/web</em> after compilation. A list of assets is created internally.
+You should never mess in the assets of the <em>build/web</em> folder, they are overwritten on a compile AND you can get runtime errors if files missing in that folder, because then you broke the 'list of assets'.
+To ensure having a clean <em>build/web</em> folder, you can safely remove it before a compile, but in normal conditions, Flambe manages this for you.
 
 > <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
 
@@ -35,14 +35,14 @@ var texture = pack.getTexture("myImage"); // returns the texture of myImage.jpg 
 > To show the actual image, read [[Working with images]].
 
 ### Get a sound from assetpack
-Tou have to encode all image in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform, so no need to add an extension. 
+You have to encode all sounds in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform; there is no need to provide an extension. 
 ```js
 var sound = pack.getSound("mySound");
 ```
 > To play the sound and control volume and playback, read [[Working with sound]].
 
 ### Grab other files from assetpack
-Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, getFile() just returns the file content as String.
+Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, `File.toString()` returns the file content as String.
 ```js
 var myJson:Dynamic = Json.parse(pack.getFile("data.json").toString());
 ```
@@ -51,7 +51,7 @@ var myXML:XML = Xml.parse(pack.getFile("data.xml").toString());
 ```
 
 ### Load/show external assets
-To load external assets, you need to create a manifest, add the urls to it and load the manifest. You need to define a identifier to get it back out of the manifest after loading.
+To load external assets, you need to create a Manifest, add assests using an identifier and URL to it, then let System load it. You can use the identifier later to get it back out of the Manifest after loading.
 ```js
   var manifest = new Manifest();
   manifest.add("textfile", "http://www.mydomain.com/myFile.txt");
@@ -68,7 +68,7 @@ To load external assets, you need to create a manifest, add the urls to it and l
 Note; you can have crossdomain issues if the domain doesn't allow others to load content from their server.
 
 # Multi-language assetpacks
-To setup multilanguage assetpacks, you need a default assetpack. For example, call the assetpack (folder) "content". Then, use this folder structure:
+To setup multilanguage assetpacks, you need a default assetpack. For example, call the assetpack (folder) "content". Then, you could use this folder structure:
 ```
 assets/content/ // default
 assets/content_nl-NL/ // Dutch
@@ -87,4 +87,4 @@ loader.get(function (pack) {
 });
 ```
 Flambe tries to find a pack suffixed with the closest available variant of the locale. For example, `buildLocalized("foo", "pt-BR")` will first try to load "content_pt-BR", then "content_pt", then just "content".
-Note, it does not mix folder content, so the files should be the same in all assetpacks.
+Note, it does not mix folder content, so the localized assetpacks should all have the same amount of assets.
