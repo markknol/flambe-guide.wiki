@@ -4,9 +4,7 @@ Download Flump here: http://threerings.github.io/flump/
 Read the manual: https://github.com/threerings/flump/blob/master/README.md
 
 ## Use Flump exported animations in Flambe
-To play an animation, you need a `MoviePlayer`. The `MoviePlayer` needs a `Library`, that is a an exported Flump library containing movies and bitmaps. You need to place the Flump exported directory (library) into a assetpack inside your _/assets_ folder.
-
-Imaging the following setup. A assetpack called "bootstrap", and the flump exported directory called "animations". In your .fla you have created a symbol in your library with _actionscript linkage class_ called "MyAnimation". This is how the folder structure should look:
+First you need to create a animation in Flash. Create a animations.fla. Then create a library-symbol with _actionscript linkage class_ called "MyAnimation", and _base class_ "flash.display.MovieClip". Run and export  Flump ([[more details here|Flump]]). Target the following setup; A assetpack called "bootstrap", and the Flump exported directory called "animations" (matches .fla-name).  This is how the folder structure should look:
 ```
 /assets/
 /assets/bootstrap/
@@ -15,7 +13,8 @@ Imaging the following setup. A assetpack called "bootstrap", and the flump expor
 /assets/bootstrap/animations/atlas1.png
 /assets/bootstrap/animations/library.json
 ```
-Then, you need this code to create and display your animation.
+Then, you need this code to create and display your animation.  
+To play an animation, you need a `MoviePlayer`. The `MoviePlayer` needs a `Library`, that is an exported Flump library containing movies and sprites. You need to place the Flump exported directory (library) into a assetpack inside your _/assets_ folder.
 ```js
 var library = new Library(pack, "animations"); // pack references to an already loaded assetpack 'bootstrap'.
 var moviePlayer:MoviePlayer = new MoviePlayer(library);
