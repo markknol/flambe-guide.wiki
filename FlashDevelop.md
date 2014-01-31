@@ -12,14 +12,7 @@ The first icon will open a console that starts the local Flambe server, the seco
 
 ### Snippet/Macro
 You likely use a lot of Components and you probably want to grab other components from the owner Entity, then this snippet could be useful:  
-If you type this:
-```
-Sprite[Ctrl+Alt+Shift+1] 
-```
-It automagically turns into this:
-```
-var sprite:Sprite = owner.get(Sprite);
-```
+![FlashDevelop Macro Snippet](http://projects.stroep.nl/flashdevelop/snippet-macro.gif)
 ##### Installation Part 1: Create a new snippet
 name it "component" 
 ```
