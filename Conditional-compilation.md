@@ -26,6 +26,7 @@ flambe_html_audio_fix
 flambe_keep_logs
 flambe_debug_text
 flambe_debug_renderer
+flambe_transparent
 flambe_keep_asserts
 ```
 
