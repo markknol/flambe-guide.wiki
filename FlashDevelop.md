@@ -23,8 +23,9 @@ var $(EntryPoint)$(CurWord)$(ExitPoint):$(CurWord) = owner.get($(CurWord));
 AutoRun: False
 Entries:
  InsertSnippet|component
+ ScintillaCommand|CharRightExtend
  ScintillaCommand|LowerCase
- ScintillaCommand|LineEndDisplay
+ ScintillaCommand|LineEnd
  ScintillaCommand|NewLine
 Image:67
 Label: "Flambe - Get Component"
