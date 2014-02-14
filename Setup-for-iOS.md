@@ -9,3 +9,5 @@ and provisioning profile.
 At that point, `flambe run ios --debug` should work. For more detail and how to do Step 2 on Windows, check out https://www.adobe.com/devnet/air/articles/packaging-air-apps-ios.html.
 
 It's on the planning to streamline the iOS setup process, though it will always be a minor pain thanks to Apple. 
+
+> Learn how to do more with your app [[using Native Extensions]]
