@@ -26,6 +26,7 @@
   * [[Overdraw visualizer]]
   * [[FlashDevelop]]
 * Plugins, tools, extensions
+  * [[Using Native Extensions]]
   * [[Physics engine|Flambe with Nape]]
   * [[Particles]]
   * [[Flump - Flash sprite animations|Flump]]
