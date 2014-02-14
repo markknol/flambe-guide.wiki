@@ -1,0 +1,30 @@
+ **1.** Place the _.ane_ and the _.swc_ in the _libs/_ folder.  
+ **2.** If you need to add extra data in the manifest xml, you can put that in the _flambe.yaml_ file.
+```
+# Android-specific configuration
+android:
+  # https://developer.android.com/guide/topics/manifest/manifest-intro.html
+  AndroidManifest.xml: |
+    <manifest android:installLocation="auto">
+      <uses-permission android:name="android.permission.INTERNET"/>
+      <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    </manifest>
+```
+ **3.** Write the code, and use [[conditional compilation]] tags to prevent conflicts on the HTML/Flash version. 
+
+This example demonstrates how to use adds from [RevMob](https://www.revmobmobileadnetwork.com/). You can find a [great RevMob tutorial](http://sdk.revmobmobileadnetwork.com/air.html) here.
+```
+#if air
+ import com.revmob.airextension.RevMob;
+#end
+
+public function addAds()
+{
+ #if air
+   var revmob:RevMob = new RevMob("XXXXXX");
+   revmob.showBanner(0, (System.stage.height - 60), System.stage.width, 60);
+ #end
+}
+```
+
+> Find great native extensions over here: http://www.as3gamegears.com/category/air-native-extension/
