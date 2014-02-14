@@ -26,5 +26,7 @@ public function addAds()
  #end
 }
 ```
+> Check out the extensions demo https://github.com/aduros/flambe-demos/tree/master/extensions
 
-> Find great native extensions over here: http://www.as3gamegears.com/category/air-native-extension/
+
+> **Tip:** Find great native extensions over here: http://www.as3gamegears.com/category/air-native-extension/
