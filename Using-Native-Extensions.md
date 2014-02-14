@@ -13,7 +13,7 @@ android:
 ```
  **4.** Write the code, and use [[conditional compilation]] tags (`air`,`android`,`ios`) to prevent conflicts on the HTML/Flash version. 
 
-This example demonstrates how to use adds from [RevMob](https://www.revmobmobileadnetwork.com/). You can find a [great RevMob tutorial](http://sdk.revmobmobileadnetwork.com/air.html) here.
+This example demonstrates how to use adds from [RevMob](https://www.revmobmobileadnetwork.com/). You can download the [RevMob Native Extension](http://sdk.revmobmobileadnetwork.com/air.html) here.
 ```
 #if air
  import com.revmob.airextension.RevMob;
