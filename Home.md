@@ -79,7 +79,7 @@ Project & source code: <a>https://github.com/aduros/flambe</a>
 **More Flambe:** 
 <a href="https://groups.google.com/forum/#!forum/flambe">Flambe forum</a> |
 <a href="https://github.com/aduros/flambe-demos/">Flambe demo projects</a> |
-[[Changelog]]<br>
+<a href="https://github.com/aduros/flambe/wiki/Changes">Changelog</a>  
 
 [Haxe]: http://haxe.org/download
 [debug player]: http://www.adobe.com/support/flashplayer/downloads.html
