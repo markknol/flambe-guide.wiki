@@ -40,12 +40,11 @@ flambe update</code>
 You can create a new project by running `flambe new <directory>`.
 #### Build the project
 To build it, run `flambe build html flash --debug`. 
-#### Start
+#### Start the project
 Run `flambe serve` to start a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
 HTML5 build will run depending on what your browser best supports. The webserver also provides [[Live asset reloading]].
 
-After making a change, you can use `flambe run html --debug` (or flash) to
-rebuild and refresh your web browser in a single step.
+After making a change, you can use `flambe run html --debug` (or flash) to rebuild and refresh your web browser in a single step.
 #### Run Android / iOS
 To test Android, `flambe run android --debug`. You'll need the [AIR SDK] installed, which comes with FlashDevelop. To test iOS, `flambe run ios --debug`.
 >  * Get the most out of your app [[Using Native Extensions]]
