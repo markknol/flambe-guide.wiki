@@ -11,14 +11,17 @@ If you dislike building and starting flambe from commandline, try these handy bu
 The first icon will open a console that starts the local Flambe server, the second button compiles both Flash+HTML version (without running it). In the default FlashDevelop template provided by Flambe, only one target is compiled at a time (provided in the _flambe.yaml_ file), so you would use this toolbar button only when you want to deploy both versions your game.
 
 ### Snippet/Macro
-When use a lot of Components, this snippet could be useful:  
+When use a lot of Components, this snippet could be useful:   
+
 ![FlashDevelop Macro Snippet](http://projects.stroep.nl/flashdevelop/snippet-macro.gif)
 ##### Installation Part 1: Create a new snippet
-name it "component" 
+Top menu : Tool > Code Snippets  
+Name it "component" 
 ```
 var $(EntryPoint)$(CurWord)$(ExitPoint):$(CurWord) = owner.get($(CurWord));
 ```
 ##### Installation Part 2: Create a new macro
+Top menu : Macros > Edit Macros > Add
 ```
 AutoRun: False
 Entries:
