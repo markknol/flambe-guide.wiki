@@ -19,10 +19,6 @@ movieclip.x.animateBy(10, 1, Ease.backInOut);
 
 // Edit global volume
 System.volume._ = 0.5;
-
-// Get stage width/height
-System.stage.width._
-System.stage.height._
 ```
 ### Value wrappers for several types
 ```js
