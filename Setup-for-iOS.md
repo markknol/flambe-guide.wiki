@@ -6,7 +6,7 @@ and provisioning profile.
 3. On OSX, go into Keychain, right click on your iOS developer key, and export it as a .p12. Save it to _certs/ios-development.p12_. In the password dialog box, enter "password" (no quotes).
 4. Download your provisioning profile and copy it to _certs/ios.mobileprovision_.
 
-At that point, `flambe run ios --debug` should work. For more detail and how to do Step 2 on Windows, check out https://www.adobe.com/devnet/air/articles/packaging-air-apps-ios.html.
+At that point, `flambe run ios --debug` should work. For more detail and how to do Step 3 on Windows, check out https://www.adobe.com/devnet/air/articles/packaging-air-apps-ios.html.
 
 It's on the planning to streamline the iOS setup process, though it will always be a minor pain thanks to Apple. 
 
