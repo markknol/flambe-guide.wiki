@@ -19,7 +19,6 @@ debug
 air
 android
 ios
-firefox
 js
 flambe_air 
 flambe_disable_reloading
