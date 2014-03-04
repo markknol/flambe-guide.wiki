@@ -25,11 +25,12 @@ Top menu : Macros > Edit Macros > Add
 ```
 AutoRun: False
 Entries:
- InsertSnippet|component
- ScintillaCommand|CharRightExtend
- ScintillaCommand|LowerCase
- ScintillaCommand|LineEnd
- ScintillaCommand|NewLine
+InsertSnippet|component
+ScintillaCommand|CharRightExtend
+ScintillaCommand|LowerCase
+ScintillaCommand|LineEnd
+ScintillaCommand|NewLine
+
 Image:67
 Label: "Flambe - Get Component"
 Shortcut: Ctrl+Alt+Shift+1
