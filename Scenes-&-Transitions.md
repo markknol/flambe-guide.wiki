@@ -32,7 +32,7 @@ static private function goto(sceneEntity:Entity)
 	// a one second transition from the left, with nice in-out easing
 	var transition = new SlideTransition(1, Ease.quintInOut).left(); 
 
-	// scene transition magic over here
+	// scene transition magic over here. Old scenes get disposed when unwinding
 	director.unwindToScene(sceneEntity, transition); 
 }
 ```
