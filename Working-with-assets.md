@@ -15,11 +15,11 @@ To ensure having a clean <em>build/web</em> folder, you can safely remove it bef
 > <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
 
 ### How to load an assetpack 
-A Manifest object lists assets and where they can be found. Typically `Manifest.build()` is used to
+A Manifest object lists assets and where they can be found. Typically `Manifest.fromAssets()` is used to
 create a Manifest from files in the project's assets directory, but they can also be dynamically
 constructed, to load assets from other sources over the web.
 ```js
-var loader = System.loadAssetPack(Manifest.build("foldername"));
+var loader = System.loadAssetPack(Manifest.fromAssets("foldername"));
 loader.progressChanged.connect(function () {
   trace("Download progress: " + (loader.progress/loader.total));
 });
@@ -75,16 +75,16 @@ assets/content_nl-NL/ // Dutch
 assets/content_en-US/ // English
 assets/content_pt-BR/ // Brazilian Portuguese
 ```
-Then use `Manifest.buildLocalized` instead of `Manifest.build` and provide a language code.
+Then use `Manifest.fromAssetsLocalized` instead of `Manifest.fromAssets` and provide a language code.
 ```js
 // Gets the RFC 4646 language tag of the environment. 
 // For example, "en-US", "pt", or null if the locale is unknown
 var languageCode = System.locale; 
 
-var loader = System.loadAssetPack(Manifest.buildLocalized("content", languageCode));
+var loader = System.loadAssetPack(Manifest.fromAssetsLocalized("content", languageCode));
 loader.get(function (pack) {
   // Download complete. Veel plezier!
 });
 ```
-Flambe tries to find a pack suffixed with the closest available variant of the locale. For example, `buildLocalized("foo", "pt-BR")` will first try to load "content_pt-BR", then "content_pt", then just "content".
+Flambe tries to find a pack suffixed with the closest available variant of the locale. For example, `fromAssetsLocalized("foo", "pt-BR")` will first try to load "content_pt-BR", then "content_pt", then just "content".
 Note, it does not mix folder content, so the localized assetpacks should all have the same amount of assets.
