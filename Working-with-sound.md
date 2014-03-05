@@ -36,8 +36,17 @@ myPlayback.paused = true; // set to pause
 myPlayback.dispose(); // stop sound and remove
 ```
 
-## Global volume
-If you want to alter the global volume which affects all samples, or want to mute all sounds, you should do that into the `System`.
+### Detect when sound completed
+```js
+myPlayback.complete.connect(onSoundCompleted);
+function onSoundCompleted(to:Bool, from:Bool)
+{
+   trace("onSoundCompleted. " + to);
+}
+```
+
+## Controlling global volume
+If you want to alter the global volume which affects all samples, or want to mute all sounds, you should do that using the `System`.
 ```js
 System.volume._ = 0; // mute all sounds
 System.volume._ = 1; // unmute
@@ -46,7 +55,7 @@ System.volume.animateTo(0.5, 1); // fade global volume to half volume (0.5) in 1
 
 ## Support
 * You need to test where sound is actually playing. If it works in Flash, does not automatically mean it works in the HTML version. It varies in mobile browsers. Your as good as safe when you encode to all given extensions, then it's up to the browser to support playing that sounds.
-* Not all Android devices seems to play sound. On slow/older android devices sound are laggy or don't play instantly which could cause timing issues.
-* On iOS5 (like iphone4) sound require user input. This is not build in Flambe, so it won't work. On higher versions sounds seems to work very good.
+* Not all Android devices seems to play sound. On slow/older Android devices sound seem too laggy or don't play instantly which could cause timing issues.
+* On iOS5 (like iPhone 4) sound require user input. This is not build in Flambe, so it won't work. On higher versions sounds seems to work very good.
 
 > Looking for a demo project with sound? See <https://github.com/aduros/flambe-demos/tree/master/horses>
