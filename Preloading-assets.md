@@ -6,7 +6,7 @@
 progress bar:
 
 ```js
-    var loader = System.loadAssetPack(Manifest.build("bootstrap"));
+    var loader = System.loadAssetPack(Manifest.fromAssets("bootstrap"));
     loader.progressChanged.connect(function () {
         trace("Download progress: " + (loader.progress/loader.total));
     });
