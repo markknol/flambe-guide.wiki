@@ -2,7 +2,7 @@ Working with text is different, you can only use bitmap fonts, and you should cr
 
 > See all supported apps that create BMfont formatted font files: [[Font tools|External-stuff#font-tools]]
 
-### 1. Convert font to bitmap font using BMfont tool
+### Convert font to bitmap font using BMfont tool
 In the BMFont-tool, use these settings:
 * _File_ → _Font settings_
  * Choose font
@@ -16,10 +16,11 @@ In the BMFont-tool, use these settings:
 * _File_ → _Save bitmap font as.._ 
   * Put in your Flambe project under `./assets/global/myFontName.fnt` folder
 
-### 2. Use font with code
+### Use font with code
 ```js
 var font = new Font(pack, "myFontName");
 var myTextField:TextSprite = new TextSprite(font, "Hello world!");
+myTextField.align = TextAlign.Left;
 owner.addChild(new Entity().add(myTextField));
 
 // change the text using .text property:
@@ -27,6 +28,11 @@ myTextField.text = "Flambe";
 ``` 
 > Tip: To use newlines, use _\n_ in your text.
 
+### Different line height or letter spacing
+```js
+TextSprite.letterSpacing._ = 10;
+TextSprite.lineSpacing._ = 50;
+```
 #### In need of a dummy font? 
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
