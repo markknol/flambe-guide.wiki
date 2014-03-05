@@ -21,12 +21,17 @@ function handlePointerMove(event:PointerEvent) {
 ```
 
 ### Creating interactive sprites
-Every sprite has these signals, `pointerDown`, `pointerMove`, `pointerUp`. These signals uses the Pointer subsystem.
+Every sprite has these signals, `pointerDown`, `pointerMove`, `pointerUp`, `pointerIn`, `pointerOut`. These signals uses the Pointer subsystem.
 ```js
-mySprite.pointerDown.connect(handleSpriteDown);
+mySprite.pointerIn.connect(handleSpriteIn);
+mySprite.pointerOut.connect(handleSpriteOut);
 
-function handleSpriteDown(event:PointerEvent) {
-   trace("Someone touched me!");
+function handleSpriteIn(event:PointerEvent) {
+   trace("Roll over");
+}
+
+function handleSpriteOut(event:PointerEvent) {
+   trace("Roll out");
 }
 ```
  It's possible to disable pointer events `pointerEnabled`. 
