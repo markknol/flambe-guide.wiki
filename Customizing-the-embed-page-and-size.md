@@ -6,7 +6,7 @@ The size of the game stage is controlled with CSS. To always make the game a cer
 the #content CSS sizing in the default embed page (and remove the media query that goes fullscreen
 on small screens).
 
-### Prioritize flash or html
+### Prioritize Flash or HTML
 
 The order of the array matters.
 ```js
@@ -17,7 +17,7 @@ flambe.embed(["targets/main-flash.swf", "targets/main-html.js"], "content");
 flambe.embed(["targets/main-html.js", "targets/main-flash.swf"], "content");
 ```
 
-### Detect if flambe is embedded
+### Detect if Flambe is embedded
 
 If you want to display a message when you have an old FlashPlayer version or non-supported device.
 ```js
