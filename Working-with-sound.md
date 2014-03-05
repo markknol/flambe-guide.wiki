@@ -44,6 +44,7 @@ function onSoundCompleted(to:Bool, from:Bool)
    trace("onSoundCompleted. " + to);
 }
 ```
+> [[More on signals over here|Signal-Event-System]]
 
 ## Controlling global volume
 If you want to alter the global volume which affects all samples, or want to mute all sounds, you should do that using the `System`.
