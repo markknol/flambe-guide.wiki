@@ -30,6 +30,7 @@ Such flags are simply said, just booleans, which could be provided to the haxe c
  * `flambe_disable_canvas` Disables 2d canvas when true, HTML only.
  * `flambe_disable_autoresize` Disables canvas auto fit to browser-size, HTML only.
  * `flambe_html_audio_fix` ?
+ * `flambe_disable_firefox_mp3` Disables MP3 for Firefox 27, [more info here](https://groups.google.com/forum/#!topic/flambe/McYFoSHaO0E) 
 
 #### Internal Flambe flags
  * `flambe_keep_asserts`
