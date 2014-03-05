@@ -12,26 +12,27 @@ Sometimes you need two builds to be slightly different. The quick and dirty way 
 ### Flambe specific options (flags)
 Such flags are simply said, just booleans, which could be provided to the haxe compiler. When provided they are _true_, when not provided, the are _false_. In your _.yaml file_, you can add these flags like this `haxe_flags: -D flambe_disable_webgl`. You can also add own tags this way.
 <small>Disclaimer: This list might not be complete.</small>
-```
-flash
-html
-debug
-air
-android
-ios
-js
-flambe_air 
-flambe_disable_reloading
-flambe_disable_autoresize
-flambe_disable_webgl
-flambe_disable_canvas
-flambe_html_audio_fix
-flambe_keep_logs
-flambe_debug_text
-flambe_debug_renderer
-flambe_transparent
-flambe_keep_asserts
-```
+
+ * `flash` Activated when compiling using Flash target
+ * `js` Activated when compiling using Javascript
+ * `html` Activated when compiling Web build
+ * `debug` Activated when compiling with -debug
+ * `air` Activated when compiling Air build (iOS, Android)
+ * `android` Activated when compiling Android
+ * `ios` Activated when compiling iOS
+ * `firefox` Activated when compiling Firefox build
+ * `flambe_air`
+ * `flambe_disable_reloading`
+ * `flambe_disable_autoresize`
+ * `flambe_disable_webgl` Disables webGL when true, HTML only.
+ * `flambe_disable_canvas` Disables 2d canvas when true, HTML only.
+ * `flambe_html_audio_fix`
+ * `flambe_keep_logs`
+ * `flambe_debug_text`
+ * `flambe_debug_renderer`
+ * `flambe_transparent` for transparent canvas backgrounds, HTML only.
+ * `flambe_keep_asserts`
+ * `flambe_disable_html_retina` to disable canvas DPI scaling.
 
 ### Debug 
 If you are using FlashDevelop, in the top of the bar there is a 'debug/release' dropdown. This option affects the debug flag. So you can use this wisely to automatically hide debug information.  In release build, the code inside this block does not even exist. 
