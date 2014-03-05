@@ -19,6 +19,7 @@ because they both extend Sprite. Since Sprite extends Component, anything that
 subclasses Sprite will share the "Sprite" namespace. Under the hood, this is
 implemented by giving a unique ID to each class that _directly_ extends
 Component.
+> More details here: [[Flambe-core]]
 
 #### Can I use masks?
 
