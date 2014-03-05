@@ -23,7 +23,7 @@ Such flags are simply said, just booleans, which could be provided to the haxe c
  * `firefox` Activated when compiling Firefox build
  * `debug` Activated when compiling with `flambe build --debug`
 
-#### Optional for developers (provide these in yaml file)
+#### Options for developers (provide these in yaml-file)
  * `flambe_transparent` for transparent canvas backgrounds, HTML only.
  * `flambe_disable_html_retina` to disable canvas DPI scaling.
  * `flambe_disable_webgl` Disables webGL when true, HTML only.
