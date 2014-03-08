@@ -30,7 +30,7 @@
   * [[Physics engine|Flambe with Nape]]
   * [[Particles]]
   * [[Flump - Flash sprite animations|Flump]]
-  * [[Font tools]]
+  * [[Font tools|Flambe font tools]]
 * Help
   * [[FAQ]]
   * [[Known issues limitations]]
