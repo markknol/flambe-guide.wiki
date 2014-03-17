@@ -9,13 +9,18 @@ static private var director:Director = new Director();
 
 public static function main() 
 {
-        // Wind up all platform-specific stuff
-        System.init();
+	// Wind up all platform-specific stuff
+	System.init();
 		
 	// Very basic page setup. 
 	var splash:Entity = new Entity().add(new Scene()).add(new FillSprite(0xffcc00, 800,600));
 	var home:Entity = new Entity().add(new Scene()).add(new FillSprite(0xcc00ff, 800,600));
 	var game:Entity = new Entity().add(new Scene()).add(new FillSprite(0x00ffcc, 800,600));
+
+	// example listener to see when transition completed on 	
+	home.get(Scene).shown.connect(function () { 
+		trace("Scene has finished transitioning!"); 
+	});
 
 	// Don't forget to add the Director as component somewhere
 	System.root.add(director);
