@@ -20,8 +20,7 @@
 <td>
 <strong>Download and setup Flambe by running:</strong> <br>
 
-<code>
-npm install -g flambe<br>
+<code>npm install -g flambe<br>
 flambe update</code>
 <br>
 <small>On windows use <i>powershell</i> to run the commandlines. On Mac and Linux, you'll need to run both these commands as root using <i>sudo</i>. Also remember to pass the -g flag to npm install.</small>
