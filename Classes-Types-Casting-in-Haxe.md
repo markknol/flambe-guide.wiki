@@ -1,5 +1,4 @@
-
-For more info you should check out <a>http://haxe.org/doc/cross/reflect</a> but as a quick reference this could be useful. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>For more info you should check out <a>http://haxe.org/doc/cross/reflect</a> but as a quick reference this could be useful. 
 
 ### Define (public) class variable with specific type
 ```js
