@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### Frequently Asked Questions
 
 #### How do I _____ using Flambe?
