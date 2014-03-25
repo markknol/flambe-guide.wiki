@@ -1,6 +1,7 @@
-### Handy serve+build buttons in FlashDevelop toolbar
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+### Handy buttons for FlashDevelop toolbar
 
-If you dislike building and starting flambe from commandline, try these handy buttons. Copy/paste *Settings/toolbar.xml* from your FlashDevelop folder to your FlashDevelop *'user config files' /settings/* folder. Then add this at end of file, before the `</toolbar>` node, and restart FD:
+If you dislike building and starting Flambe from commandline, try these handy buttons. Copy/paste *Settings/toolbar.xml* from your FlashDevelop folder to your FlashDevelop *'user config files' /settings/* folder. Then add this at end of file, before the `</toolbar>` node, and restart FD:
 
     <separator />
 	<button label="Flambe serve" click="RunProcess" tag="c:\windows\system32\cmd.exe;/c cd $(ProjectDir) &amp; flambe serve &amp; PAUSE" image="490" />
@@ -21,17 +22,17 @@ Name it "component"
 var $(EntryPoint)$(CurWord)$(ExitPoint):$(CurWord) = owner.get($(CurWord));
 ```
 ##### Installation Part 2: Create a new macro
-Top menu : Macros > Edit Macros > Add
+Top menu : _Macros_ > _Edit Macros_ > _Add_
+ - _AutoRun:_ `False`
+ - _Image:_ `67`
+ - _Label:_ `Flambe - Get Component`
+ - _Shortcut:_ `Ctrl+Alt+Shift+1`
+ - _Entries:_
 ```
-AutoRun: False
-Entries:
 InsertSnippet|component
 ScintillaCommand|CharRightExtend
 ScintillaCommand|LowerCase
 ScintillaCommand|LineEnd
 ScintillaCommand|NewLine
-
-Image:67
-Label: "Flambe - Get Component"
-Shortcut: Ctrl+Alt+Shift+1
 ```
+
