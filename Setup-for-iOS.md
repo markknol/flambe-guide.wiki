@@ -1,4 +1,4 @@
-iOS requires a little extra setup to prepare your iOS dev certificate
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>iOS requires a little extra setup to prepare your iOS dev certificate
 and provisioning profile.
 
 1. Create an app ID on the iOS developer site. Make sure the ID matches the one in your _flambe.yaml_.
