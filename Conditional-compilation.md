@@ -1,4 +1,4 @@
-Sometimes you need two builds to be slightly different. The quick and dirty way is to use the compiler preprocessor: The following example will compile `foo()` in html, and `fuu()` in Flash, and `bar()` in other platforms.
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Sometimes you need two builds to be slightly different. The quick and dirty way is to use the compiler preprocessor: The following example will compile `foo()` in html, and `fuu()` in Flash, and `bar()` in other platforms.
 ### Syntax
 ```
 #if html
