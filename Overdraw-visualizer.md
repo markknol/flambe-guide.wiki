@@ -1,4 +1,4 @@
-Toggle overdraw rendering is be extremely useful for performance tuning. Especially since the platforms where Flambe games generally run are very fillrate-bound. Just press **ctrl-o** to enable the visualizer. To disable it, press **ctrl-o** again.
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Toggle overdraw rendering is be extremely useful for performance tuning. Especially since the platforms where Flambe games generally run are very fillrate-bound. Just press **ctrl-o** to enable the visualizer. To disable it, press **ctrl-o** again.
 
 _This works only in a debug build_
 
