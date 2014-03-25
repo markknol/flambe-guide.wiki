@@ -1,4 +1,4 @@
-Working with text is different, you can only use bitmap fonts, and you should create them yourself. For every font family, style or color you need a different font file. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Working with text is done using bitmap fonts. For every font family, style or color you need a different font file. 
 
 > See all supported apps that create BMfont formatted font files: [[Font tools|External-stuff#font-tools]]
 
