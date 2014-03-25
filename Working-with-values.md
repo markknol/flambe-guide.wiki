@@ -1,4 +1,4 @@
-#### Understanding Value wrappers
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>#### Understanding Value wrappers
 ##### `AnimatedFloat` / `Value<A>` for properties (like x, y, rotation etc..)
 `Value<A>` wraps a single value, notifying listeners when the value changes.
 
