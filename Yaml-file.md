@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### yaml file settings
 The name, version and identifier, for mobile app packaging  
 ```
