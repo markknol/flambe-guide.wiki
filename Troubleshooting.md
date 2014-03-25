@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### Mobile performance problems with big images
 Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles, yes it runs, but makes mobile performance very slow with random crashes... No fun. Also double-check Flump's settings to limit to 1024 if you target HTML.
 
