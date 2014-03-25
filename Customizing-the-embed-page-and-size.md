@@ -1,4 +1,4 @@
-Flambe uses a [default page](https://github.com/aduros/flambe/blob/master/tools/embedder/index.html)
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Flambe uses a [default page](https://github.com/aduros/flambe/blob/master/tools/embedder/index.html)
 to embed the game, if one isn't provided. You can provide one by copying that file to `web/index.html`
 in your project directory and customizing it.
 
