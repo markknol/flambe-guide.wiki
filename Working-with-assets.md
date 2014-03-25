@@ -1,4 +1,4 @@
-Flambe has very smart concept of working with assets, if you understand it allows you to quickly load, add and replace assets. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Flambe has very smart concept of working with assets, if you understand it allows you to quickly load, add and replace assets. 
 ## Assetpacks
 Within a default setup, you should put all your assets inside your _projectfolder/assets_. 
 Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. In the default flashdevelop project, you have one assetpack called "global", If you want to load assets later on, create a different folder (assetpack). 
