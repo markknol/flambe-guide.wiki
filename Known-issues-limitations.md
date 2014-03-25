@@ -11,5 +11,8 @@ Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles,
 ### Sound
 Does not work on all android browsers. On iOS5, it needs user activation, which is not a buildin feature.
 
+### UI Components
+There are no default UI components available for Flambe, so out of the box there are no input textfields/comboboxes/sliders etc.
+
 ### WebGL
 Most mobile devices don't support WebGL. WebGL has more render power, so the difference can be large  between desktop and mobile. Tip: Test on mobile very often.
