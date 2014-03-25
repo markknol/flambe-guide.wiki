@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### Flump animations
 ![flump](https://f.cloud.github.com/assets/576184/668632/6ad9d716-d81b-11e2-824c-a5e295c0ca5b.jpg)
 
