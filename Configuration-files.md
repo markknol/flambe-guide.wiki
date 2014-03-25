@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### Working with XML, JSON or INI files
 
 If you want to store your levels or settings in a file, you have multiple options to grab them. All you need is to use the `getFile()` on your [[assetpack|Working with assets]], which returns the file content as String. 
