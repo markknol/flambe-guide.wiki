@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ## Tools
 Flambe works very close with Flash IDE in combination with Flump.   
 Download Flump here: http://threerings.github.io/flump/  
