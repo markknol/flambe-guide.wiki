@@ -1,4 +1,4 @@
-In Flambe, you can create scenes (pages) very easy. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>In Flambe, you can create scenes (pages) very easy. 
 You need a `Director` and some `Scene`. A Scene is an component, you can add visual elements to it. The Director manages a stack of Entities. Only the front-most entity receives game updates. 
 
 This example code just illustrates how Scenes and transitions work, in real world you would extend a Scene or create some kind of Scene creator which adds the visual elements and maybe create some kind of scene manager for this.
