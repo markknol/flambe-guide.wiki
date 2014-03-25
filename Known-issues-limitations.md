@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### Limited in blendmodes / filters</strong>
 Filters should be flattened down in the assets. You only have NORMAL/ADD blendmode, but on mobile ADD can be heavy (yeah back to 1997)
 
