@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>**Useful guide for [Flambe](https://github.com/aduros/flambe).**
+<img src="http://help.stroep.nl/flambe/flambe.png" align="right"/>**Useful guide for [Flambe](https://github.com/aduros/flambe).**
 > Flambe is a Haxe powered 2D game engine that makes cross-platform development actually fun. Spend less time dealing with platform-specific bugs, and more time building great games.
 
 <h3><small><strong>STEP 1</strong></small> Program installation</h3>
