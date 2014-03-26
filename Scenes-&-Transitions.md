@@ -1,5 +1,5 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>In Flambe, you can create scenes (pages) very easy. 
-You need a `Director` and some `Scene`. A Scene is an component, you can add visual elements to it. The Director manages a stack of Entities. Only the front-most entity receives game updates. 
+You need a [Director](https://aduros.com/flambe/api/flambe/scene/Director.html) and some [Scene](https://aduros.com/flambe/api/flambe/scene/Scene.html). A Scene is an component, you can add visual elements to it. The Director manages a stack of Entities. Only the front-most entity receives game updates. 
 
 This example code just illustrates how Scenes and transitions work, in real world you would extend a Scene or create some kind of Scene creator which adds the visual elements and maybe create some kind of scene manager for this.
 
@@ -54,3 +54,4 @@ Fades the new scene in front of the old scene.
 Slides the old scene off the stage, and the new scene into its place. SlideTransition assumes that the scene sprites are sliding from and to (x=0,y=0).  You can make it appear to slide from (x=100,y=100) by nesting your image entity in another entity, and making that the actual scene.
 #### Creating your own transition
 The best way to do it, is to look at [[the code of FadeTransition|https://github.com/aduros/flambe/blob/master/src/flambe/scene/FadeTransition.hx]]. It extends `TweenTransition`, which is a good base. If you look in the update-function, you'll notice it uses interp(olation) function, which internally respects the easing equation. The FadeTransition interpolates the alpha property from 0 to 1, but the Slide transition uses 0 to the width/height of a Sprite.
+> Also check out the [flambe.scene](https://aduros.com/flambe/api/flambe/scene/) package in API docs
