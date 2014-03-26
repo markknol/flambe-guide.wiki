@@ -1,10 +1,11 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 #### Understanding Value wrappers
 ##### `AnimatedFloat` / `Value<A>` for properties (like x, y, rotation etc..)
-`Value<A>` wraps a single value, notifying listeners when the value changes.
+[Value<A>](https://aduros.com/flambe/api/flambe/util/Value.html) wraps a single value, notifying listeners when the value changes.
 
-Why does `movieclip.x = 10` does not work? Because of AnimatedFloats, which extends `Value<A>`.
-Many properties in Flambe are `AnimatedFloat`s. Using `animateTo()` on an `AnimatedFloat` value makes it dead simple to say, spin a sprite or fade out a sound. 
+Why does `movieclip.x = 10` does not work? Because of [AnimatedFloat](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html)s, which extends `Value<A>`.
+Many properties in Flambe are `AnimatedFloat`s. Using [animateTo](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html#animateTo)-function on an `AnimatedFloat` value makes it dead simple to say, spin a sprite or fade out a sound. 
+
 To change the actual value, you should use the underscore.
 
 ### Some examples
@@ -36,8 +37,8 @@ movieclip.x.changed.connect(function(newValue, oldValue)
 ```
 ### Animation and timing
 
-The classes in `flambe.script` provide a way to compose complex animations. The Script component can
-be added to an entity to give it some scripted behavior.
+The classes in the [flambe.script](https://aduros.com/flambe/api/flambe/script/)-package provide a way to compose complex animations. The [Script](https://aduros.com/flambe/api/flambe/script/Script.html) component can
+be added to an Entity to give it some scripted behavior.
 
 ```js
     var script = new Script();
