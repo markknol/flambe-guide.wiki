@@ -1,11 +1,11 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Flambe has very smart concept of working with assets, if you understand it allows you to quickly load, add and replace assets. 
 ## Assetpacks
 Within a default setup, you should put all your assets inside your _projectfolder/assets_. 
-Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. In the default flashdevelop project, you have one assetpack called "global", If you want to load assets later on, create a different folder (assetpack). 
-When you have loaded an assetpack, all files in it are instantly available (which is pretty nice). If you want to exclude file under some conditions, you also have to use other assetpacks; organize your folder wisely.
+Inside the assets folder you can create directories. These are your <em>assetpacks</em>. You have to load them separately. In the default Flashdevelop project, you have one assetpack called "global", If you want to load assets later on, create a different folder (assetpack). 
+When you have loaded an [AssetPack](https://aduros.com/flambe/api/flambe/asset/AssetPack.html), all files in it are instantly available (which is pretty nice). If you want to exclude file under some conditions, you also have to use other assetpacks; organize your folder wisely.
 <br/><br/>
-Inside the assetpack, you can put images, sounds and other files. 
-Anything that is placed in your assetpack folder, is included when you load it. 
+Inside the assetpack folder, you can put images, sounds and other files. 
+Anything that is placed in the folder, is included and available when you have loaded it. 
 
 #### When you compile, assets are copied to the deploy folder
 All assets are moved to <em>deploy/web</em> after compilation. A list of assets is created internally.
@@ -14,8 +14,8 @@ To ensure having a clean <em>build/web</em> folder, you can safely remove it bef
 
 > <font color=red>Important note</font> If you removed/changed/moved/renamed a file, you should always <strong>recompile</strong>+test if it still works. 
 
-### How to load an assetpack 
-A Manifest object lists assets and where they can be found. Typically `Manifest.fromAssets()` is used to
+### How to load an AssetPack 
+A [Manifest](https://aduros.com/flambe/api/flambe/asset/Manifest.html) object lists assets and where they can be found. Typically [Manifest.fromAssets()](https://aduros.com/flambe/api/flambe/asset/Manifest.html#fromAssets) is used to
 create a Manifest from files in the project's assets directory, but they can also be dynamically
 constructed, to load assets from other sources over the web.
 ```js
@@ -42,7 +42,7 @@ var sound = pack.getSound("mySound");
 > To play the sound and control volume and playback, read [[Working with sound]].
 
 ### Grab other files from assetpack
-Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, `File.toString()` returns the file content as String.
+Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, [File.toString()](https://aduros.com/flambe/api/flambe/asset/File.html) returns the file content as String.
 ```js
 var myJson:Dynamic = Json.parse(pack.getFile("data.json").toString());
 ```
@@ -51,7 +51,7 @@ var myXML:XML = Xml.parse(pack.getFile("data.xml").toString());
 ```
 
 ### Load/show external assets
-To load external assets, you need to create a Manifest, add assests using an identifier and URL to it, then let System load it. You can use the identifier later to get it back out of the Manifest after loading.
+To load external assets, you need to create a Manifest, add assets using an identifier and URL to it, then let [System](https://aduros.com/flambe/api/flambe/System.html#loadAssetPack) load it. You can use the identifier later to get it back out of the Manifest after loading.
 ```js
   var manifest = new Manifest();
   manifest.add("textfile", "http://www.mydomain.com/myFile.txt");
@@ -75,7 +75,7 @@ assets/content_nl-NL/ // Dutch
 assets/content_en-US/ // English
 assets/content_pt-BR/ // Brazilian Portuguese
 ```
-Then use `Manifest.fromAssetsLocalized` instead of `Manifest.fromAssets` and provide a language code.
+Then use [Manifest.fromAssetsLocalized](https://aduros.com/flambe/api/flambe/asset/Manifest.html#fromAssetsLocalized) instead of [Manifest.fromAssets](https://aduros.com/flambe/api/flambe/asset/Manifest.html#fromAssets) and provide a language code.
 ```js
 // Gets the RFC 4646 language tag of the environment. 
 // For example, "en-US", "pt", or null if the locale is unknown
