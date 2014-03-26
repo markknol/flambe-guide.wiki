@@ -1,10 +1,9 @@
 <img src="http://help.stroep.nl/flambe/flambe.png" align="right"/>**Useful guide for [Flambe](https://github.com/aduros/flambe).**
 > Flambe is a Haxe powered 2D game engine that makes cross-platform development actually fun. Spend less time dealing with platform-specific bugs, and more time building great games.
 
-<h3><small><strong>STEP 1</strong></small> Program installation</h3>
-<table width="100%">
+<h3>STEP 1 Program installation</h3><table width="100%">
 <tr><td>
-<a href="http://haxe.org/download"><img src="http://www.davidarno.org/wp-content/uploads/2011/11/haxe.png" align="left" height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe 3</a>
+<a href="http://haxe.org/download"><img src="http://haxe-foundation.org/img/haxe2/logo.png" align="left" height="50"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe 3</a>
 </td>
 <td>
 <a href="http://nodejs.org/"><img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn-u8jZzLrFVj3aB0k2YJr5qIux3N0GnH0kqHfU2slfskf1p-Isw" align="left"  height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://nodejs.org/>NodeJS</a> 0.8 or higher</td></tr>
@@ -14,15 +13,14 @@
 </td>
 </tr>
 </table>
-<h3><small><strong>STEP 2</strong></small> Flambe installation and setup</h3>
+<h3>STEP 2 Flambe installation and setup</h3>
 <table width="100%">
 <tr>
 <td>
 <strong>Download and setup Flambe by running:</strong> <br>
 
-<code>npm install -g flambe<br>
-flambe update</code>
-<br>
+<pre>npm install -g flambe<br>
+flambe update</pre>
 <small>On windows use <i>powershell</i> to run the commandlines. On Mac and Linux, you'll need to run both these commands as root using <i>sudo</i>. Also remember to pass the -g flag to npm install.</small>
 </td>
 </tr>
