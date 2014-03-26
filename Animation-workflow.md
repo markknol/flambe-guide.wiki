@@ -5,7 +5,7 @@ Download Flump here: http://threerings.github.io/flump/
 Read the manual: https://github.com/threerings/flump/blob/master/README.md
 
 ## Use Flump exported animations in Flambe
-First you need to create a animation in Flash. Create a animations.fla. Then create a library-symbol with _actionscript linkage class_ called "MyAnimation", and _base class_ "flash.display.MovieClip". Run and export  Flump ([[more details here|Flump]]). Target the following setup; A assetpack called "bootstrap", and the Flump exported directory called "animations" (matches .fla-name).  This is how the folder structure should look:
+First you need to create a animation in Flash. Create a animations.fla. Then create a library-symbol with _actionscript linkage class_ called _"MyAnimation"_, and _base class_ _"flash.display.MovieClip"_. Run and export  Flump ([[more details here|Flump]]). Target the following setup; A assetpack called _"bootstrap"_, and the Flump exported directory called _"animations"_ (matches .fla-name).  This is how the folder structure should look:
 ```
 /assets/
 /assets/bootstrap/
@@ -27,7 +27,7 @@ System.root.addChild(entity); // add on top of stage;
 * More information on loading (external) assets and assetpacks, read [[Working with assets]].
 
 
-A `MoviePlayer` is a convenient controller to play through multiple different movies. Designed for characters and objects that have a separate Flump symbol for each of their animations, and need to switch between them. The played movies will be added to a new child entity of the owner.
+A [MoviePlayer](https://aduros.com/flambe/api/flambe/swf/MoviePlayer.html) is a convenient controller to play through multiple different movies. Designed for characters and objects that have a separate Flump symbol for each of their animations, and need to switch between them. The played movies will be added to a new child entity of the owner.
 
 ## Get position of element from a specific layer 
 From flump-exported animations, you can grab its children via the layer names. 
