@@ -3,7 +3,7 @@
 User interaction, whether by keyboard, mouse or touch is the foundation of interactivity. In Flambe, identifying and responding to user interaction primarily involves listening to signals.
 
 ### Pointer
-The Pointer subsystem is for unified mouse/touch events. When creating interactive content for mobile and desktop, this is a nice interface to use. Functions related to the environment's pointing device. On desktop computers, this is a mouse. On touch screens, it's a finger. 
+The [Pointer subsystem](https://aduros.com/flambe/api/flambe/subsystem/PointerSystem.html) is for unified mouse/touch events. When creating interactive content for mobile and desktop, this is a nice interface to use. Functions related to the environment's pointing device. On desktop computers, this is a mouse. On touch screens, it's a finger. 
 
 ```js
 System.pointer.up.connect(handlePointerUp);
@@ -35,13 +35,13 @@ function handleSpriteOut(event:PointerEvent) {
    trace("Roll out");
 }
 ```
- It's possible to disable pointer events `pointerEnabled`. 
+ It's possible to disable pointer events using the [pointerEnabled](https://aduros.com/flambe/api/flambe/display/Sprite.html#pointerEnabled) property. 
 
 > Learn more about using Signals on [[Signal Event System]]
 
 ### Global interaction
 **Keyboard events**  
-Functions related to the environment's physical keyboard.
+The [Keyboard subsystem](https://aduros.com/flambe/api/flambe/subsystem/KeyboardSystem.html), for access to the environment's physical keyboard.
 ```js
 System.keyboard.up.connect(handleKeyUp);
 System.keyboard.down.connect(handleKeyDown);
@@ -54,7 +54,7 @@ function handleKeyDown(event:KeyboardEvent) {
 }
 ```
 **(Multi)Touch events**  
-The Touch subsystem, for direct access to the multi-touch. Every touch event has an identifier (`id`) which is unique per finger.
+The [Touch subsystem](https://aduros.com/flambe/api/flambe/subsystem/TouchSystem.html), for direct access to the multi-touch. Every touch event has an identifier (`id`) which is unique per finger.
 ```js
 System.touch.up.connect(handleTouchUp);
 System.touch.down.connect(handleTouchDown);
@@ -71,7 +71,7 @@ function handleTouchMove(event:TouchPoint) {
 }
 ```
 **Mouse events**  
-Functions related to the environment's mouse.
+The [Mouse subsystem](https://aduros.com/flambe/api/flambe/subsystem/MouseSystem.html), for access to the  environment's mouse.
 ```js
 System.mouse.up.connect(handleMouseUp);
 System.mouse.down.connect(handleMouseDown);
