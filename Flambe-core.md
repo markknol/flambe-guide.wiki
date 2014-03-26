@@ -3,12 +3,14 @@
 > Flambe mostly uses <a href="http://en.wikipedia.org/wiki/Composition_over_inheritance">composition over inheritance</a>. Flambe uses an entity/component system rather than sprawling inheritance hierarchies. The composition pattern also comes up repeatedly in other parts of Flambe's design. 
 
 #### How does the entity-component system work?
-An entity is an object in a game. Entities don't do anything on their own, components are attached to them to add data and logic. Entities are also hierarchical -- they can have other entities as children. This hierarchy when combined with the Sprite component, delivers the familiar Flash-like scene graph, but with the flexibility of being able to add other types of components.
+An entity is an object in a game. Entities don't do anything on their own, Components are attached to them to add data and logic. Entities are also hierarchical -- they can have other entities as children. This hierarchy when combined with the Sprite component, delivers the familiar Flash-like scene graph, but with the flexibility of being able to add other types of components.
 
 Some components override each other if they have a common parent class. Adding a FillSprite to an entity for example will replace its ImageSprite. That's because they both extend Sprite. Since Sprite extends Component, anything that subclasses Sprite will share the "Sprite" namespace. Under the hood, this is implemented by giving a unique ID to each class that directly extends Component.
 
 #### Entities
-The entity is a general purpose object. You can nest Entities inside an Entity (`addChild`-function) but you can also add Components (`add`-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
+The entity is a general purpose object. You can nest Entities inside an Entity ([addChild](https://aduros.com/flambe/api/flambe/Entity.html#addChild)-function) but you can also add Components ([add](https://aduros.com/flambe/api/flambe/Entity.html#add)-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
+> [Entity API Docs](https://aduros.com/flambe/api/flambe/Entity.html)
+
 #### Components
 Components are bits of data and logic that can be added to entities. The component consists of a minimal set of data needed for a specific purpose. In Flambe, every component has 4 important functions: 
 * `onAdded()` Called after this component has been added to an entity. `owner` is available after being added. The order of adding matters, in case you want to grab other components from the owner inside this function.
@@ -16,13 +18,15 @@ Components are bits of data and logic that can be added to entities. The compone
 * `onRemoved()` Called just before this component has been removed from its entity. 
 * `dispose()` Removes this component from its owning entity.  
 
+> [Component API Docs](https://aduros.com/flambe/api/flambe/Component.html)
+
 #### The game timer is in every component
-The `onUpdate`-function is called when this component receives a 'game' update, with delta time (The time elapsed since the last 'frame'). Flambe is framerate independent, but targeted at 60 FPS (frames per second). All animation/coded motion should be based on time, not frames.
+The [onUpdate](https://aduros.com/flambe/api/flambe/Component.html#onUpdate)-function is called when this component receives a 'game' update, with delta time (The time elapsed since the last 'frame'). Flambe is framerate independent, but targeted at 60 FPS (frames per second). All animation/coded motion should be based on time using this delta time.
 #### Destruction
-This dispose function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
+This [dispose](https://aduros.com/flambe/api/flambe/Component.html#dispose) function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
 ### Code examples
 #### Add a colored box inside a component class
-This is a example to illustrate how to add a entity to the root, with a visual component that displays a blue square of 100x100px.
+This is a example to illustrate how to add a entity to the root, with a visual component that displays a blue square of 100x100px, using a [FillSprite](https://aduros.com/flambe/api/flambe/display/FillSprite.html)
 ```js
 var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
 System.root.addChild(new Entity().add(mySprite));
@@ -76,10 +80,10 @@ class MyGame
    }
 }
 ```
-The fun part of this, is that you can swap the actual Sprite with any other Sprite (like FillSprite, ImageSprite etc..). If you still use `entity.get(Sprite)`, it returns that sprite. That allows you to create loose assumptions, which gives some flexibility.
+The fun part of this, is that you can swap the actual Sprite with any other Sprite (like FillSprite, ImageSprite, PatternSprite etc..). If you still use `entity.get(Sprite)`, it returns that sprite. That allows you to create loose assumptions, which gives some flexibility.
 
 #### Get the entity within a component class
-You can grab the owner of the component, this is the Entity. The owner is available in the `onAdded`- function, not in the constructor.
+You can grab the [owner](https://aduros.com/flambe/api/flambe/Component.html#owner) of the component, this is the Entity. The owner is available in the [onAdded](https://aduros.com/flambe/api/flambe/Component.html#onAdded)- function, not in the constructor.
 ```js
 package;
 class MyComponent extends Component
@@ -92,7 +96,7 @@ class MyComponent extends Component
 ```
 
 ### More info on entity/component system
-There are better (non-flambe) articles written by skilled developers about this workflow. Some article describe slightly other implementations of the whole system; some even in other programming languages. It could give a bit more understanding about this interesting concept, but also about code organization and how to get familiar with it.
+There are better (non-Flambe) articles written by skilled developers about this workflow with entities and components. Some article describe slightly other implementations of the whole system; some even in other programming languages. It could give a bit more understanding about this interesting concept, but also about code organization and how to get familiar with it.
 > [Wikipedia: Entity component system](http://en.wikipedia.org/wiki/Entity_component_system)  
 > [Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)  
 > [T-Machine Entity Systems](http://t-machine.org/index.php/category/entity-systems/)  
