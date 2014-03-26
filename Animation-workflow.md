@@ -14,7 +14,7 @@ First you need to create a animation in Flash. Create a animations.fla. Then cre
 /assets/bootstrap/animations/atlas1.png
 /assets/bootstrap/animations/library.json
 ```
-Then, you need this code to create and display your animation. You'll need a `MoviePlayer`. The `MoviePlayer` needs a `Library`, that is the exported Flump library containing movies and sprites. 
+Then, you need this code to create and display your animation. You'll need a [MoviePlayer](https://aduros.com/flambe/api/flambe/swf/MoviePlayer.html). The `MoviePlayer` needs a [Library](https://aduros.com/flambe/api/flambe/swf/Library.html), that is the exported Flump library containing movies and sprites. 
 ```js
 var library = new Library(pack, "animations"); // pack references to an already loaded assetpack 'bootstrap'.
 var moviePlayer:MoviePlayer = new MoviePlayer(library);
