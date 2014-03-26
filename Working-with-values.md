@@ -1,7 +1,7 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 #### Understanding Value wrappers
 ##### `AnimatedFloat` / `Value<A>` for properties (like x, y, rotation etc..)
-[Value<A>](https://aduros.com/flambe/api/flambe/util/Value.html) wraps a single value, notifying listeners when the value changes.
+[Value&lt;A&gt;](https://aduros.com/flambe/api/flambe/util/Value.html) wraps a single value, notifying listeners when the value changes.
 
 Why does `movieclip.x = 10` does not work? Because of [AnimatedFloat](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html)s, which extends `Value<A>`.
 Many properties in Flambe are AnimatedFloats. Using [animateTo](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html#animateTo)-function on an AnimatedFloat value makes it dead simple to say, spin a sprite or fade out a sound. 
