@@ -32,9 +32,9 @@ Tells the connection to dispose itself after being used once.
 signal.connect(function() {...}).once();
 ```
 ## Dispose signals
-You can 'connect' signals yourself, but these are not automatically disposed.
-If you want to remove signals manually, the `connect` functions return an `SignalConnection`, which is disposable.
-Another option is to add a `Disposer` component to your Entity, and connect the signals via the Disposer. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions (based on amount of arguments). When the `Disposer` is disposed, the signal-connections are released (removed).
+You can 'connect' signals yourself, but these are not automatically disposed from your current context.
+If you want to remove signals manually, the `connect` function returns a [SignalConnection](https://aduros.com/flambe/api/flambe/util/SignalConnection.html), which is disposable.
+Another option is to add a [Disposer](https://aduros.com/flambe/api/flambe/Disposer.html) component to your Entity, and connect the signals via the Disposer. You only have to know how much parameters are given to the callback function, and choose `connect0`, `connect1` or `connect2` functions (based on amount of arguments). When the `Disposer` is disposed, the signal-connections are released (removed).
 
 <strong>Using a Disposer instance</strong>
 ```js
