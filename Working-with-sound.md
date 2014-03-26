@@ -1,6 +1,6 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
 ### Play a sound
-To play a cross-platform sound, you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the assetpack, you don't need to add the extension, Flambe will use the right sound for the right platform. For example, Flambe will try to load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded. 
+To play a cross-platform [Sound](https://aduros.com/flambe/api/flambe/sound/Sound.html), you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the [AssetPack](https://aduros.com/flambe/api/flambe/asset/AssetPack.html#getSound), you don't need to add the extension, Flambe will use the right sound for the right platform. For example, Flambe will try to load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded. 
 
 More on loading (external) assets, read [[Working with assets]].  
 Once you have the asset pack, this will play the sound.
@@ -11,7 +11,7 @@ pack.getSound("mySound").play();
 > Make sure you've also installed [LAME MP3 encoder](http://manual.audacityteam.org/o/man/faq_installation_and_plug_ins.html#lame) and the [FFmpeg import/export library](http://manual.audacityteam.org/index.php?title=FAQ:Installation_and_Plug-Ins#installffmpeg).
 
 ## Controlling playback
-The `play()` and `loop()` of a `Sound` instance returns a `Playback` instance. You can use the Playback object to manipulate the volume, get the duration or pause/stop the sound. 
+The `play()` and `loop()` of a [Sound](https://aduros.com/flambe/api/flambe/sound/Sound.html) instance returns a [Playback](https://aduros.com/flambe/api/flambe/sound/Playback.html) instance. You can use the Playback object to manipulate the volume, get the duration or pause/stop the sound. 
 ```js
 var myPlayback:PlayBack = pack.getSound("mySound").play(); // play a sound
 ```
@@ -48,7 +48,7 @@ function onSoundCompleted(to:Bool, from:Bool)
 > [[More on signals over here|Signal-Event-System]]
 
 ## Controlling global volume
-If you want to alter the global volume which affects all samples, or want to mute all sounds, you should do that using the `System`.
+If you want to alter the global volume which affects all samples, or want to mute all sounds, you should do that using the [System.volume](https://aduros.com/flambe/api/flambe/System.html#volume) value.
 ```js
 System.volume._ = 0; // mute all sounds
 System.volume._ = 1; // unmute
