@@ -47,7 +47,7 @@ private function onResize():Void
 }
 
 ```
-.. Since `Disposer` a Component, don't forget it to add it to your `Entity`, otherwise you have to call `_disposer.dispose()` manually.
+.. Since `Disposer` is a Component, you can choose to add it to your `Entity`, otherwise you have to call `_disposer.dispose()` to remove registered connections manually/
 
 ### Full example; Create auto removing listeners / signal connections
 Some notes on following example; No need to remove the Disposer instance anywhere, since all components are disposed when an entity is disposed. The Disposer automatically removes connections, so no need to remove signal connections anywhere manually.
