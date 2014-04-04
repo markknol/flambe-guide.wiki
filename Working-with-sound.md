@@ -69,6 +69,7 @@ System.loadAssetPack(manifest).get(function (pack) {
 ## Support
 * You need to test where sound is actually playing. If it works in Flash, does not automatically mean it works in the HTML version. It varies in mobile browsers. Your as good as safe when you encode to all given extensions, then it's up to the browser to support playing that sounds.
 * Not all Android devices seems to play sound. On slow/older Android devices sound seem too laggy or don't play instantly which could cause timing issues.
+* Some devices are [blacklisted](https://github.com/aduros/flambe/blob/master/src/flambe/platform/html/HtmlAssetPackLoader.hx#L297) for playing sound. You'll get a warning in your console _"HTML5 audio is blacklisted for this browser"._ Use `-D flambe_html_audio_fix` to disable this blacklist and be adventurous.
 * On iOS5 (like iPhone 4) sound require user input. This is not build in Flambe, so it won't work. On higher versions sounds seems to work very good.
 
 > Looking for a demo project with sound? See <https://github.com/aduros/flambe-demos/tree/master/horses>
