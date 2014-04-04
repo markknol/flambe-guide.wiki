@@ -54,7 +54,18 @@ System.volume._ = 0; // mute all sounds
 System.volume._ = 1; // unmute
 System.volume.animateTo(0.5, 1); // fade global volume to half volume (0.5) in 1 second.
 ```
+## Loading external sounds
+You have to add all formats to your manifest. Because there are multiple assets with the same name, Flambe will pick the best one when loading. If your file names don't end in _.ogg_, _.m4a_ or _.mp3_, pass an explicit `AssetFormat` to add().
+```
+var manifest = new Manifest();
+manifest.add("mysound", "mysound.ogg");
+manifest.add("mysound", "mysound.m4a");
+manifest.add("mysound", "mysound.mp3");
 
+System.loadAssetPack(manifest).get(function (pack) {
+     pack.getSound("mysound"); // either came from the ogg, m4a or mp3 depending on browser support
+}); 
+```
 ## Support
 * You need to test where sound is actually playing. If it works in Flash, does not automatically mean it works in the HTML version. It varies in mobile browsers. Your as good as safe when you encode to all given extensions, then it's up to the browser to support playing that sounds.
 * Not all Android devices seems to play sound. On slow/older Android devices sound seem too laggy or don't play instantly which could cause timing issues.
