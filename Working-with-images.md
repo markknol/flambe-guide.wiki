@@ -11,7 +11,7 @@ System.root.addChild(new Entity.add(myImage)); // add on top of stage
 To show an external image, you need to create a [Manifest](https://aduros.com/flambe/api/flambe/asset/Manifest.html), add the urls to it and load the manifest using [System.loadAssetPack](https://aduros.com/flambe/api/flambe/System.html#loadAssetPack). You need to define a unique identifier to get it back out of the manifest after loading.
 ```js
 var manifest = new Manifest();
-  manifest.add("logo", "https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png");
+  manifest.add("logo", "https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png");
   
   // give manifest hint 'Image'; needed since lack of extension
   manifest.add("facebookPhoto", "https://graph.facebook.com/markknol/picture", Image); 
