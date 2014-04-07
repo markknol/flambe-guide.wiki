@@ -29,6 +29,23 @@ Yes, any Sprite can be masked. It is a Rectangle and it is called a _scissor_:
 mySprite.scissor = new Rectangle(0, 0, 100, 100); // (x,y,width,height)
 ```
 
+#### Can I use irregular shaped masked 
+Yes, but you need to process this on a new texture (using `System.renderer.createTexture`). This shouldn't be done too much, so when you create this once and store the texture, it should OK in terms of performance. You could choose to dispose the original texture if you don't need that one anymore. This is a helper function for masking textures:
+```haxe
+public static function getMaskedTexture(image:Texture, mask:Texture, destX:Float = 0, destY:Float = 0):Texture
+{
+	var texture:Texture = System.renderer.createTexture(image.width, image.height);	
+	var graphics = texture.graphics;
+	graphics.save();
+	graphics.drawTexture(image, 0, 0);
+	graphics.setBlendMode(BlendMode.Mask);
+	graphics.drawTexture(mask, destX, destY);
+	graphics.restore();
+	return texture;
+}
+```
+
+
 #### How do I create pages and make nice transitions? 
 
 In Flambe, you can create scenes (pages) very easy using a `Director` and `Scene` classes. See [[Scenes & Transitions]]
