@@ -30,7 +30,7 @@ mySprite.scissor = new Rectangle(0, 0, 100, 100); // (x,y,width,height)
 ```
 
 #### Can I use irregular shaped masked 
-Yes, but you need to process this on a new texture (using `System.renderer.createTexture`). This shouldn't be done too much, so when you create this once and store the texture, it should OK in terms of performance. You could choose to dispose the original texture if you don't need that one anymore. This is a helper function for masking textures:
+Yes, but you need to process this on a new texture (using `System.renderer.createTexture`). This can be heavy, but when you create this once and store the texture, it should OK in terms of performance. You could choose to dispose the original texture if you don't need that one anymore. This is a helper function for masking textures:
 ```haxe
 public static function getMaskedTexture(image:Texture, mask:Texture, destX:Float = 0, destY:Float = 0):Texture
 {
