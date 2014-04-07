@@ -13,16 +13,15 @@ To show an external image, you need to create a [Manifest](https://aduros.com/fl
 var manifest = new Manifest();
   manifest.add("logo", "https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png");
   
-  // give manifest hint 'Image'; needed since lack of extension
-  manifest.add("facebookPhoto", "https://graph.facebook.com/markknol/picture", Image); 
+  manifest.add("facebookPhoto", "https://scontent-b-ams.xx.fbcdn.net/hphotos-frc3/t1.0-9/285202_1883439129273_2053121_n.jpg"); 
   
   System.loadAssetPack(manifest).get(function (pack) 
   {
 	var myLogo = new ImageSprite(pack.getTexture("logo"));
 	var myProfilePicture = new ImageSprite(pack.getTexture("facebookPhoto"));
         myProfilePicture.x._ = 200; // move picture to the left
-	System.root.addChild(new Entity.add(myLogo)); // add logo on top of stage
-	System.root.addChild(new Entity.add(myProfilePicture)); // add profile picture on top of stage
+	System.root.addChild(new Entity().add(myLogo)); // add logo on top of stage
+	System.root.addChild(new Entity().add(myProfilePicture)); // add profile picture on top of stage
   });
 ```
 > More information on loading (external) assets and assetpacks, read [[Working with assets]].
