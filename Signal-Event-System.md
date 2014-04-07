@@ -56,7 +56,7 @@ override public function onAdded():Void
 {
 	super.onAdded();
 	
-        _disposer = owner.get(Disposer); // grab disposer out of entity
+	_disposer = owner.get(Disposer); // grab disposer out of entity
 	if (disposer == null) owner.add(_disposer = new Disposer()); // .. or add one when there is none 
 	
 	// add signal connections to the Disposer
