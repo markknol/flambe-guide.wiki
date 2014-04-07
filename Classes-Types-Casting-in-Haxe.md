@@ -1,30 +1,30 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>For more info you should check out <a>http://haxe.org/doc/cross/reflect</a> but as a quick reference this could be useful. 
 
-### Define (public) class variable with specific type
-```js
-public var myClassInstance:MyClass;
-
-// .. later in your code, instantiate it:
-myClassInstance = new MyClass();
+### Type check
+```haxe
+Std.is(myInstance, Sprite);
+```
+### toString anything
+```haxe
+Std.string(myThing);
 ```
 
-### Type check
-```js
-Std.is(myInstance, Sprite);
+### Check if NaN
+```haxe
+Math.isNaN(15);
 ```
 
 ### Get type of class
-```js
+```haxe
 Type.getClassName(Type.getClass(str));
 ```
 
 ### hasOwnProperty
-```js
+```haxe
 Reflect.hasField(myInstance, "x");
 ```
-
 ### Casting
-```js
+```haxe
 // explicit resolve type
 var poolable:IPoolable = cast(child, IPoolable);
 
