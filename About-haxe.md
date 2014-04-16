@@ -31,3 +31,60 @@ var poolable:IPoolable = cast(child, IPoolable);
 // auto resolve type
 var poolable:IPoolable = cast child;
 ```
+# Language comparison cheatsheet
+<table width="100%" style="width:100%">
+<tr><td colspan=4>Basic types</td></tr>
+<tr>
+<td>
+<h4>Haxe</h4>
+<pre>
+Bool
+String
+Int
+Float
+Dynamic
+Void
+Array&lt;Dynamic>
+Array&lt;String>
+</pre>
+</td>
+<td>
+<h4>Javascript</h4>
+<pre>
+Boolean
+String
+Number
+Number
+Object
+
+Array
+Array
+</pre>
+</td>
+<td>
+<h4>AS3</h4>
+<pre>
+Boolean
+String
+int
+Number
+Object
+void
+Array
+Vector.&lt;String>
+</td>
+<td>
+<h4>TypeScript</h4>
+<pre>
+boolean 
+string
+int
+number 
+any
+void 
+any[]
+string[]
+</pre>
+</td>
+</tr>
+</table>
