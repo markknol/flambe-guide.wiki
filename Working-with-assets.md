@@ -66,6 +66,11 @@ To load external assets, you need to create a Manifest, add assets using an iden
   });
 ```
 Note; you can have crossdomain issues if the domain doesn't allow others to load content from their server.
+### Disposing Assetpacks
+It possible to dispose all the assets in an AssetPack. After calling this, any calls to getTexture, getSound, or getFile will assert.
+```
+pack.dispose();
+```
 
 # Multi-language assetpacks
 To setup multilanguage assetpacks, you need a default assetpack. For example, call the assetpack (folder) "content". Then, you could use this folder structure:
