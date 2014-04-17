@@ -3,7 +3,7 @@
 ##### `AnimatedFloat` / `Value<A>` for properties (like x, y, rotation etc..)
 [Value&lt;A&gt;](https://aduros.com/flambe/api/flambe/util/Value.html) wraps a single value, notifying listeners when the value changes.
 
-Why does `movieclip.x = 10` does not work? Because of [AnimatedFloat](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html)s, which extends `Value<A>`.
+Why does `sprite.x = 10` does not work? Because of [AnimatedFloat](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html)s, which extends `Value<A>`.
 Many properties in Flambe are AnimatedFloats. Using [animateTo](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html#animateTo)-function on an AnimatedFloat value makes it dead simple to say, spin a sprite or fade out a sound. 
 
 To change the actual value, you should use the underscore.
@@ -11,13 +11,13 @@ To change the actual value, you should use the underscore.
 ### Some examples
 ```js
 // Direct set value
-movieclip.x._ = 130;
+sprite.x._ = 130;
 
 // animate to 10px (absolute) with easing
-movieclip.x.animateTo(10, 1, Ease.backInOut); 
+sprite.x.animateTo(10, 1, Ease.backInOut); 
 
 // animate += 10px (relative) with easing
-movieclip.x.animateBy(10, 1, Ease.backInOut); 
+sprite.x.animateBy(10, 1, Ease.backInOut); 
 
 // Edit global volume
 System.volume._ = 0.5;
@@ -30,9 +30,9 @@ System.stage.orientation._ // Orientation
 
 ## Listen to change events
 ```js
-movieclip.x.changed.connect(function(newValue, oldValue)
+sprite.x.changed.connect(function(newValue, oldValue)
 {
-  trace("movieclip.x changed! " + newValue);
+  trace("sprite x-pos changed! " + newValue);
 });
 ```
 ### Animation and timing
