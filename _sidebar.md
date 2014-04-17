@@ -21,7 +21,7 @@
   * [[WebGL]]
   * [[Conditional compilation]]
 * Other
-  * [[Classes Types Casting in Haxe]]
+  * [[About Haxe]]
   * [[Debugging]]
   * [[Overdraw visualizer]]
   * [[FlashDevelop]]
