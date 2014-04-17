@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>For more info you should check out <a>http://haxe.org/doc/cross/reflect</a> but as a quick reference this could be useful. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>For more info you should check out <a>http://haxe.org</a>, <a href="http://api.haxe.org/">API docs</a> and <a href="http://github.com/Simn/HaxeManual/blob/master/HaxeDoc.pdf?raw=true">Haxe manual</a> but as a quick reference this could be useful. 
 
 ### Type check
 ```haxe
