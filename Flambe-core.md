@@ -110,9 +110,14 @@ class MyComponent extends Component
 {
    override public function onAdded()
    {
-       trace( owner ); // get the entity this component is attached to
-       trace( owner.get(Sprite) ); // get Sprite in current Entity
-       trace( owner.get(Sprite).x._ ); // get Sprite x position in current Entity
+       // get the entity this component is attached to
+       trace( owner ); 
+
+       // get Sprite in current Entity
+       trace( owner.get(Sprite) ); 
+
+       // get Sprite x position in current Entity
+       trace( owner.get(Sprite).x._ ); 
    }
 }
 ```
