@@ -16,7 +16,7 @@ In Flambe, every entity has these important functions:
 * `remove(component:Component)` Remove a component from this entity.
 * `get(componentClass:Class)` Gets a component of a given type from this entity.
 * `getComponent(name:String)` Gets a component by name from this entity.
-* `has(class:Class)` Checks if this entity has a component of the given type.
+* `has(componentClass:Class)` Checks if this entity has a component of the given type.
 * `disposeChildren()` Dispose all of this entity's children, without touching its own components or removing itself from its parent.
 * `dispose()` Removes this entity from its parent, and disposes all its components and children.
 
