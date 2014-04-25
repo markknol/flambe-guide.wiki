@@ -17,6 +17,7 @@ Components are bits of data and logic that can be added to entities. The compone
 * `onUpdate(deltaTime:Float)` Called when this component receives a game update.
 * `onRemoved()` Called just before this component has been removed from its entity. 
 * `dispose()` Removes this component from its owning entity.  
+* `owner` The Entity this component is attached to (can be null).
 
 > [Component API Docs](https://aduros.com/flambe/api/flambe/Component.html)
 
@@ -25,21 +26,97 @@ The [onUpdate](https://aduros.com/flambe/api/flambe/Component.html#onUpdate)-fun
 #### Destruction
 This [dispose](https://aduros.com/flambe/api/flambe/Component.html#dispose) function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
 ### Code examples
-#### Add a colored box inside a component class
+
+#### Create entity, add components
 This is a example to illustrate how to add a entity to the root, with a visual component that displays a blue square of 100x100px, using a [FillSprite](https://aduros.com/flambe/api/flambe/display/FillSprite.html)
 ```js
+// Create Sprite Component
 var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
-System.root.addChild(new Entity().add(mySprite));
+// Set position
+mySprite.setXY(30,30);
+
+// Create Entity
+var myEntity:Entity = new Entity();
+// Add the component
+myEntity.add(mySprite); 
+
+// Add Entity to the root of the System, so it will show up on your screen.
+System.root.addChild(myEntity);
 ```
+This can be written much shorter.
+```js
+// Create entity and add a Sprite Component.
+System.root.addChild(new Entity()
+	.add(new FillSprite(0x154d79, 100, 100).setXY(30,30))
+);
+```
+
 #### Nesting entities
 This is a example to illustrate how to nest two Sprites. 
 ```js
-var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100); // blue square
-System.root.addChild(new Entity().add(mySprite));
+var myEntity = new Entity()
+	.add(new FillSprite(0x154d79, 100, 100)); // blue square
 
-var myNestedSprite:FillSprite = new FillSprite(0xefbf74, 40, 40); // orange square
-mySprite.owner.addChild(new Entity().add(myNestedSprite));
+var myNestedEntity = new Entity()
+	.add(new FillSprite(0xefbf74, 40, 40)); // orange square
+
+System.root.addChild(myEntity);
+myEntity.addChild(myNestedEntity);
 ```
+This can also be written shorter:
+```js
+System.root.addChild(new Entity()
+	.add(new FillSprite(0x154d79, 100, 100))
+	.addChild(new Entity()
+		.add(new FillSprite(0xefbf74, 40, 40)))
+);
+```
+The short notation is very useful when you want to add a lot of components, imagine all these (non-existent) components. This is how you could plug features. 
+```js
+System.root.addChild(new Entity()
+	.add(new FillSprite(0x154d79, 100, 100))
+   	.add(new Disposer())
+   	.add(new CarAccelerator())
+   	.add(new LapCounter())
+   	.add(new Path(myPath))
+   	.add(new PathFollower())
+	.add(new SpeedDetector())
+   	.add(new PowerUpApplier())
+   	.add(new Progress(1.0))
+   	.add(new Bot())
+);
+```
+#### Grab a component from Entity
+In this example an Entity has a Sprite. We try to grab it back out of the Entity. Sometimes, you can assume there is a class of given type in the Entity (based on your code architecture), but to be sure it is really there, you could do a null-check. Alternatively you can also choose to check with `entity.has(Sprite)`. 
+```js   
+var sprite = myEntity.get(Sprite); 
+
+if (sprite != null) 
+{ 
+	trace('sprite found in entity: $sprite');
+}
+else
+{
+	trace('Warn: No sprite found.');
+}
+```
+The fun part of this, is that you can swap the actual Sprite with any other Sprite (like FillSprite, ImageSprite, PatternSprite etc..). If you still use `entity.get(Sprite)`, it returns that sprite. That allows you to create loose assumptions, which gives some flexibility.
+
+#### Get the entity inside a component class
+You can grab the [owner](https://aduros.com/flambe/api/flambe/Component.html#owner) of the component, this is the Entity. The owner is available in the [onAdded](https://aduros.com/flambe/api/flambe/Component.html#onAdded)- function, not in the constructor.
+```js
+package;
+class MyComponent extends Component
+{
+   override public function onAdded()
+   {
+       trace( owner ); // get the entity this component is attached to
+       trace( owner.get(Sprite) ); // get Sprite in current Entity
+       trace( owner.get(Sprite).x._ ); // get Sprite x position in current Entity
+   }
+}
+```
+
 #### Loop through components of an Entity
 To iterate over the hierarchy, use the `parent`, `firstChild`, `next` and `firstComponent` fields. For example:
 ```js
@@ -56,47 +133,8 @@ while (child != null)
 
 ```
 
-#### Grab a component from a type inside an Entity
-You can assume there is a class of given type in the Entity, but to be sure its there, do a null-check. Alternatively you can also choose to check with `entity.has(Sprite)`. In this example an Entity has a Sprite. We try to grab it back out of the Entity.
-```js
-package;
-class MyGame
-{
-   public function new()
-   {
-       var entity = new Entity();
-       entity.add( new Sprite() ); // add a sprite.
-       
-       // .. later in code..
-       var sprite = entity.get(Sprite); 
-       if (sprite != null) 
-       { 
-           trace('sprite found in entity: ' + sprite);
-       }
-       else
-       {
-           trace('Warn: No sprite found.');
-       }
-   }
-}
-```
-The fun part of this, is that you can swap the actual Sprite with any other Sprite (like FillSprite, ImageSprite, PatternSprite etc..). If you still use `entity.get(Sprite)`, it returns that sprite. That allows you to create loose assumptions, which gives some flexibility.
-
-#### Get the entity within a component class
-You can grab the [owner](https://aduros.com/flambe/api/flambe/Component.html#owner) of the component, this is the Entity. The owner is available in the [onAdded](https://aduros.com/flambe/api/flambe/Component.html#onAdded)- function, not in the constructor.
-```js
-package;
-class MyComponent extends Component
-{
-   override public function onAdded()
-   {
-       trace( this.owner ); // Entity
-   }
-}
-```
-
 ### More info on entity/component system
-There are better (non-Flambe) articles written by skilled developers about this workflow with entities and components. Some article describe slightly other implementations of the whole system; some even in other programming languages. It could give a bit more understanding about this interesting concept, but also about code organization and how to get familiar with it.
+Working with Entities and components can be confusing if you are used to OOP. There are better (non-Flambe) articles written by skilled developers about this workflow with entities and components. Some article describe slightly other implementations of the whole system; some even in other programming languages. It could give a bit more understanding about this interesting concept, but also about code organization and how to get familiar with it.
 > [Wikipedia: Entity component system](http://en.wikipedia.org/wiki/Entity_component_system)  
 > [Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)  
 > [T-Machine Entity Systems](http://t-machine.org/index.php/category/entity-systems/)  
