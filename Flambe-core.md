@@ -142,7 +142,7 @@ while (child != null)
 	var next = child.next; 
 	
 	// do something with child here
-	child.fuuuuu();
+	doSomethingWith(child);
 	
 	child = next;
 }
