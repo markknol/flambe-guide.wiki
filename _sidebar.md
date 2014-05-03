@@ -36,7 +36,7 @@
   * [[Known issues limitations]]
   * [[Troubleshooting]]
 * More Flambe
-  * <a href="https://github.com/aduros/flambe/wiki/Showcase">Showcase</a>
-  * <a href="https://github.com/aduros/flambe/wiki/Changes">Changelog</a>
-  * <a href="https://aduros.com/flambe/api">API documentation</a>
-  * <a href="https://groups.google.com/forum/#!forum/flambe">Forum</a>
+  * <a href="https://github.com/aduros/flambe/wiki/Showcase"><em>Showcase</em></a>
+  * <a href="https://github.com/aduros/flambe/wiki/Changes"><em>Changelog</em></a>
+  * <a href="https://aduros.com/flambe/api"><em>API documentation</em></a>
+  * <a href="https://groups.google.com/forum/#!forum/flambe"><em>Forum</em></a>
