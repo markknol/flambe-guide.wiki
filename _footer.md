@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>**Guide for [Flambe](https://github.com/aduros/flambe) -** Targeted to version 4.0
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="Left"/>**Guide for [Flambe](https://github.com/aduros/flambe) -** Targeted to version 4.0
 > Flambe is a Haxe powered 2D game engine that makes cross-platform development actually fun. Spend less time dealing with platform-specific bugs, and more time building great games. 
 
 Flambe is MIT licensed and available for free. The source code is well documented, with a suite of unit and integration tests. [Contributions](https://github.com/aduros/flambe/pulls) are encouraged!
