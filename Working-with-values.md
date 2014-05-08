@@ -35,6 +35,9 @@ sprite.x.changed.connect(function(newValue, oldValue)
   trace("sprite x-pos changed! " + newValue);
 });
 ```
+### Easings
+An easy cheatsheet for choosing the right easing can be found here http://easings.net/en
+
 ### Animation and timing
 
 The classes in the [flambe.script](https://aduros.com/flambe/api/flambe/script/)-package provide a way to compose complex animations. The [Script](https://aduros.com/flambe/api/flambe/script/Script.html) component can
