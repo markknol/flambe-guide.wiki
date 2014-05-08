@@ -1,5 +1,7 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Since Flambe 3, you can update assets, and see them change directly in the browser. This works in a debug build. This means when you update images, animations or other files, you don't need to recompile or even press refresh in your browser! 
 
+<img src="http://help.stroep.nl/flambe/live-reloading.gif" />
+
 ### Detect a reload 
 You can simply listen to the changed-signal on the [reloadCount of the Asset](https://aduros.com/flambe/api/flambe/asset/Asset.html). 
 
