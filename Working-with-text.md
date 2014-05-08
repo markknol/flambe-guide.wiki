@@ -19,24 +19,24 @@ In the BMFont-tool, use these settings:
 ### Use font with code
 ```js
 var font = new Font(pack, "myFontName");
-var myTextField:TextSprite = new TextSprite(font, "Hello world!");
-myTextField.align = TextAlign.Left;
-owner.addChild(new Entity().add(myTextField));
+var myTextSprite:TextSprite = new TextSprite(font, "Hello world!");
+myTextSprite.align = TextAlign.Left;
+owner.addChild(new Entity().add(myTextSprite));
 
 // change the text using .text property:
-myTextField.text = "Flambe";
+myTextSprite.text = "Flambe";
 ``` 
 > Tip: To use newlines, use _\n_ in your text.
 
 ### Different line height or letter spacing
 ```js
-TextSprite.letterSpacing._ = 10;
-TextSprite.lineSpacing._ = 50;
+myTextSprite.letterSpacing._ = 10;
+myTextSprite.lineSpacing._ = 50;
 ```
 ### Make text wrap on particular width
 Default there is no word-wrapping. The `wrapWidth` property sets the maximum available width of this text before word wrapping to a new line. 
 ```js
-TextSprite.wrapWidth._ = 500;
+myTextSprite.wrapWidth._ = 500;
 ```
 #### In need of a dummy font? 
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
