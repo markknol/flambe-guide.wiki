@@ -33,6 +33,11 @@ myTextField.text = "Flambe";
 TextSprite.letterSpacing._ = 10;
 TextSprite.lineSpacing._ = 50;
 ```
+### Make text wrap on particular width
+Default there is no word-wrapping. The `wrapWidth` property sets the maximum available width of this text before word wrapping to a new line. 
+```js
+TextSprite.wrapWidth._ = 500;
+```
 #### In need of a dummy font? 
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
