@@ -36,7 +36,7 @@ sprite.x.changed.connect(function(newValue, oldValue)
 });
 ```
 ### Easings
-An easy cheatsheet for choosing the right easing can be found here http://easings.net/en
+Flambe supports a lot of common [easing functions](https://aduros.com/flambe/api/flambe/animation/Ease.html). An easy cheatsheet for choosing the right easing can be found here http://easings.net/en
 
 ### Animation and timing
 
