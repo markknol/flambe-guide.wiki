@@ -21,6 +21,7 @@
   * [[WebGL]]
   * [[Conditional compilation]]
 * Other
+  * [[Server Communication]]
   * [[About Haxe]]
   * [[Debugging]]
   * [[Overdraw visualizer]]
