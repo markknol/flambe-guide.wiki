@@ -1,0 +1,92 @@
+There are multiple ways to communicate with a server. 
+
+### Sending to server using Http class
+This example sends a [Http request](http://api.haxe.org/haxe/Http.html) to "server.php" with some variables. This works in all target platforms. Http is a Haxe class, this is not Flambe specific code.
+```haxe
+var urlLoader:Http = new Http("server.php");
+
+// add parameters
+urlLoader.addParameter("myVar", "myValue");
+urlLoader.addParameter("userName", "Mark");
+
+// callbacks
+urlLoader.onError = function (msg) trace('Http error; message=$msg');
+urlLoader.onStatus = function(status) trace('Http onStatus; status=$status');
+urlLoader.onData = function(data)
+{
+   trace('Sending data completed! data=$data');
+}
+
+// sends to data using GET
+urlLoader.request();
+
+// sends to data using POST
+urlLoader.request(true);
+```
+
+### Communication from Flambe to HTML page
+With HTML page I mean to _Javascript window_ on the html-page.   
+##### Flambe:
+calls a function on _Javascript window_
+```
+var url = System.external.call("location.href.toString()");
+```
+
+#### Communication from HTML page to Flambe
+
+##### Flambe:
+```
+System.external.bind("setFlambeParameter", function(type, value) 
+{
+	trace('set parameter: $type=$value');
+});
+```
+##### Javascript:
+```
+// send some values
+window.setFlambeParameter("myValue", "myValue");
+window.setFlambeParameter("myNumber", 123);
+window.setFlambeParameter("myObject", {userName:"Mark", age:29});
+// send parameter from url (when url = http://localhost:7000/?id=123)
+window.setFlambeParameter("id", swfObject.getQueryParam("id")); 
+```
+
+### Creating server and client in Haxe?
+You could give Haxe Remoting a try, that provides a communication between a client (Flash or JavaScript) and a Server (PHP, Java, Neko).
+Note the flambe serve command creates a node-js server, that does not run PHP. You have to <a href="https://www.apachefriends.org/index.html">install/use Apache</a> for this, and do requests to that server.
+
+##### Haxe PHP:
+This needs to be a separate haxe project with PHP as target. Let's say you create a new project that compiles into a "api" folder of your game. If you navigate to the page (http://localhost:80/myGame/api/), you should see "server works".
+```haxe
+class Server 
+{
+	static function main() 
+	{
+		var context = new Context();
+		context.addObject("Server", new Server());
+		var handledRequest = HttpConnection.handleRequest(context);
+		if (!handledRequest) trace("Server works!");
+	}
+	
+	// This function is magically available if it's public
+	// If you return a value, it will be the parameter in the client.
+	public function saveUser(name:String)
+	{
+		return 'User $name is saved!';
+	}
+}
+```
+##### In Flambe:
+```haxe
+// Point to PHP server
+connection = HttpAsyncConnection.urlConnect("http://localhost:80/myGame/api/");
+
+var userName = "Mark";
+// Call MyServer.saveUser function with provided username.
+// Note; You will likely not get auto-completion on MyServer and saveAnswers
+connection.MyServer.saveUser.call([userName], function(result)
+{
+	trace(result);
+});
+```
+> More about [Haxe Remoting](http://haxe.org/doc/remoting) here
