@@ -23,15 +23,16 @@ urlLoader.request();
 // sends to data using POST
 urlLoader.request(true);
 ```
-
-### Communication from Flambe to HTML page
+### Communication with HTML page
 With HTML page I mean to _Javascript window_ on the html-page. This is Flambe specific code.
+#### Communication from Flambe 
+
 ##### Flambe:
 Call an external function on _Javascript window_ with the given parameters, and returns the result. Works in Javascript and Flash build (using ExternalInterface).
 ```
 var url = System.external.call("location.href.toString");
 ```
-#### Communication from HTML page to Flambe
+#### Communication to Flambe
 You have to bind a Javascript-function on _Javascript window_ in Flambe to be called by external code.
 ##### Flambe:
 ```
