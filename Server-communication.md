@@ -24,7 +24,7 @@ urlLoader.request();
 urlLoader.request(true);
 ```
 ### Communication with HTML page
-With HTML page I mean to _Javascript window_ on the html-page. This is Flambe specific code.
+With HTML page I mean to _Javascript window_ on the html-page. This is Flambe specific code, it uses [ExternalSystem](https://aduros.com/flambe/api/flambe/subsystem/ExternalSystem.html) that can be accessed by System.
 #### Communication from Flambe 
 
 ##### Flambe:
@@ -54,8 +54,8 @@ window.setFlambeParameter("id", swfObject.getQueryParam("id"));
 ```
 
 ### Creating server and client in Haxe?
-You could give Haxe Remoting a try, that provides a communication between a client (Flash or JavaScript) and a Server (PHP, Java, Neko).
-Note the flambe serve command creates a node-js server, that does not run PHP. You have to <a href="https://www.apachefriends.org/index.html">install/use Apache</a> for this, and do requests to that server.
+Haxe can be also used to write serverside code. If you plan to use this, you could give Haxe Remoting a try. Haxe remoting provides a communication between a client (Flash or JavaScript) and a Server (PHP, Java, Neko).
+_Note:_ the flambe serve command creates a node-js server, that does not run PHP. You have to <a href="https://www.apachefriends.org/index.html">install/use Apache</a> for this, and do requests to that server.
 
 ##### Haxe PHP:
 This needs to be a separate haxe project with PHP as target. Let's say you create a new project that compiles into a "api" folder of your game. If you navigate to the page (http://localhost:80/myGame/api/), you should see "server works".
