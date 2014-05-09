@@ -34,9 +34,10 @@ var url = System.external.call("location.href.toString");
 ```
 #### Communication to Flambe
 You have to bind a Javascript-function in Flambe to be called by external code.
+
 ##### Flambe:
 ```
-System.external.bind("setFlambeParameter", function(type, value) 
+System.external.bind("setFlambeParameter", function(type:String, value:Dynamic) 
 {
 	trace('set parameter: $type=$value');
 });
