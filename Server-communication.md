@@ -33,7 +33,7 @@ Call an external function on _Javascript window_ with the given parameters, and 
 var url = System.external.call("location.href.toString");
 ```
 #### Communication to Flambe
-You have to bind a Javascript-function on _Javascript window_ in Flambe to be called by external code.
+You have to bind a Javascript-function in Flambe to be called by external code.
 ##### Flambe:
 ```
 System.external.bind("setFlambeParameter", function(type, value) 
@@ -42,6 +42,7 @@ System.external.bind("setFlambeParameter", function(type, value)
 });
 ```
 ##### Javascript:
+The binding is on the on _Javascript window_, so you have to do your call on that.
 ```
 // send some values
 window.setFlambeParameter("myValue", "myValue");
