@@ -11,6 +11,9 @@ If you dislike building and starting Flambe from commandline, try these handy bu
 
 The first icon will open a console that starts the local Flambe server, the second button compiles both Flash+HTML version (without running it). In the default FlashDevelop template provided by Flambe, only one target is compiled at a time (provided in the _flambe.yaml_ file), so you would use this toolbar button only when you want to deploy both versions your game.
 
+**Download**  
+If you don't have a custom toolbar, then you could download this [toolbar.xml](http://projects.stroep.nl/flashdevelop/Flambe - Toolbar Buttons.fdz) installer.
+
 ### Snippet/Macro
 When use a lot of Components, this snippet could be useful:   
 
