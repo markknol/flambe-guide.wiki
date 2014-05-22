@@ -85,7 +85,7 @@ connection = HttpAsyncConnection.urlConnect("http://localhost:80/myGame/api/");
 
 var userName = "Mark";
 // Call MyServer.saveUser function with provided username.
-// Note; You will likely not get auto-completion on MyServer and saveAnswers
+// Note; You will likely not get auto-completion on MyServer nor saveUser
 connection.MyServer.saveUser.call([userName], function(result)
 {
 	trace(result);
