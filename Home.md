@@ -3,7 +3,7 @@
 
 <h3>STEP 1 Program installation</h3><table width="100%">
 <tr><td>
-<a href="http://haxe.org/download"><img src="https://cloud.githubusercontent.com/assets/576184/3142589/5e2c41a0-e9c9-11e3-9608-75ec07df40e7.png" align="left" height="50"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe 3</a>
+<a href="http://haxe.org/download"><img src="https://cloud.githubusercontent.com/assets/576184/3142589/5e2c41a0-e9c9-11e3-9608-75ec07df40e7.png" align="left" height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe 3</a>
 </td>
 <td>
 <a href="http://nodejs.org/"><img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn-u8jZzLrFVj3aB0k2YJr5qIux3N0GnH0kqHfU2slfskf1p-Isw" align="left"  height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://nodejs.org/>NodeJS</a> 0.8 or higher</td></tr>
