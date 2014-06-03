@@ -17,6 +17,7 @@
 * Publish your game
   * [[Yaml file settings|Yaml-file]]
   * [[Customizing the embed page|Customizing the embed page and size]]
+  * [[Responsive game]]
   * [[Setup for iOS]]
   * [[WebGL]]
   * [[Conditional compilation]]
