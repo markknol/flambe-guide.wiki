@@ -1,8 +1,8 @@
 Since you probably are going to create a game for different screens, the project should be respond to these variable dimensions nicely. Responsive layouts should be created procedurally. 
 
 In practice you have some options:
-- If you target mobile web, you could choose a fixed width/height, and define it in CSS.
-- Leave the width/height 100% as defined in standard html-template, but scale and reposition everything manually. This means you have to think that the width/height of the stage are very variable, since every screen has different dimensions/resolutions.
+- If you don't create a fullscreen game, you could choose a fixed width/height, and define it in CSS.
+- Otherwise set the `#container` width/height to 100% using CSS in the html-template, and do scaling and reposition manually. This means you have to think that the width/height of the stage are very variable, since every screen has different dimensions/resolutions.
 
 ### Designed for a certain size
 A common approach, to have a nice scaled game, is to wrap the game into a container Entity with a Sprite attached. On resize (`System.stage.resize`) you rescale the container to make it fit for a target size. Inside the game container you can use sizes like designed (at "100%"). 
