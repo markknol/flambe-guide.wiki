@@ -5,6 +5,7 @@ in your project directory and customizing it.
 The size of the game stage is controlled with CSS. To always make the game a certain size, change
 the #content CSS sizing in the default embed page (and remove the media query that goes fullscreen
 on small screens).
+> More about dealing with different screensizes, read [[Responsive game]]
 
 ### Prioritize Flash or HTML
 
