@@ -8,7 +8,7 @@ Inside the assetpack folder, you can put images, sounds and other files.
 Anything that is placed in the folder, is included and available when you have loaded it. 
 
 #### When you compile, assets are copied to the deploy folder
-All assets are moved into <em>build/web</em> after compilation. A list of assets is created internally.
+All assets are moved into <em>build/web</em> after compilation and also while the assetserver runs. A list of assets is created internally.
 You should never mess in the assets of the <em>build/web</em> folder, they are overwritten on a compile AND you can get runtime errors if files missing in that folder, because then you broke the 'list of assets'.
 To ensure having a clean <em>build/web</em> folder, you can safely remove it before a compile, but in normal conditions, Flambe manages this for you.
 
