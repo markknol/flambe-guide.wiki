@@ -32,26 +32,34 @@ main: urgame.Main
 // The platform to use when invoking `run` or `build` with no arguments.
 default_platform: flash
 ```
+Options: html, flash, android, ios, firefox
+
 ## orientation/fullscreen
 ```
 // The initial orientation and fullscreen state on mobile devices.
 orientation: portrait
 fullscreen: true
 ```
+Options: portrait/landscape
+
 ## haxe_flags
 ```
 // Additional flags to pass to the Haxe compiler.
 haxe_flags: -lib nape -D foobar
 ```
+> More on flags on [[Conditional compilation]]
+
 ## extra_paths
 ```
 // Additional paths to include in the build.
- extra_paths:
+extra_paths:
    assets: dir1 dir2
    libs: dir1 dir2
    src: ../dir1 ../dir2
    web: ["dir1 with spaces", "dir2"]
 ```
+You can use an array-like style (see _web_) or space-separated style (see _src_) in yaml
+
 ## android
 ```
 // Android-specific configuration.
@@ -62,6 +70,8 @@ android:
       <uses-permission android:name="android.permission.INTERNET" />
     </manifest>
 ```
+This is piece of XML is added to the Adobe AIR descriptor file.
+
 ## ios
 ```
 // iOS-specific configuration.
@@ -76,6 +86,8 @@ ios:
     <key>UIPrerenderedIcon</key>
     <true/>
 ```
+This is piece of XML is added to the Adobe AIR descriptor file.
+
 ## firefox
 ```
 // Firefox App-specific configuration.
@@ -88,3 +100,4 @@ firefox:
       # permissions: [...]
     }
 ```
+This is piece of JSON is added to the Firefox OS manifest file.
