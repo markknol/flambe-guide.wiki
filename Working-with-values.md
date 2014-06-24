@@ -13,8 +13,8 @@ To change the actual value, you should use the underscore.
 // Direct set value
 sprite.x._ = 130;
 
-// animate to 10px (absolute) with easing
-sprite.x.animateTo(10, 1, Ease.backInOut); 
+// animate to 130px (absolute) with easing
+sprite.x.animateTo(130, 1, Ease.backInOut); 
 
 // animate += 10px (relative) with easing
 sprite.x.animateBy(10, 1, Ease.backInOut); 
