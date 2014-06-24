@@ -64,7 +64,10 @@ needs the Flash [debug player]. For HTML, Javascript [Source Maps] will be gener
 </td>
 <td>
 <table><tr><td>
-<img src="http://help.stroep.nl/flambe/sublimetext.png" align="left" height="30"/>&nbsp;&nbsp;&nbsp;Download: <a href=https://github.com/clemos/haxe-sublime-bundle>Sublime's Haxe package</a>
+<img src="http://help.stroep.nl/flambe/sublimetext.png" align="left" height="30"/>&nbsp;&nbsp;&nbsp;Download: <a href=http://www.sublimetext.com/>Sublime Text</a>
+</td></tr></table>
+<table><tr><td>
+<img src="http://help.stroep.nl/flambe/sublimetext.png" align="left" height="30"/>&nbsp;&nbsp;&nbsp;<a href=https://github.com/clemos/haxe-sublime-bundle>Sublime's Haxe package</a>
 </td></tr></table>
 Sublime's Haxe package has excellent support for Flambe out of the box. https://github.com/clemos/haxe-sublime-bundle
 
