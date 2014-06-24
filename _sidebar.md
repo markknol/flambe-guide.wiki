@@ -38,7 +38,6 @@
 * Help
   * [[FAQ]]
   * [[Known issues limitations]]
-  * [[Troubleshooting]]
 * More Flambe
   * <a href="https://github.com/aduros/flambe/wiki/Showcase"><em>Showcase</em></a>
   * <a href="https://github.com/aduros/flambe/wiki/Changes"><em>Changelog</em></a>
