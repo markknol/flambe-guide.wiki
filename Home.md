@@ -31,19 +31,25 @@ flambe update</pre>
 </td>
 </tr>
 </table>
-<h3><small><strong>STEP 3</strong></small> Create a project</h3>
-<table><tr><td>
-<strong>Create a new project</strong>
-You can create a new project by running <pre>flambe new &lt;directory></pre>
+<h3><small><strong>STEP 3</strong></small> Create, build and run!</h3>
+<table><tr>
+<td>
+<strong>Create a new project</strong>  
+<pre>flambe new &lt;directory></pre>
+<td>
+<strong>Build the project</strong>  
+<pre>flambe build html flash --debug</pre>
+You can use html, flash, ios,android or firefox as target.
 <tr><td>
-<strong>Build the project</strong>
-To build it, run <pre>flambe build html flash --debug</pre>
-<tr><td>
-<strong> Start the project</strong>
-Run <pre>flambe serve</pre> to start a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
+<strong>Run the project</strong>  
+<pre>flambe run html --debug</pre>
+After making a change, you can use this command to rebuild and refresh your web browser in a single step.
+
+<td >
+<strong>Start the project</strong>  
+<pre>flambe serve</pre> to start a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
 HTML5 build will run depending on what your browser best supports. The webserver also provides [[Live asset reloading]].
 </table>
-After making a change, you can use `flambe run html --debug` (or flash) to rebuild and refresh your web browser in a single step.
 #### Run Android / iOS
 To test Android, `flambe run android --debug`. You'll need the [AIR SDK] installed, which comes with FlashDevelop. To test iOS, `flambe run ios --debug`.
 >  * Get the most out of your app [[Using Native Extensions]]
