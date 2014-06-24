@@ -1,38 +1,60 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-### yaml file settings
-The name, version and identifier, for mobile app packaging  
+## name/description
 ```
+// Basic information about the game.
 name: Your Game
+description: A short one-line description.
+```
+## developer
+```
+// Information about the game developer.
+developer:
+  name: Your Company Name
+  url: http://yourwebsite.com
+```
+## id
+```
+// The game's unique identifier.
+id: com.yourdomain.yourgame
+```
+## version
+```
+// The game's version string.
 version: 1.0.0
-id: com.urdomain.urgame
 ```
-
-The main class name  
-`main: urgame.Main`
-
-The platform to use when invoking `run` or `build` with no arguments. 
-`default_platform: html`
-
-Additional flags to pass to the Haxe compiler  
-`haxe_flags: -lib nape -D foobar`
-
-Additional paths to include in the build  
+## main
 ```
-extra_paths:
+// The main class name.
+main: urgame.Main
+```
+## default_platform
+```
+// The platform to use when invoking `run` or `build` with no arguments.
+default_platform: flash
+```
+## orientation/fullscreen
+```
+// The initial orientation and fullscreen state on mobile devices.
+orientation: portrait
+fullscreen: true
+```
+## haxe_flags
+```
+// Additional flags to pass to the Haxe compiler.
+haxe_flags: -lib nape -D foobar
+```
+## extra_paths
+```
+// Additional paths to include in the build.
+ extra_paths:
    assets: dir1 dir2
    libs: dir1 dir2
    src: ../dir1 ../dir2
    web: ["dir1 with spaces", "dir2"]
 ```
-
-The initial orientation and fullscreen state
+## android
 ```
-orientation: portrait
-fullscreen: true
-```
-
-### Android-specific configuration
-```
+// Android-specific configuration.
 android:
   # https://developer.android.com/guide/topics/manifest/manifest-intro.html
   AndroidManifest.xml: |
@@ -40,8 +62,9 @@ android:
       <uses-permission android:name="android.permission.INTERNET" />
     </manifest>
 ```
-### iOS-specific configuration
+## ios
 ```
+// iOS-specific configuration.
 ios:
   # http://developer.apple.com/library/ios/#documentation/general/Reference/InfoPlistKeyReference
   Info.plist: |
@@ -52,4 +75,16 @@ ios:
     </array>
     <key>UIPrerenderedIcon</key>
     <true/>
+```
+## firefox
+```
+// Firefox App-specific configuration.
+firefox:
+  # https://developer.mozilla.org/en-US/docs/Web/Apps/Manifest
+  manifest.webapp:
+    {
+      default_locale: "en",
+      # type: "privileged",
+      # permissions: [...]
+    }
 ```
