@@ -23,6 +23,10 @@ sprite.x.animateBy(10, 1, Ease.backInOut);
 // scales 20 times from 1 to -1 withing 0.8 seconds
 sprite.scaleX.behavior = new Sine(1, -1, 0.8, 20); 
 
+// shake animation: 
+sprite.x.behavior = new Jitter(sprite.x._, 20); 
+sprite.y.behavior = new Jitter(sprite.y._, 20); 
+
 // Edit global volume
 System.volume._ = 0.5;
 
