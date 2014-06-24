@@ -26,7 +26,9 @@
   * [[About Haxe]]
   * [[Debugging]]
   * [[Overdraw visualizer]]
+* Editors
   * [[FlashDevelop]]
+  * [[Sublime Text]]
 * Plugins, tools, extensions
   * [[Using Native Extensions]]
   * [[Physics engine|Flambe with Nape]]
