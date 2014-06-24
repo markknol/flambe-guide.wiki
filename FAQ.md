@@ -50,7 +50,7 @@ public static function getMaskedTexture(image:Texture, mask:Texture, destX:Float
 
 In Flambe, you can create scenes (pages) very easy using a `Director` and `Scene` classes. See [[Scenes & Transitions]]
 
-#### Does Flambe use NME or target C++?
+#### Does Flambe use OpenFL, NME or target C++?
 
 No. I think Stage3D performance under AIR is acceptable for most mobile games,
 and comes with features that aren't in NME yet (Web views, video, camera). It's
