@@ -17,6 +17,8 @@ developer:
 // The game's unique identifier.
 id: com.yourdomain.yourgame
 ```
+For app-builds (android,ios) this id is also the app bundle identifier. For Android build this will also be part of the url in the Google PlayStore.
+ 
 ## version
 ```
 // The game's version string.
