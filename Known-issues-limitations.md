@@ -11,10 +11,13 @@ Due HTML target, images should NEVER be larger than 1024x1024. Yes, it compiles,
 If you are using Flump: double-check settings to limit to 1024.
 
 ### Sound
-Does not work on all Android browsers. On iOS, the first sound play must come from a user event handler (like a touch). After that first play, sounds can then be played at any time. You could play a silent soundsample on the first click (on your start-button for example).
+Does not work on all Android browsers, some devices are blacklisted because of _bad support in the browser_. On iOS, the first sound play must come from a user event handler (like a touch). After that first play, sounds can then be played at any time. You could play a silent soundsample on the first click (on your start-button for example).
 
 ### UI Components
 There are no default UI components available for Flambe (yet), so out of the box there are no input textfields/comboboxes/sliders etc.
+
+### Video
+There is no official video support for Flambe (yet), but there is an experimental branch over here https://github.com/volkipp/flambe/tree/update_video
 
 ### WebGL
 Most mobile devices don't support WebGL (yet). WebGL has more render power, so the difference can be large  between desktop and mobile. _Tip:_ Test on mobile very often.
