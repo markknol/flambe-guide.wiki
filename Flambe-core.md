@@ -152,7 +152,7 @@ while (child != null)
 ### More info on entity/component system
 Working with Entities and components can be confusing if you are used to OOP. There are better (non-Flambe) articles written by skilled developers about this workflow with entities and components. Some article describe slightly other implementations of the whole system; some even in other programming languages. It could give a bit more understanding about this interesting concept, but also about code organization and how to get familiar with it.
 > [Wikipedia: Entity component system](http://en.wikipedia.org/wiki/Entity_component_system)  
-> [Game Programming Patterns: Component](http://gameprogrammingpatterns.com/component.html)
+> [Game Programming Patterns: Component](http://gameprogrammingpatterns.com/component.html)  
 > [Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)  
 > [T-Machine Entity Systems](http://t-machine.org/index.php/category/entity-systems/)  
 > [Case study: Bomberman mechanics](http://www.gamedev.net/page/resources/_/technical/game-programming/case-study-bomberman-mechanics-in-an-entity-component-system-r3159)  
