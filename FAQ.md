@@ -72,11 +72,8 @@ scalable way is to add another build line to your wscript that compiles a
 different main class.
 > See [[Conditional compilation]]
 
-#### I have errors, something is wrong
+#### I have errors, something seems missing or wrong
 
-Please check out:
-* [[Troubleshooting]]
-* [[Known issues limitations]]
-* .. or <a href="https://github.com/aduros/flambe/issues">report a bug</a>
+Please check out [[Known issues limitations]] or consider <a href="https://github.com/aduros/flambe/issues">reporting a bug/feature request</a>
 
 [demo repository]: https://github.com/aduros/flambe-demos
