@@ -77,14 +77,6 @@ For help on how to perform some common tasks, see other pages in this wiki.
 * Want Flambe next to your project? [[Flambe in custom folder]].  
 * Trouble with installation? Check [[Troubleshooting]].
 
-## Official Flambe resources
-
-Project & source code: <a>https://github.com/aduros/flambe</a>  
-**More Flambe:** 
-<a href="https://groups.google.com/forum/#!forum/flambe">Flambe forum</a> |
-<a href="https://github.com/aduros/flambe-demos/">Flambe demo projects</a> |
-<a href="https://github.com/aduros/flambe/wiki/Changes">Changelog</a>  
-
 [Haxe]: http://haxe.org/download
 [debug player]: http://www.adobe.com/support/flashplayer/downloads.html
 [demos]: https://github.com/aduros/flambe-demos
