@@ -39,9 +39,9 @@ System.stage.orientation._ // Orientation
 
 ## Listen to change events
 ```js
-sprite.x.changed.connect(function(newValue, oldValue)
+sprite.x.changed.connect(function(to, from)
 {
-  trace("sprite x-pos changed! " + newValue);
+  trace('sprite x-pos changed from $from to $to');
 });
 ```
 ### Easings
