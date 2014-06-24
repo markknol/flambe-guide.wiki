@@ -1,3 +1,4 @@
+<img src="http://help.stroep.nl/flambe/flambe.png" />
 * [[Home / Installation|Home]]
 * Core
   * [[Flambe's core: Entity-Components|Flambe-core]]
