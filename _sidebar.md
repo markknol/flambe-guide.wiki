@@ -1,4 +1,3 @@
-
 * [[Home / Installation|Home]]
 * Core
   * [[Flambe's core: Entity-Components|Flambe-core]]
@@ -41,5 +40,6 @@
 * More Flambe
   * <a href="https://github.com/aduros/flambe/wiki/Showcase"><em>Showcase</em></a>
   * <a href="https://github.com/aduros/flambe/wiki/Changes"><em>Changelog</em></a>
+  * <a href="https://github.com/aduros/flambe-demos"><em>Demo projects</em></a>
   * <a href="https://aduros.com/flambe/api"><em>API documentation</em></a>
   * <a href="https://groups.google.com/forum/#!forum/flambe"><em>Forum</em></a>
