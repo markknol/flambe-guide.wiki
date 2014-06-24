@@ -44,14 +44,12 @@ You can use html, flash, ios,android or firefox as target.
 <strong>Run the project</strong>  
 <pre>flambe run html --debug</pre>
 After making a change, you can use this command to rebuild and refresh your web browser in a single step.
-
+For iOS and Android, you need the <a href=http://www.adobe.com/devnet/air/air-sdk-download.html>AIR SDK</a> installed.
 <td >
 <strong>Start the project</strong>  
 <pre>flambe serve</pre> to start a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
 HTML5 build will run depending on what your browser best supports. The webserver also provides [[Live asset reloading]].
 </table>
-#### Run Android / iOS
-To test Android, `flambe run android --debug`. You'll need the [AIR SDK] installed, which comes with FlashDevelop. To test iOS, `flambe run ios --debug`.
 >  * Get the most out of your app [[Using Native Extensions]]
 >  * Read this info to [[Setup for iOS]]
 
