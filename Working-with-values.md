@@ -19,8 +19,13 @@ sprite.x.animateTo(10, 1, Ease.backInOut);
 // animate += 10px (relative) with easing
 sprite.x.animateBy(10, 1, Ease.backInOut); 
 
+// coin flip animation: 
+// scales 20 times from -1 to 1 withing 0.8 seconds
+sprite.scaleX.behavior = new Sine(1, -1, 0.8, 20); 
+
 // Edit global volume
 System.volume._ = 0.5;
+
 ```
 ### Value wrappers for several types
 ```js
