@@ -2,7 +2,7 @@
 > Flambe is a Haxe powered 2D game engine that makes cross-platform development actually fun. Spend less time dealing with platform-specific bugs, and more time building great games.
 
 ## Installation
-<h3>STEP 1: Program installation</h3><table width="100%">
+<h3>:small_orange_diamond: STEP 1: Program installation</h3><table width="100%">
 <tr><td>
 <a href="http://haxe.org/download"><img src="https://cloud.githubusercontent.com/assets/576184/3142589/5e2c41a0-e9c9-11e3-9608-75ec07df40e7.png" align="left" height="30"/></a>&nbsp;&nbsp;&nbsp;<a href=http://haxe.org/download>Haxe 3</a>
 </td>
@@ -14,7 +14,7 @@
 </td>
 </tr>
 </table>
-<h3>STEP 2: Flambe installation and setup</h3>
+<h3>:small_orange_diamond: STEP 2: Flambe installation and setup</h3>
 <table width="100%">
 <tr>
 <td>
@@ -31,22 +31,22 @@ flambe update</pre>
 </td>
 </tr>
 </table>
-<h3><small><strong>STEP 3</strong></small> Create, build and run!</h3>
+<h3>:small_orange_diamond: <small><strong>STEP 3</strong></small> Create, build and run!</h3>
 <table><tr>
 <td>
-<strong>Create a new project</strong>  
+<strong>:small_blue_diamond: Create a new project</strong>  
 <pre>flambe new &lt;directory></pre>
 <td>
-<strong>Build the project</strong>  
+<strong>:small_blue_diamond: Build the project</strong>  
 <pre>flambe build html flash --debug</pre>
 You can use html, flash, ios,android or firefox as target.
 <tr><td>
-<strong>Run the project</strong>  
+<strong>:small_blue_diamond: Run the project</strong>  
 <pre>flambe run html --debug</pre>
 After making a change, you can use this command to rebuild and refresh your web browser in a single step.
 For iOS and Android, you need the <a href=http://www.adobe.com/devnet/air/air-sdk-download.html>AIR SDK</a> installed.
 <td >
-<strong>Start the project</strong>  
+<strong>:small_blue_diamond: Start the project</strong>  
 <pre>flambe serve</pre> to start a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
 HTML5 build will run depending on what your browser best supports. The webserver also provides [[Live asset reloading]].
 </table>
