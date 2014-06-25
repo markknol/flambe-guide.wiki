@@ -28,20 +28,20 @@ loader.get(function (pack) {
 });
 ```
 
-### Get textures from assetpack
+### :panda_face:  Get textures from assetpack
 ```js
 var texture = pack.getTexture("myImage"); // returns the texture of myImage.jpg or myImage.png from the assetpack
 ```
 > To show the actual image, read [[Working with images]].
 
-### Get a sound from assetpack
+### :sound: Get a sound from assetpack
 You have to encode all sounds in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform; there is no need to provide an extension. 
 ```js
 var sound = pack.getSound("mySound");
 ```
 > To play the sound and control volume and playback, read [[Working with sound]].
 
-### Grab other files from assetpack
+### :page_facing_up: Grab other files from assetpack
 Need a JSON/XML or any other extension? Make sure you encode it to JSON or XML, [File.toString()](https://aduros.com/flambe/api/flambe/asset/File.html) returns the file content as String.
 ```js
 var myJson:Dynamic = Json.parse(pack.getFile("data.json").toString());
@@ -66,7 +66,7 @@ To load external assets, you need to create a Manifest, add assets using an iden
   });
 ```
 Note; you can have crossdomain issues if the domain doesn't allow others to load content from their server.
-### Disposing Assetpacks
+### :boom: Disposing Assetpacks
 It possible to dispose all the assets in an AssetPack. After calling this, any calls to getTexture, getSound, or getFile will assert.
 ```
 pack.dispose();
