@@ -13,8 +13,8 @@ trace("Hello world !");
 In FlashDevelop on a flash target, you can read the messages in the _output-window_ and in Javascript it will be written in the browsers console. Each trace is displayed with Filename and Line number informations where the trace occured :
 `Test.hx:11: Hello world !`
 
-Debug messages only appear in a debug build. 
-More info: <a>http://haxe.org/doc/cross/trace</a>
+> :warning: Debug messages only appear in a debug build. More info: <a>http://haxe.org/doc/cross/trace</a>
+
 #### Conditional compilation
 For debug purposes it could be very useful to use [[debug conditional compilation tags|Conditional-compilation#debug]].
 
