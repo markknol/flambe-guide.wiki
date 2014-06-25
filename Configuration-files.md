@@ -1,9 +1,9 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-### Working with XML, JSON or INI files
+### :page_facing_up: Working with XML, JSON or INI files
 
 If you want to store your levels or settings in a file, you have multiple options to grab them. All you need is to use the `getFile()` on your [[assetpack|Working with assets]], which returns the file content as String. 
 
-##### Working with XML files
+##### :page_facing_up: Working with XML files
 Let's say you have this _settings.xml_ in your assetpack.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -22,7 +22,7 @@ trace(myXML.node.game.node.version.innerData); // output : 3.1
 ```
 > Read more on <a href="http://haxe.org/doc/cross/xml">XML</a> or <a href="http://haxe.org/doc/advanced/xml_fast">xml.Fast</a> on haxe.org.
 
-##### Working with JSON files
+##### :page_facing_up: Working with JSON files
 Let's say you have this _settings.json_ in your assetpack.
 ```json
 {
@@ -41,7 +41,7 @@ trace(myJson.settings.game.name);  // output : My Game
 trace(myJson.settings.game.version); // output : 3.1
 ```
 
-##### Working with INI configuration files
+##### :page_facing_up: Working with INI configuration files
 Flambe has a .ini file parser. Let's say you have this _settings.ini_ in your assetpack.
 ```ini
 [game]
