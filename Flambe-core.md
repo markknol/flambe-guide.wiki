@@ -7,7 +7,7 @@ An entity is an object in a game. Entities don't do anything on their own, Compo
 
 Some components override each other if they have a common parent class. Adding a FillSprite to an entity for example will replace its ImageSprite. That's because they both extend Sprite. Since Sprite extends Component, anything that subclasses Sprite will share the "Sprite" namespace. Under the hood, this is implemented by giving a unique ID to each class that directly extends Component.
 
-#### :large_orange_diamond: Entities
+#### :large_blue_diamond: Entities
 The entity is a general purpose object. You can nest Entities inside an Entity ([addChild](https://aduros.com/flambe/api/flambe/Entity.html#addChild)-function) but you can also add Components ([add](https://aduros.com/flambe/api/flambe/Entity.html#add)-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
 In Flambe, every entity has these important functions: 
 * `addChild(entity:Entity)` Adds a child Entity (to nest entities)
@@ -22,7 +22,7 @@ In Flambe, every entity has these important functions:
 
 > [Entity API Docs](https://aduros.com/flambe/api/flambe/Entity.html)
 
-#### :large_blue_diamond: Components
+#### :large_orange_diamond: Components
 Components are bits of data and logic that can be added to entities. The component consists of a minimal set of data needed for a specific purpose. In Flambe, every component has 4 important functions: 
 * `onAdded()` Called after this component has been added to an entity. `owner` is available after being added. The order of adding matters, in case you want to grab other components from the owner inside this function.
 * `onUpdate(deltaTime:Float)` Called when this component receives a game update.
