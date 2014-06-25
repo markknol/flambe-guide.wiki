@@ -18,7 +18,7 @@ In FlashDevelop on a flash target, you can read the messages in the _output-wind
 #### Conditional compilation
 For debug purposes it could be very useful to use [[debug conditional compilation tags|Conditional-compilation#debug]].
 
-### :8ball: Display the current framerate
+### Display the current framerate
 To check if your game still runs in 60 fps, you can use the `FpsDisplay`, which displays the current framerate. You need a [[font|Working with text]] to display it. 
 ```js
    var font:Font = new Font(pack, "myFont"); 
