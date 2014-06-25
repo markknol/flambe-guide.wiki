@@ -34,7 +34,7 @@ var texture = pack.getTexture("myImage"); // returns the texture of myImage.jpg 
 ```
 > To show the actual image, read [[Working with images]].
 
-### :sound: Get a sound from assetpack
+### :loudspeaker: Get a sound from assetpack
 You have to encode all sounds in supported formats: m4a, mp3, ogg. Flambe will auto-magically select the right sound for the current platform; there is no need to provide an extension. 
 ```js
 var sound = pack.getSound("mySound");
