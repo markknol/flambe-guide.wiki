@@ -1,5 +1,5 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-### Show image from assetpack
+### :panda_face: Show image from assetpack
 To show an image, you need a [ImageSprite](https://aduros.com/flambe/api/flambe/display/ImageSprite.html) or [PatternSprite](https://aduros.com/flambe/api/flambe/display/PatternSprite.html) and a [Texture](https://aduros.com/flambe/api/flambe/display/Texture.html). You can get textures out of an [[assetpack|Working with assets]]. You don't need to mention a file-extension, Flambe will find out for you. That makes swapping from _jpg_ to _png_ very easy. Maximum size for images is 1024x1024, otherwise you can get performance issues! If you need bigger images, break them into pieces. 
 ```js
 var myImage = new ImageSprite(pack.getTexture("myImage"));
