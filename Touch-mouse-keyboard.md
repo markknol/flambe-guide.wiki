@@ -71,7 +71,7 @@ function handleTouchMove(event:TouchPoint) {
 }
 ```
 **Mouse events**  
-The [Mouse subsystem](https://aduros.com/flambe/api/flambe/subsystem/MouseSystem.html), for access to the  environment's mouse.
+The [Mouse subsystem](https://aduros.com/flambe/api/flambe/subsystem/MouseSystem.html), for access to the  environment's mouse. :mouse: 
 ```js
 System.mouse.up.connect(handleMouseUp);
 System.mouse.down.connect(handleMouseDown);
