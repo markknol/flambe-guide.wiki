@@ -53,7 +53,7 @@ HTML5 build will run depending on what your browser best supports. The webserver
 >  * Get the most out of your app [[Using Native Extensions]]
 >  * Read this info to [[Setup for iOS]]
 
-#### Ready to release?
+#### :golf: Ready to release?
 When you're ready to distribute your game, do a release build by omitting the
 `--debug` param. Release builds are smaller and faster, but are slower to build
 and harder to debug.
