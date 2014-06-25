@@ -49,6 +49,7 @@ var myJson:Dynamic = Json.parse(pack.getFile("data.json").toString());
 ```js
 var myXML:XML = Xml.parse(pack.getFile("data.xml").toString());
 ```
+> To read about loading/parsing config files, read [[Configuration files]].
 
 ### Load/show external assets
 To load external assets, you need to create a Manifest, add assets using an identifier and URL to it, then let [System](https://aduros.com/flambe/api/flambe/System.html#loadAssetPack) load it. You can use the identifier later to get it back out of the Manifest after loading.
