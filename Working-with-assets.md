@@ -73,7 +73,7 @@ It possible to dispose all the assets in an AssetPack. After calling this, any c
 pack.dispose();
 ```
 
-# Multi-language assetpacks
+# :earth_americas: Multi-language assetpacks
 To setup multilanguage assetpacks, you need a default assetpack. For example, call the assetpack (folder) "content". Then, you could use this folder structure:
 ```
 assets/content/ // default
