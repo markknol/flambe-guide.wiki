@@ -1,11 +1,11 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-### Breakpoints
+### :red_circle: Breakpoints
 In FlashDevelop you can add breakpoints by clicking on the left side of a linenumber in the editor and choose 'test project' (blue play-button in top bar).  Note that to debug from within
 FlashDevelop, your browser needs the Flash [debug player].
 
 <img src="http://help.stroep.nl/flambe/breakpoints.jpg" style="max-width:100%" />
 
-### Writing messages to the console 
+### :computer: Writing messages to the console 
 Haxe provides developers with a powerful trace system. You can simply call trace everywhere within your own functions:
 ```
 trace("Hello world !");
@@ -18,7 +18,7 @@ More info: <a>http://haxe.org/doc/cross/trace</a>
 #### Conditional compilation
 For debug purposes it could be very useful to use [[debug conditional compilation tags|Conditional-compilation#debug]].
 
-### Display the current framerate
+### :8ball: Display the current framerate
 To check if your game still runs in 60 fps, you can use the `FpsDisplay`, which displays the current framerate. You need a [[font|Working with text]] to display it. 
 ```js
    var font:Font = new Font(pack, "myFont"); 
