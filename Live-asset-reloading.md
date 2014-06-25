@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Since Flambe 3, you can update assets, and see them change directly in the browser. This works in a debug build. This means when you update images, animations or other files, you don't need to recompile or even press refresh in your browser! 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Since Flambe 3, you can update assets, and see them change directly in the browser. This works in a debug build. This means when you update images, animations or other files, you don't need to recompile or even press refresh in your browser! :stuck_out_tongue_closed_eyes:
 
 <img src="http://help.stroep.nl/flambe/live-reloading.gif" />
 
