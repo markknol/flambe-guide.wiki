@@ -1,5 +1,5 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-### Play a sound
+### :loudspeaker: Play a sound
 To play a cross-platform [Sound](https://aduros.com/flambe/api/flambe/sound/Sound.html), you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the [AssetPack](https://aduros.com/flambe/api/flambe/asset/AssetPack.html#getSound), you don't need to add the extension, Flambe will use the right sound for the right platform. For example, Flambe will try to load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded. 
 
 More on loading (external) assets, read [[Working with assets]].  
