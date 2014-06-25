@@ -7,7 +7,7 @@ An entity is an object in a game. Entities don't do anything on their own, Compo
 
 Some components override each other if they have a common parent class. Adding a FillSprite to an entity for example will replace its ImageSprite. That's because they both extend Sprite. Since Sprite extends Component, anything that subclasses Sprite will share the "Sprite" namespace. Under the hood, this is implemented by giving a unique ID to each class that directly extends Component.
 
-#### Entities
+#### :large_orange_diamond: Entities
 The entity is a general purpose object. You can nest Entities inside an Entity ([addChild](https://aduros.com/flambe/api/flambe/Entity.html#addChild)-function) but you can also add Components ([add](https://aduros.com/flambe/api/flambe/Entity.html#add)-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
 In Flambe, every entity has these important functions: 
 * `addChild(entity:Entity)` Adds a child Entity (to nest entities)
@@ -22,7 +22,7 @@ In Flambe, every entity has these important functions:
 
 > [Entity API Docs](https://aduros.com/flambe/api/flambe/Entity.html)
 
-#### Components
+#### :large_blue_diamond: Components
 Components are bits of data and logic that can be added to entities. The component consists of a minimal set of data needed for a specific purpose. In Flambe, every component has 4 important functions: 
 * `onAdded()` Called after this component has been added to an entity. `owner` is available after being added. The order of adding matters, in case you want to grab other components from the owner inside this function.
 * `onUpdate(deltaTime:Float)` Called when this component receives a game update.
@@ -32,9 +32,9 @@ Components are bits of data and logic that can be added to entities. The compone
 
 > [Component API Docs](https://aduros.com/flambe/api/flambe/Component.html)
 
-#### The game timer is in every component
+#### :clock8: The game timer is in every component
 The [onUpdate](https://aduros.com/flambe/api/flambe/Component.html#onUpdate)-function is called when this component receives a 'game' update, with delta time (The time elapsed since the last 'frame'). Flambe is framerate independent, but targeted at 60 FPS (frames per second). All animation/coded motion should be based on time using this delta time.
-#### Destruction
+#### :boom: Destruction
 This [dispose](https://aduros.com/flambe/api/flambe/Component.html#dispose) function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
 ### Code examples
 
