@@ -2,6 +2,8 @@
 ### :loudspeaker: Play a sound
 To play a cross-platform [Sound](https://aduros.com/flambe/api/flambe/sound/Sound.html), you need to save/encode your sound to different extensions (like this: _mySound.m4a, mySound.mp3, mySound.ogg_). When grabbing the sound out of the [AssetPack](https://aduros.com/flambe/api/flambe/asset/AssetPack.html#getSound), you don't need to add the extension, Flambe will use the right sound for the right platform. For example, Flambe will try to load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded. 
 
+:warning: **Important note:** _Read this if you want to use MP3 in your game https://www.scirra.com/blog/64/why-you-shouldnt-use-mp3-in-your-html5-games_
+
 More on loading (external) assets, read [[Working with assets]].  
 Once you have the asset pack, this will play the sound.
 ```js
