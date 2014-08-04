@@ -30,5 +30,5 @@ function onResize()
 ```
 The good part of this approach is that is easy to design for, but also to understand; you can easily guess how the game fits on every screen and what is in the virtual viewport (if you want to create a fair game, this could be important)
 
-A downside is that it rescales your assets (so can look a bit blurry/crispy), don't use pixelart it's not a big issue. With a zooming camera you also scale.  
+A downside is that it rescales your assets (so can look a bit blurry/crispy), if you don't use pixelart it's not a big issue. With a zooming camera you also scale.  
 It also does not look that good in another orientation, so you have to create a creative solution for that. If you create an app, you could lock the orientation, but you cannot lock in a browser.
