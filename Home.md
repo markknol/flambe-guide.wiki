@@ -40,14 +40,14 @@ flambe update</pre>
 <pre>flambe build --debug</pre>
 You can use <em>html, flash, android, ios, firefox</em> as build-target. Default value is grabbed from [[flambe.yaml file|yaml file]].
 <tr><td valign="top">
+<strong>:small_blue_diamond: Activate the project</strong>  
+<pre>flambe serve</pre> to start a local webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
+HTML5 build will run depending on what your browser best supports. The webserver also provides [[Live asset reloading]].
+<td valign="top">
 <strong>:small_blue_diamond: Run the project</strong>  
 <pre>flambe run --debug</pre>
 After making a change, you can use this command to rebuild and refresh your web browser in a single step.
 For iOS and Android, you need the <a href=http://www.adobe.com/devnet/air/air-sdk-download.html>AIR SDK</a> installed.
-<td valign="top">
-<strong>:small_blue_diamond: Start the project</strong>  
-<pre>flambe serve</pre> to start a webserver, and open <a href="http://localhost:7000" target="_blank">http://localhost:7000</a> in your web browser. The Flash or
-HTML5 build will run depending on what your browser best supports. The webserver also provides [[Live asset reloading]].
 </table>
 >  * Get the most out of your app [[Using Native Extensions]]
 >  * Read this info to [[Setup for iOS]]
