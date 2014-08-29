@@ -38,7 +38,7 @@ flambe update</pre>
 <td valign="top">
 <strong>:small_blue_diamond: Build the project</strong>  
 <pre>flambe build --debug</pre>
-You can use <em>html, flash, android, ios, firefox</em> as build-target. <br>Default value is grabbed from [[flambe.yaml file|yaml file]].
+You can use <em>html, flash, android, ios, firefox</em> as build-target. Default value is grabbed from [[flambe.yaml file|yaml file]].
 <tr><td valign="top">
 <strong>:small_blue_diamond: Run the project</strong>  
 <pre>flambe run --debug</pre>
