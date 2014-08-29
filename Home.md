@@ -34,7 +34,7 @@ flambe update</pre>
 <table><tr>
 <td valign="top">
 <strong>:small_blue_diamond: Create a new project</strong>  
-<pre>flambe new &lt;directory></pre>
+<pre>flambe new &lt;directory></pre> A new flambe project will be created in this folder.
 <td valign="top">
 <strong>:small_blue_diamond: Build the project</strong>  
 <pre>flambe build --debug</pre>
