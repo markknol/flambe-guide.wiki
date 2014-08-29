@@ -37,11 +37,11 @@ flambe update</pre>
 <pre>flambe new &lt;directory></pre>
 <td valign="top">
 <strong>:small_blue_diamond: Build the project</strong>  
-<pre>flambe build html flash --debug</pre>
-You can use html, flash, ios,android or firefox as target.
+<pre>flambe build --debug</pre>
+You can use <em>html, flash, android, ios, firefox</em> as build-target. <br>Default value is grabbed from [[flambe.yaml file|yaml file]].
 <tr><td valign="top">
 <strong>:small_blue_diamond: Run the project</strong>  
-<pre>flambe run html --debug</pre>
+<pre>flambe run --debug</pre>
 After making a change, you can use this command to rebuild and refresh your web browser in a single step.
 For iOS and Android, you need the <a href=http://www.adobe.com/devnet/air/air-sdk-download.html>AIR SDK</a> installed.
 <td valign="top">
