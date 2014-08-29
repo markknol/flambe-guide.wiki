@@ -1,70 +1,65 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-## name/description
+Your project has a _flambe.yaml_ file. This is the place to configure your game at higher level and configure some global and target specific options.
+
+### name/description
+Basic information about the game.
 ```
-// Basic information about the game.
 name: Your Game
 description: A short one-line description.
 ```
-## developer
+### developer
+Information about the game developer.
 ```
-// Information about the game developer.
 developer:
   name: Your Company Name
   url: http://yourwebsite.com
 ```
-## id
+### id
+The game's unique identifier. For app-builds (android,ios) this ID is also the app bundle identifier. For Android build this will also be part of the url in the Google PlayStore.
 ```
-// The game's unique identifier.
 id: com.yourdomain.yourgame
+``` 
+### version
+The game's version string. 
 ```
-For app-builds (android,ios) this id is also the app bundle identifier. For Android build this will also be part of the url in the Google PlayStore.
- 
-## version
-```
-// The game's version string.
 version: 1.0.0
 ```
-## main
+### main
+The main class name.
 ```
-// The main class name.
 main: urgame.Main
 ```
-## default_platform
+### default_platform
+The platform to use when invoking `flambe run` or `flambe build` with no arguments.
+Options: <em>html, flash, android, ios, firefox</em>
 ```
-// The platform to use when invoking `run` or `build` with no arguments.
-default_platform: flash
+default_platform: html
 ```
-Options: html, flash, android, ios, firefox
-
-## orientation/fullscreen
+### orientation/fullscreen
+The initial orientation and fullscreen state on mobile devices.
 ```
-// The initial orientation and fullscreen state on mobile devices.
 orientation: portrait
 fullscreen: true
 ```
 Options: portrait/landscape
-
-## haxe_flags
+Additional flags to pass to the Haxe compiler.
 ```
-// Additional flags to pass to the Haxe compiler.
 haxe_flags: -lib nape -D foobar
 ```
 > More on flags on [[Conditional compilation]]
 
-## extra_paths
+### extra_paths
+Additional paths to include in the build. You can use an array-like style (see _web_) or space-separated style (see _src_) in yaml
 ```
-// Additional paths to include in the build.
 extra_paths:
    assets: dir1 dir2
    libs: dir1 dir2
    src: ../dir1 ../dir2
    web: ["dir1 with spaces", "dir2"]
 ```
-You can use an array-like style (see _web_) or space-separated style (see _src_) in yaml
-
-## android
+### android
+Android-specific configuration. This is piece of XML is added to the Adobe Air descriptor file.
 ```
-// Android-specific configuration.
 android:
   # https://developer.android.com/guide/topics/manifest/manifest-intro.html
   AndroidManifest.xml: |
@@ -74,9 +69,9 @@ android:
 ```
 This is piece of XML is added to the Adobe AIR descriptor file.
 
-## ios
+### ios
+iOS-specific configuration. This is piece of XML is added to the Adobe Air descriptor file.
 ```
-// iOS-specific configuration.
 ios:
   # http://developer.apple.com/library/ios/#documentation/general/Reference/InfoPlistKeyReference
   Info.plist: |
@@ -90,9 +85,9 @@ ios:
 ```
 This is piece of XML is added to the Adobe AIR descriptor file.
 
-## firefox
+### firefox
+Firefox App-specific configuration. This is piece of JSON is added to the Firefox OS manifest file.
 ```
-// Firefox App-specific configuration.
 firefox:
   # https://developer.mozilla.org/en-US/docs/Web/Apps/Manifest
   manifest.webapp:
@@ -102,4 +97,3 @@ firefox:
       # permissions: [...]
     }
 ```
-This is piece of JSON is added to the Firefox OS manifest file.
