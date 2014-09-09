@@ -25,5 +25,8 @@ To check if your game still runs in 60 fps, you can use the `FpsDisplay`, which 
    var fpsMeterEntity = new Entity().add(new TextSprite(font)).add(new FpsDisplay());
    System.root.addChild(fpsMeterEntity);
 ```
+### Seeing logs/errors in mobile browser
+- Remote debuggers: http://jsconsole.com/remote-debugging.html
+- Non-remote debuggers: https://github.com/markknol/console-log-viewer/
 
 [debug player]: http://www.adobe.com/support/flashplayer/downloads.html
