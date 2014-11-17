@@ -42,6 +42,8 @@ myTextSprite.wrapWidth._ = 500;
 [Download a bitmap font](http://dump.stroep.nl/BMFont_Arial.zip) (Arial 18px)
 
 ### Creative with bitmapfonts
-If you add some padding in the export function, you can decorate the outputted .png-file in Photoshop with some colors/effects/gradients. For example, Flambe does not natively support filters like a shadows, glows or gradients. You can bake this inside your bitmap.
+If you add some 'padding' (not 'spacing') in the export options, you can decorate the outputted .png-file in Photoshop with some colors/effects/gradients. For example, Flambe does not natively support filters like a shadows, glows or gradients. You can bake this inside your bitmap.
+
+For the gradients, Its not simple to add them with photoshop, unless you use the "equalize the cell heights" in the export options. Then all chars have the same height and is a bit easier to add the gradients. Of course, the texture will be a bit bigger in that case, since there is a bit more whitespace.
 
 > Looking for a demo project with text? See <https://github.com/aduros/flambe-demos/tree/master/text>
