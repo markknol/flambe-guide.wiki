@@ -9,7 +9,7 @@ Many properties in Flambe are AnimatedFloats. Using [animateTo](https://aduros.c
 :thought_balloon: Note: _To change the actual value, you should use the underscore._
 
 ### Some examples
-```js
+```haxe
 // Direct set value
 sprite.x._ = 130;
 
@@ -32,13 +32,13 @@ System.volume._ = 0.5;
 
 ```
 ### Value wrappers for several types
-```js
+```haxe
 System.hidden._ // Bool
 System.stage.orientation._ // Orientation
 ```
 
 ## Listen to change events
-```js
+```haxe
 sprite.x.changed.connect(function(to, from)
 {
   trace('sprite x-pos changed from $from to $to');
@@ -52,7 +52,7 @@ Flambe supports a lot of common [easing functions](https://aduros.com/flambe/api
 The classes in the [flambe.script](https://aduros.com/flambe/api/flambe/script/)-package provide a way to compose complex animations. The [Script](https://aduros.com/flambe/api/flambe/script/Script.html) component can
 be added to an Entity to give it some scripted behavior.
 
-```js
+```haxe
     var script = new Script();
 
     // First spin a sprite, and then fade out a sound
