@@ -40,7 +40,7 @@ This [dispose](https://aduros.com/flambe/api/flambe/Component.html#dispose) func
 
 #### Create entity, add components
 This is a example to illustrate how to add a entity to the root, with a visual component that displays a blue square of 100x100px, using a [FillSprite](https://aduros.com/flambe/api/flambe/display/FillSprite.html)
-```js
+```haxe
 // Create Sprite Component
 var mySprite:FillSprite = new FillSprite(0x154d79, 100, 100);
 // Set position
@@ -64,7 +64,7 @@ System.root.addChild(new Entity()
 
 #### Nesting entities
 This is a example to illustrate how to nest two Sprites. 
-```js
+```haxe
 var myEntity = new Entity()
 	.add(new FillSprite(0x154d79, 100, 100)); // blue square
 
@@ -83,7 +83,7 @@ System.root.addChild(new Entity()
 );
 ```
 The short notation is very useful when you want to add a lot of components, imagine all these (non-existent) components. This is how you could plug features. 
-```js
+```haxe
 System.root.addChild(new Entity()
 	.add(new FillSprite(0x154d79, 100, 100))
    	.add(new Disposer())
@@ -99,7 +99,7 @@ System.root.addChild(new Entity()
 ```
 #### Grab a component from Entity
 In this example an Entity has a Sprite. We try to grab it back out of the Entity. Sometimes, you can assume there is a class of given type in the Entity (based on your code architecture), but to be sure it is really there, you could do a null-check. Alternatively you can also choose to check with `entity.has(Sprite)`. 
-```js   
+```haxe
 var sprite = myEntity.get(Sprite); 
 
 if (sprite != null) 
@@ -115,7 +115,7 @@ The fun part of this, is that you can swap the actual Sprite with any other Spri
 
 #### Get the entity inside a component class
 You can grab the [owner](https://aduros.com/flambe/api/flambe/Component.html#owner) of the component, this is the Entity. The owner is available in the [onAdded](https://aduros.com/flambe/api/flambe/Component.html#onAdded)- function, not in the constructor.
-```js
+```haxe
 package;
 class MyComponent extends Component
 {
@@ -135,7 +135,7 @@ class MyComponent extends Component
 
 #### Loop through components of an Entity
 To iterate over the hierarchy, use the `parent`, `firstChild`, `next` and `firstComponent` fields. For example:
-```js
+```haxe
 var child = entity.firstComponent;
 while (child != null) 
 {
