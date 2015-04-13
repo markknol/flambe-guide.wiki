@@ -1,4 +1,6 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>Flambe does not know the concept of events but uses an own implementation of signals.
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+ > Flambe does not know the concept of events but uses an own implementation of signals.
+
 ### Listening to signals
 You can listen to a signal using the `connect`-function.  
 <strong>Listen to stage resize signal</strong>
