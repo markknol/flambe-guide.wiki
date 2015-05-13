@@ -33,13 +33,26 @@ A [MoviePlayer](https://aduros.com/flambe/api/flambe/swf/MoviePlayer.html) is a 
 
 ## Get position of element from a specific layer 
 From flump-exported animations, you can grab its children via the layer names. 
-```js
+```haxe
 var moviePlayer:MoviePlayer = owner.get(MoviePlayer);
-var movieSprite:MovieSprite = moviePlayer.movie._; // first grab the current playing MovieSprite
+var movieSprite:MovieSprite = moviePlayer.movie._; // grab the current playing MovieSprite
 var layer:Sprite =  movieSprite.getLayer("Car").get(Sprite); // grabs sprite of layer called "Car"
 var matrix:Matrix = layer.getLocalMatrix();
 		
 trace(matrix.m02, matrix.m12); // outputs x,y position
+```
+
+## Pause a MovieSprite
+```haxe
+var movieSprite:MovieSprite = moviePlayer.movie._; // grab the current playing MovieSprite
+movieSprite.paused = true;
+```
+
+## Jump to certain MovieSprite position
+This example sets the position to 0, which "rewinds" the MovieSprite.
+```haxe
+var movieSprite:MovieSprite = moviePlayer.movie._; // grab the current playing MovieSprite
+movieSprite.position = 0; 
 ```
 
 > Looking for a demo project with animation? See <https://github.com/aduros/flambe-demos/tree/master/monster>
