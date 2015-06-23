@@ -50,4 +50,4 @@ If you are using FlashDevelop, in the top of the bar there is a 'debug/release' 
 
 ### All Haxe specific flags:
 In most cases you may not need this, but you can get a list of all haxe-language specific predefined flags. You can get this list by running this command: `haxe --help-defines`
-> [More on Compiler Flags on haxe.org](http://haxe.org/manual/tips_and_tricks#compiler-metadata)
+> [More on Compiler Flags on haxe.org](http://haxe.org/manual/lf-condition-compilation.html)
