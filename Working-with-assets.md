@@ -69,6 +69,12 @@ To load external assets, you need to create a Manifest, add assets using an iden
   });
 ```
 Note; you can have crossdomain issues if the domain doesn't allow others to load content from their server.
+
+#### Adding HTML ImageElement to Flambe
+
+If you want to add an existing image from the html-page into your Flambe workflow:  
+Make sure you have access to the `ImageElement` on the Haxe side. Then you can call `System.renderer.createTexture()` to turn it into a Flambe texture.
+
 ### :boom: Disposing Assetpacks
 It possible to dispose all the assets in an AssetPack. After calling this, any calls to getTexture, getSound, or getFile will assert.
 ```
