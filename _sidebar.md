@@ -1,6 +1,13 @@
 * [[Home / Installation|Home]]
+* Entity / Components
+  * [[Introduction to Entity-Components|Flambe-core]]
+  * [[Entities]]
+  * [[Components]]
+  * [[Accessing components]]
+  * [[Creating entities and adding components]]
+  * [[Nesting entities]]
+  * [[Iterating on hierarchy|Iterating]]
 * Core
-  * [[Flambe's core: Entity-Components|Flambe-core]]
   * [[Tweening/Working with values|Working with values]]
   * [[Animation workflow]]
   * [[Signal Event System]] 
