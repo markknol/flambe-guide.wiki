@@ -1,6 +1,10 @@
-Components are bits of data and logic that can be added to entities. The component consists of a minimal set of data needed for a specific purpose. In Flambe, every component has 4 important functions: 
+Components are bits of data and logic that can be added to entities. The component consists of a minimal set of data needed for a specific purpose. 
+
+In Flambe, every component has 4 important functions: 
+* `onStart()` Called just before this component's first update after being added. This is the best place to put initialization logic that requires accessing other components/entities, since it waits until the rest of the entity hierarchy is accessible.
+Note that onStart may be delayed until the next frame after adding a component, depending on  where in the update step it was added.
 * `onAdded()` Called after this component has been added to an entity. `owner` is available after being added. The order of adding matters, in case you want to grab other components from the owner inside this function.
-* `onUpdate(deltaTime:Float)` Called when this component receives a game update.
+* `onUpdate(deltaTime:Float)` Called when this component receives a game update. The deltatime is in seconds.
 * `onRemoved()` Called just before this component has been removed from its entity. 
 * `dispose()` Removes this component from its owning entity.  
 * `owner` The Entity this component is attached to (can be null).
