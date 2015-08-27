@@ -1,4 +1,5 @@
-The entity is a general purpose object. You can nest Entities inside an Entity ([addChild](https://aduros.com/flambe/api/flambe/Entity.html#addChild)-function) but you can also add Components ([add](https://aduros.com/flambe/api/flambe/Entity.html#add)-function). You cannot extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
+The entity is a general purpose object. You can [[nest Entities|nesting-entities]] inside an Entity ([addChild](https://aduros.com/flambe/api/flambe/Entity.html#addChild)-function) but you can also add [[Components]] (using the [add](https://aduros.com/flambe/api/flambe/Entity.html#add)-function). You _cannot_ extend a Entity. The Entities define the hierarchy and order of the 'displaylist'/rendering order.
+
 In Flambe, every entity has these important functions: 
 * `addChild(entity:Entity)` Adds a child Entity (to nest entities)
 * `removeChild(entity:Entity)` Remove a child Entity 
