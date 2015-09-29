@@ -74,7 +74,7 @@ If you feel creative, you can pass the transition as parameter and have differen
 
 > More information on [[Entities and Components|Flambe-core]]
 
-### Basic transitions
+## Transitions
 #### FadeTransition
 Fades the new scene in front of the old scene.
 #### SlideTransition 
