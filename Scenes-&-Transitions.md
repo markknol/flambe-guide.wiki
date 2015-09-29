@@ -1,4 +1,6 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>In Flambe, you can create scenes (pages) very easy. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/> 
+## Making scenes
+In Flambe, you can create scenes (pages) very easy. 
 You need a [Director](https://aduros.com/flambe/api/flambe/scene/Director.html) and some [Scene](https://aduros.com/flambe/api/flambe/scene/Scene.html). A Scene is an component, you can add visual elements to it. The Director manages a stack of Entities. Only the front-most entity receives game updates. 
 
 > A good example on how to use Scenes in a game, take a look at the [Shmup demo](https://github.com/aduros/flambe-demos/tree/master/shmup) The scenes are split up into different classes, each with a static create() function.
