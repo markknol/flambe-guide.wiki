@@ -1,4 +1,5 @@
-#### Grab a component from Entity
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+## Grab a component from Entity
 In this example an Entity has a Sprite. We try to grab it back out of the Entity. Sometimes, you can assume there is a class of given type in the Entity (based on your code architecture), but to be sure it is really there, you could do a null-check. Alternatively you can also choose to check with `entity.has(Sprite)`. 
 ```haxe
 var sprite = myEntity.get(Sprite); 
