@@ -30,6 +30,9 @@ flambe update</pre>
 </td>
 </tr>
 </table>
+
+> *Having troubles installing Flambe with Haxe 3.2? Merge [this patch](https://github.com/aduros/flambe/commit/ec084011873cf16635f4e2a77cc0d2dc6c58625d) or check out [this forumpost](https://groups.google.com/d/msg/flambe/ep3aDOR7CIA/JKHlA8uQPaoJ).*
+
 <h3>:small_orange_diamond: <small><strong>STEP 3</strong></small> Create, build and run!</h3>
 <table><tr>
 <td valign="top">
