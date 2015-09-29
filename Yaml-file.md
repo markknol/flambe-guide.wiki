@@ -1,4 +1,5 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+## Your game configuration
 Your project has a _flambe.yaml_ file. This is the place to configure your game at higher level and configure some global and target specific options.
 
 ### name/description
