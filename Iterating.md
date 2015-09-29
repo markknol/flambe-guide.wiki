@@ -1,4 +1,6 @@
-To iterate over the hierarchy, use the `parent`, `firstChild`, `next` and `firstComponent` fields. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+## Iterating over the hierarchy
+You can use the `parent`, `firstChild`, `next` and `firstComponent` fields to iterate over the hierarchy. 
 
 ### Loop through components
 ```haxe
