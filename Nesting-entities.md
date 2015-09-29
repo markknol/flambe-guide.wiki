@@ -1,3 +1,5 @@
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+## Putting entities in entities
 This is a example to illustrate how to nest two Entities with sprites. 
 
 ```haxe
