@@ -1,4 +1,6 @@
-Components are bits of data and logic that can be added to entities. The component consists of a minimal set of data needed for a specific purpose. 
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+## Components are bits of data and logic
+Components can be added to entities. The component consists of a minimal set of data needed for a specific purpose. 
 
 In Flambe, every component has 4 important functions: 
 * `onStart()` Called just before this component's first update after being added. This is the best place to put initialization logic that requires accessing other components/entities, since it waits until the rest of the entity hierarchy is accessible.
