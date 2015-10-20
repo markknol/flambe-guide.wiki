@@ -20,7 +20,8 @@
 <td>
 <strong>Download and setup Flambe by running:</strong> <br>
 <pre>npm install -g flambe
-flambe update</pre>
+flambe update
+haxelib install hxsl 2.0.3</pre>
 <small>On windows use <i>powershell</i> to run the commandlines. On Mac and Linux, you'll need to run both these commands as root using <i>sudo</i>. Also remember to pass the -g flag to npm install.</small>
 </td>
 </tr>
