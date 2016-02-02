@@ -19,7 +19,5 @@ There are no default UI components available inside Flambe, but there is hope! T
 ### :small_orange_diamond: Video
 There is no official video support for Flambe (yet), but there is an experimental branch over here https://github.com/volkipp/flambe/tree/update_video
 
-### :small_orange_diamond: WebGL
-Most mobile devices don't support WebGL (yet). WebGL has more render power, so the difference can be large  between desktop and mobile. 
 
 :thought_balloon: _Tip:_ Test on mobile very often.
