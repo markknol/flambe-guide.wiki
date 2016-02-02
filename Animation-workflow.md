@@ -61,4 +61,14 @@ var movieSprite:MovieSprite = moviePlayer.movie._; // grab the current playing M
 movieSprite.position = 0; 
 ```
 
+## Get symbol information of a MovieSprite
+A MovieSprite holds a reference to the symbol it currently playing. You can grab useful information out of it:
+```haxe
+var movieSprite:MovieSprite = moviePlayer.movie._; // grab the current playing MovieSprite
+trace(movieSprite.symbol.duration); // total duration of this movie (in seconds)
+trace(movieSprite.symbol.frames); // the total number of frames in this movie.
+trace(movieSprite.symbol.frameRate); // the rate that this movie is played, in frames per second.
+trace(movieSprite.symbol.name); // name of current symbol
+```
+
 > Looking for a demo project with animation? See <https://github.com/aduros/flambe-demos/tree/master/monster>
