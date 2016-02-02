@@ -14,7 +14,7 @@ If you are using Flump: double-check settings to limit to 1024.
 Does not work on all Android browsers, some devices are blacklisted because of _bad support in the browser_. On iOS, the first sound play must come from a user event handler (like a touch). After that first play, sounds can then be played at any time. You could play a silent soundsample on the first click (on your start-button for example).
 
 ### :small_orange_diamond: UI Components
-There are no default UI components available for Flambe (yet), so out of the box there are no input textfields/comboboxes/sliders etc.
+There are no default UI components available inside Flambe, but there is hope! Take a look at Haxe UI http://haxeui.org/v2/ It supports Flambe! Consider a [contribution](http://haxeui.org/contribute.jsp) in any form.
 
 ### :small_orange_diamond: Video
 There is no official video support for Flambe (yet), but there is an experimental branch over here https://github.com/volkipp/flambe/tree/update_video
