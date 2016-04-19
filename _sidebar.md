@@ -29,6 +29,7 @@
   * [[WebGL]]
   * [[Conditional compilation]]
 * Other
+  * [[Flump Checklist for animators]]
   * [[Server Communication]]
   * [[About Haxe]]
   * [[Debugging]]
