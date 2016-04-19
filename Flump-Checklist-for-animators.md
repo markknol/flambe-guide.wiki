@@ -1,7 +1,7 @@
 ### Preparation
 
 * In Flash, every animation (timeline) needs to be a library-symbol with Actionscript _base class_ `flash.display.MovieClip`.
-* Every symbol element in the animation, should be have the base class `flash.display.Sprite`. 
+* Every symbol element in the animation, should have the base class `flash.display.Sprite`. 
 
 > Sprites will end up in the spritesheet/atlas/texture, timelines will be stored in a JSON file. 
 
