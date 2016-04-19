@@ -7,6 +7,9 @@ Read the manual: https://github.com/threerings/flump/blob/master/README.md
 ## Use Flump exported animations in Flambe
 First you need to create an animation in Flash, save as _animations.fla_ (outside _assets_ folders). In Flash, every animation (timeline) needs to be a library-symbol with Actionscript _base class_ `flash.display.MovieClip`. Every symbol element in the animation, should be have the base class `flash.display.Sprite`. Run and export  Flump ([[more details here|Flump]]). Sprites will end up in the spritesheet (atlas), timelines will be stored in a JSON file. 
 
+
+> Check out this handy [[Flump Checklist for animators]]
+
 Let's say you have the following setup; An assetpack called _"bootstrap"_, and the Flump exported directory called _"animations"_ (matches .fla-name).  This is how the folder structure should look, after you've succesfully exported from Flump.
 ```
 /assets/
