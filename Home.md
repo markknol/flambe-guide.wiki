@@ -20,8 +20,7 @@
 <td>
 <strong>Download and setup Flambe by running:</strong> <br>
 <pre>npm install -g flambe
-flambe update
-haxelib install hxsl 2.0.3</pre>
+flambe update</pre>
 <small>On windows use <i>powershell</i> to run the commandlines. On Mac and Linux, you'll need to run both these commands as root using <i>sudo</i>. Also remember to pass the -g flag to npm install.</small>
 </td>
 </tr>
@@ -32,7 +31,10 @@ haxelib install hxsl 2.0.3</pre>
 </tr>
 </table>
 
-> *Having troubles installing Flambe with Haxe 3.2? Merge [this patch](https://github.com/aduros/flambe/commit/ec084011873cf16635f4e2a77cc0d2dc6c58625d) or check out [this forumpost](https://groups.google.com/d/msg/flambe/ep3aDOR7CIA/JKHlA8uQPaoJ).*
+*Having troubles installing Flambe with Haxe 3.2 or higher?* Install the latest git version of Flambe: 
+<pre>haxelib git flambe https://github.com/aduros/flambe.git</pre>
+(Check out [this forumpost](https://groups.google.com/d/msg/flambe/ep3aDOR7CIA/JKHlA8uQPaoJ) for more info about that)
+
 
 <h3>:small_orange_diamond: <small><strong>STEP 3</strong></small> Create, build and run!</h3>
 <table><tr>
