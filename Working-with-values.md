@@ -1,6 +1,9 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+
 ## Understanding Value wrappers
+
 ##### `AnimatedFloat` / `Value<A>` for properties (like x, y, rotation etc..)
+
 [Value&lt;A&gt;](https://aduros.com/flambe/api/flambe/util/Value.html) wraps a single value, notifying listeners when the value changes. 
 
 Why does `sprite.x = 10` does not work? Because of [AnimatedFloat](https://aduros.com/flambe/api/flambe/animation/AnimatedFloat.html)s, which extends `Value<A>`.
