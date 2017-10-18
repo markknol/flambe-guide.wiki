@@ -1,8 +1,11 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+
 ## Iterating over the hierarchy
+
 You can use the `parent`, `firstChild`, `next` and `firstComponent` fields to iterate over the hierarchy. 
 
 ### Loop through components
+
 ```haxe
 var component = entity.firstComponent;
 while (child != null) 
@@ -15,7 +18,9 @@ while (child != null)
 	component = next;
 }
 ```
+
 ### Loop through child entities
+
 ```haxe
 var child = entity.firstChild;
 while (child != null) 
