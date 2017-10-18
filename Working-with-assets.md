@@ -1,5 +1,7 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
-> Flambe has very smart concept of working with assets, that allows you to quickly load, add and replace assets. It picks the best asset for the right platform.
+
+> Flambe has very smart concept of working with assets, that allows you to quickly load, add and replace assets. It picks 
+the best asset for the right platform.
 
 ## Assetpacks
 Within a default setup, you should put all your assets inside your _projectfolder/assets_. 
