@@ -1,10 +1,13 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+
 ## Animation tools
+
 Flambe works very close with the Adobe Flash IDE in combination with Flump.   
 Download Flump here: http://threerings.github.io/flump/  
 Read the manual: https://github.com/threerings/flump/blob/master/README.md
 
 ## Use Flump exported animations in Flambe
+
 First you need to create an animation in Flash, save as _animations.fla_ (outside _assets_ folders). In Flash, every animation (timeline) needs to be a library-symbol with Actionscript _base class_ `flash.display.MovieClip`. Every symbol element in the animation, should be have the base class `flash.display.Sprite`. Run and export  Flump ([[more details here|Flump]]). Sprites will end up in the spritesheet (atlas), timelines will be stored in a JSON file. 
 
 
