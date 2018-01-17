@@ -1,5 +1,7 @@
 <img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/72x72.png" align="right"/>
+
 ## Components are bits of data and logic
+
 Components can be added to entities. The component consists of a minimal set of data needed for a specific purpose. 
 
 In Flambe, every component has 4 important functions: 
@@ -30,6 +32,9 @@ System.root.addChild(new Entity()
 ```
 
 #### :clock8: The game timer is in every component
+
 The [onUpdate](https://aduros.com/flambe/api/flambe/Component.html#onUpdate)-function is called when this component receives a 'game' update, with delta time (The time elapsed since the last 'frame'). Flambe is framerate independent, but targeted at 60 FPS (frames per second). All animation/coded motion should be based on time using this delta time.
+
 #### :boom: Destruction
+
 This [dispose](https://aduros.com/flambe/api/flambe/Component.html#dispose) function removes this component from its owning entity. You should override the dispose-function in order to dispose objects yourself, to prevent memory leaks.
